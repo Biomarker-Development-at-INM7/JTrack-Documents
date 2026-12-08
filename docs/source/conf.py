@@ -15,6 +15,12 @@
 # sys.path.insert(0, os.path.abspath('.'))
 
 
+import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / '_ext'))
+
 # -- Project information -----------------------------------------------------
 
 project = 'JTrack'
@@ -22,7 +28,7 @@ copyright = '2026, INM-7'
 author = 'Mamaka Narava, Mehran Turna & Jona M. Fischer'
 
 # The full version, including alpha/beta/rc tags
-release = '2.31 (11/26)'
+release = '2.32 (12/26)'
 
 master_doc = 'index'
 PYTHONUTF8 = 1
@@ -32,11 +38,20 @@ PYTHONUTF8 = 1
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
 # ones.
 extensions = [
-    'sphinx.ext.autodoc'
+    'sphinx.ext.autodoc',
+    'translation_guard',
+    'german_screenshots'
 ]
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']
+
+# Select German for its Read the Docs translation project or with -D language=de.
+language = os.environ.get('READTHEDOCS_LANGUAGE', 'en')
+locale_dirs = ['locale/']
+gettext_compact = False
+gettext_additional_targets = ['raw']
+gettext_allow_fuzzy_translations = False
 
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
@@ -64,11 +79,12 @@ html_static_path = ['_static']
 html_css_files = [
     'custom.css',
 ]
-html_js_files = ['collapsible-toc.js', 'search-context-data.js', 'search-context.js']
+html_js_files = ['jtrack-ui-data.js', 'language-switcher.js', 'collapsible-toc.js', 'search-context-data.js', 'search-context.js']
 
 html_sidebars = {
     "**": [
         "sidebar/brand.html",
+        "sidebar/languages.html",
         "sidebar/search.html",
         "sidebar/navigation.html",
         "sidebar/repo.html",
@@ -162,5 +178,64 @@ def build_search_context(app, exception):
                       + json.dumps(data, ensure_ascii=True) + ';\n', encoding='utf-8')
 
 
+def language_context(app, pagename, templatename, context, doctree):
+    from jtrack_ui import translations
+    context['jtrack_ui'] = translations(app.srcdir, app.config.language)
+    context['repo_description'] = context['jtrack_ui']['repo_description']
+    context['language'] = app.config.language
+    uri = app.builder.get_target_uri(pagename)
+    if os.environ.get('READTHEDOCS') == 'True':
+        version = os.environ.get('READTHEDOCS_VERSION', 'latest')
+        links = {code: f'https://jtrack.readthedocs.io/{code}/{version}/{uri}'
+                 for code in ('en', 'de')}
+    else:
+        # Local bilingual builds place en/ and de/ next to one another.
+        base = Path(app.outdir).parent
+        current = Path(app.outdir) / Path(uri).parent
+        links = {code: os.path.relpath(base / code / uri, current).replace(os.sep, '/')
+                 for code in ('en', 'de')}
+    context['language_links'] = links
+
+
+def build_ui_messages(app, exception):
+    if exception is not None or app.builder.format != 'html':
+        return
+    import json
+    from jtrack_ui import translations
+    output = Path(app.outdir) / '_static/jtrack-ui-data.js'
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text('window.JTRACK_UI = ' + json.dumps(
+        translations(app.srcdir, app.config.language), ensure_ascii=True) + ';\n', encoding='utf-8')
+
+
+def localize_raw_images(app, doctree, docname):
+    # Sphinx localizes image directives itself; raw HTML needs the same fallback.
+    from docutils import nodes
+    import re
+    language = app.config.language or 'en'
+    if language == 'en':
+        return
+    for node in doctree.findall(nodes.raw):
+        if 'html' not in node.get('format', ''):
+            continue
+        def replacement(match):
+            url = match.group(2)
+            if '://' in url or url.startswith(('data:', '/')):
+                return match.group(0)
+            from german_screenshots import RAW
+            if language == 'de' and url in RAW:
+                return match.group(1) + '_static/DE/' + RAW[url] + match.group(3)
+            original = Path(url)
+            translated = original.with_name(original.stem + '.' + language + original.suffix)
+            if (Path(app.srcdir) / translated).is_file():
+                return match.group(1) + translated.as_posix() + match.group(3)
+            return match.group(0)
+        text = re.sub(r"(src=[\"'])([^\"']+)([\"'])", replacement, node.astext())
+        node.children = [nodes.Text(text)]
+
+
 def setup(app):
+    app.connect('doctree-resolved', localize_raw_images)
+    app.connect('html-page-context', language_context)
+    app.connect('build-finished', build_ui_messages)
     app.connect('build-finished', build_search_context)

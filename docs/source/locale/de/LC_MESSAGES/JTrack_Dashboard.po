@@ -1,0 +1,2494 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-12-04 09:08+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: JTrack_Dashboard.rst:2
+msgid "JDash – JTrack Dashboard"
+msgstr "JDash – JTrack-Dashboard"
+
+#: JTrack_Dashboard.rst:4
+msgid ""
+"JDash helps researchers configure digital health studies, enroll participants, collect sensor "
+"data and EMA responses through :doc:`JTrack Social <Social>` and :doc:`JTrack EMA+ <EMA>`, and "
+"monitor data quality. It supports studies conducted by clinical institutions and the `Biomarker "
+"Development Group <https://www.fz-"
+"juelich.de/inm/inm-7/DE/Forschung/Biomarkerentwicklung/artikel.html?nn=653672>`_."
+msgstr ""
+"JDash unterstützt Forschende dabei, digitale Gesundheitsstudien zu konfigurieren, Teilnehmende "
+"anzumelden, Sensordaten und EMA-Antworten über :doc:`JTrack Social <Social>` und :doc:`JTrack "
+"EMA+ <EMA>` zu erfassen und die Datenqualität zu überwachen. Es unterstützt Studien klinischer "
+"Einrichtungen und der `Biomarker Development Group <https://www.fz-"
+"juelich.de/inm/inm-7/DE/Forschung/Biomarkerentwicklung/artikel.html?nn=653672>`_."
+
+#: JTrack_Dashboard.rst:10
+msgid ""
+"This guide walks you through using JDash, from creating an account and setting up a study to "
+"managing participants, monitoring data collection, and exporting results. To use our hosted "
+"service, `open JDash <https://jdash.inm7.de/>`_ and follow the login instructions below."
+msgstr ""
+"Diese Anleitung führt durch JDash: von Kontoerstellung und Studieneinrichtung über "
+"Teilnehmerverwaltung und Überwachung der Datenerhebung bis zum Ergebnisexport. Für unseren "
+"gehosteten Dienst `öffnen Sie JDash <https://jdash.inm7.de/>`_ und folgen Sie den "
+"Anmeldehinweisen."
+
+#: JTrack_Dashboard.rst:15
+msgid ""
+"If you are interested in hosting your own installation of JDash on your preferred infrastructure,"
+" see the :ref:`Technical Overview <jdash-technical-overview>`. Feel free to :ref:`contact us "
+"<directcontacts>` for more details."
+msgstr ""
+"Wenn Sie JDash auf Ihrer eigenen Infrastruktur betreiben möchten, lesen Sie die :ref:`Technische "
+"Übersicht <jdash-technical-overview>`. Für weitere Informationen können Sie uns gerne "
+":ref:`kontaktieren <directcontacts>`."
+
+#: JTrack_Dashboard.rst:20
+msgid "Login"
+msgstr "Anmeldung"
+
+#: JTrack_Dashboard.rst:22
+msgid "Use your registered researcher account to access your studies."
+msgstr "Melden Sie sich mit Ihrem registrierten Forschungskonto an, um auf Ihre Studien zuzugreifen."
+
+#: JTrack_Dashboard.rst:24
+msgid "Login page with numbered login, contact, deletion, and language controls"
+msgstr "Anmeldeseite mit nummerierten Funktionen für Anmeldung, Kontakt, Löschung und Sprache"
+
+#: JTrack_Dashboard.rst:31
+msgid "**Quick access:**"
+msgstr "**Schnellzugriff:**"
+
+#: JTrack_Dashboard.rst:33
+msgid ":ref:`(1) – Login form <login>`"
+msgstr ":ref:`(1) – Anmeldeformular <login>`"
+
+#: JTrack_Dashboard.rst:34
+msgid ":ref:`(2) – Delete Request <delete>`"
+msgstr ":ref:`(2) – Löschanfrage <delete>`"
+
+#: JTrack_Dashboard.rst:35
+msgid ":ref:`(3) – Mail us <directcontacts>`"
+msgstr ":ref:`(3) – Kontakt <directcontacts>`"
+
+#: JTrack_Dashboard.rst:36
+msgid ":ref:`(4) – Language <language>`"
+msgstr ":ref:`(4) – Sprache <language>`"
+
+#: JTrack_Dashboard.rst:41
+msgid "Login Form"
+msgstr "Anmeldeformular"
+
+#: JTrack_Dashboard.rst:43
+msgid "Visit `JDash <https://jdash.inm7.de/>`_."
+msgstr "Öffnen Sie `JDash <https://jdash.inm7.de/>`_."
+
+#: JTrack_Dashboard.rst:44
+msgid ""
+"Enter your username and password. If you do not have an account, :ref:`register yourself <create-"
+"account>` first."
+msgstr ""
+"Geben Sie Benutzername und Passwort ein. Wenn Sie kein Konto haben, :ref:`registrieren Sie sich "
+"<create-account>` zuerst."
+
+#: JTrack_Dashboard.rst:46
+msgid "Click **Login**."
+msgstr "Klicken Sie auf **Anmelden**."
+
+#: JTrack_Dashboard.rst:51
+msgid "Data Deletion Form"
+msgstr "Formular zur Datenlöschung"
+
+# | msgid "" "Participants can open **Delete Request** (3) to request removal of their collected data.
+# | Find " "your **Subject ID** in the JTrack app's menu or info (i) view, then enter it with your
+# email
+# | " "address and reason and click **Submit**. Deletion starts when the request is received and may "
+# | "take 1–2 business days to complete; no manual approval is required."
+#: JTrack_Dashboard.rst:53
+msgid ""
+"Participants can open **Delete Request** (2) to request removal of their collected data. Find "
+"your **Subject ID** in the JTrack app's menu or info (i) view, then enter it with your email "
+"address and reason and click **Submit**. Deletion starts when the request is received and may "
+"take 1–2 business days to complete; no manual approval is required."
+msgstr ""
+"Teilnehmende können über **Löschanfrage** (2) die Löschung ihrer erhobenen Daten anfordern. Die "
+"**Subject ID** steht im Menü oder in der Infoansicht (i) der JTrack-App. Geben Sie diese zusammen"
+" mit E-Mail-Adresse und Begründung ein und klicken Sie auf **Submit**. Die Löschung beginnt mit "
+"Eingang der Anfrage und kann 1–2 Werktage dauern; eine manuelle Freigabe ist nicht erforderlich."
+
+#: JTrack_Dashboard.rst:62
+msgid "Mail Us"
+msgstr "Kontakt"
+
+#: JTrack_Dashboard.rst:64
+msgid ""
+"For collaboration enquiries and scientific questions, contact Dr. Juergen Dukart or Dr. Mehran "
+"Turna. For technical questions, contact `Jona M. Fischer <mailto:j.fischer@fz-juelich.de>`_ or "
+"`Mamaka Narava <mailto:m.narava@fz-juelich.de>`_."
+msgstr ""
+"Bei Kooperationsanfragen und wissenschaftlichen Fragen wenden Sie sich an Dr. Juergen Dukart oder"
+" Dr. Mehran Turna. Technische Fragen richten Sie an `Jona M. Fischer <mailto:j.fischer@fz-"
+"juelich.de>`_ oder `Mamaka Narava <mailto:m.narava@fz-juelich.de>`_."
+
+#: JTrack_Dashboard.rst:69
+msgid "Data deletion request form and information about processing and permanence"
+msgstr "Löschanfrageformular mit Informationen zu Verarbeitung und Endgültigkeit"
+
+#: JTrack_Dashboard.rst:76
+msgid ""
+"Check your **Subject ID** before submitting. Processed deletions cannot be undone. As explained "
+"on the form, anonymized data already used in scientific publications may no longer be "
+"withdrawable."
+msgstr ""
+"Prüfen Sie vor dem Absenden Ihre **Subject ID**. Abgeschlossene Löschungen sind nicht rückgängig "
+"zu machen. Wie im Formular erläutert, können bereits in wissenschaftlichen Publikationen "
+"verwendete anonymisierte Daten möglicherweise nicht mehr zurückgezogen werden."
+
+#: JTrack_Dashboard.rst:83
+msgid "Language Switcher"
+msgstr "Sprachauswahl"
+
+#: JTrack_Dashboard.rst:85
+msgid "Select the English or German flag (4) to change the website language."
+msgstr "Wählen Sie die englische oder deutsche Flagge (4), um die Sprache der Website zu ändern."
+
+#: JTrack_Dashboard.rst:88
+msgid "Profiles & Roles"
+msgstr "Profile und Rollen"
+
+#: JTrack_Dashboard.rst:93
+msgid "Create an Account"
+msgstr "Ein Konto erstellen"
+
+#: JTrack_Dashboard.rst:95
+msgid ""
+"Open the registration form from the `JDash login page <https://jdash.inm7.de/>`_ to create your "
+"own account."
+msgstr ""
+"Öffnen Sie das Registrierungsformular auf der `JDash-Anmeldeseite <https://jdash.inm7.de/>`_, um "
+"Ihr eigenes Konto zu erstellen."
+
+#: JTrack_Dashboard.rst:98
+msgid ""
+"Enter your name and email address, then choose a username and password. Follow the requirements "
+"shown beneath the fields and enter the same password in **Password confirmation**."
+msgstr ""
+"Geben Sie Name und E-Mail-Adresse ein und wählen Sie Benutzername und Passwort. Beachten Sie die "
+"Anforderungen unter den Feldern und wiederholen Sie das Passwort unter **Password confirmation**."
+
+#: JTrack_Dashboard.rst:101
+msgid "Click **Send verification code** and check your email for the code."
+msgstr "Klicken Sie auf **Send verification code** und prüfen Sie Ihre E-Mails auf den Code."
+
+#: JTrack_Dashboard.rst:102
+msgid ""
+"Follow the verification instructions to complete registration, then return to the :ref:`Login "
+"form <login>` and sign in with your new credentials."
+msgstr ""
+"Folgen Sie den Bestätigungsschritten, kehren Sie zum :ref:`Anmeldeformular <login>` zurück und "
+"melden Sie sich mit Ihren neuen Zugangsdaten an."
+
+#: JTrack_Dashboard.rst:105
+msgid ""
+"Creating an account does not automatically give you access to studies or permission to create "
+"them. Ask the study's Principal Investigator to add you to an existing study, or request "
+"Researcher access if you need to create studies and surveys. See :ref:`Roles & Permissions "
+"<jdash-permissions>` for account types and study roles."
+msgstr ""
+"Ein Konto gewährt nicht automatisch Studienzugriff oder das Recht zur Studienerstellung. Bitten "
+"Sie die Studienleitung, Sie einer bestehenden Studie hinzuzufügen, oder beantragen Sie "
+"Researcher-Zugriff für neue Studien und Fragebögen. Kontotypen und Studienrollen erklärt "
+":ref:`Rollen und Berechtigungen <jdash-permissions>`."
+
+#: JTrack_Dashboard.rst:111
+msgid "Registration form for a JDash account"
+msgstr "Registrierungsformular für ein JDash-Konto"
+
+#: JTrack_Dashboard.rst:117
+msgid "Profile"
+msgstr "Profil"
+
+#: JTrack_Dashboard.rst:119
+msgid ""
+"Once logged in click **Profile** in the sidebar to review your account information or to update "
+"your password via **Change password**."
+msgstr ""
+"Klicken Sie nach der Anmeldung auf **Profil** in der Seitenleiste, um Ihre Kontodaten zu prüfen "
+"oder über **Passwort ändern** Ihr Passwort zu ändern."
+
+#: JTrack_Dashboard.rst:122
+msgid "Account profile with a Change password button"
+msgstr "Kontoprofil mit Schaltfläche zum Ändern des Passworts"
+
+#: JTrack_Dashboard.rst:130
+msgid "Roles & Permissions"
+msgstr "Rollen und Berechtigungen"
+
+#: JTrack_Dashboard.rst:132
+msgid ""
+"Account type and study membership control two separate levels of access. **✓** means permitted; "
+"**✗** means not permitted."
+msgstr ""
+"Kontotyp und Studienmitgliedschaft steuern zwei getrennte Zugriffsebenen. **✓** bedeutet erlaubt,"
+" **✗** bedeutet nicht erlaubt."
+
+#: JTrack_Dashboard.rst:135
+msgid "**Account-level access**"
+msgstr "**Zugriff auf Kontoebene**"
+
+#: JTrack_Dashboard.rst:137
+msgid ""
+"Account type determines who can create studies and surveys and who can administer the platform. "
+"It does not automatically grant access to existing studies, except for Administrators."
+msgstr ""
+"Der Kontotyp legt fest, wer Studien und Fragebögen erstellen und die Plattform verwalten darf. "
+"Mit Ausnahme der Administration gewährt er keinen automatischen Zugriff auf bestehende Studien."
+
+#: JTrack_Dashboard.rst:146 JTrack_Dashboard.rst:182
+msgid "Permission"
+msgstr "Berechtigung"
+
+#: JTrack_Dashboard.rst:147
+msgid "Registered User"
+msgstr "Registrierte Nutzerin / registrierter Nutzer"
+
+#: JTrack_Dashboard.rst:148
+msgid "Researcher"
+msgstr "Forschende (Researcher)"
+
+#: JTrack_Dashboard.rst:149
+msgid "Administrator"
+msgstr "Administration"
+
+#: JTrack_Dashboard.rst:150
+msgid "Create studies and surveys"
+msgstr "Studien und Fragebögen erstellen"
+
+#: JTrack_Dashboard.rst:151 JTrack_Dashboard.rst:159 JTrack_Dashboard.rst:160 JTrack_Dashboard.rst:163
+#: JTrack_Dashboard.rst:164 JTrack_Dashboard.rst:197 JTrack_Dashboard.rst:201 JTrack_Dashboard.rst:205
+#: JTrack_Dashboard.rst:209 JTrack_Dashboard.rst:212 JTrack_Dashboard.rst:213 JTrack_Dashboard.rst:216
+#: JTrack_Dashboard.rst:217 JTrack_Dashboard.rst:220 JTrack_Dashboard.rst:221
+msgid "✗"
+msgstr "✗"
+
+#: JTrack_Dashboard.rst:152 JTrack_Dashboard.rst:153 JTrack_Dashboard.rst:155 JTrack_Dashboard.rst:156
+#: JTrack_Dashboard.rst:157 JTrack_Dashboard.rst:161 JTrack_Dashboard.rst:165 JTrack_Dashboard.rst:187
+#: JTrack_Dashboard.rst:188 JTrack_Dashboard.rst:189 JTrack_Dashboard.rst:191 JTrack_Dashboard.rst:192
+#: JTrack_Dashboard.rst:193 JTrack_Dashboard.rst:195 JTrack_Dashboard.rst:196 JTrack_Dashboard.rst:199
+#: JTrack_Dashboard.rst:200 JTrack_Dashboard.rst:203 JTrack_Dashboard.rst:204 JTrack_Dashboard.rst:207
+#: JTrack_Dashboard.rst:208 JTrack_Dashboard.rst:211 JTrack_Dashboard.rst:215 JTrack_Dashboard.rst:219
+msgid "✓"
+msgstr "✓"
+
+#: JTrack_Dashboard.rst:154
+msgid "Access studies with assigned membership"
+msgstr "Mit zugewiesener Mitgliedschaft auf Studien zugreifen"
+
+#: JTrack_Dashboard.rst:158
+msgid "Access all studies without membership"
+msgstr "Ohne Mitgliedschaft auf alle Studien zugreifen"
+
+#: JTrack_Dashboard.rst:162
+msgid "Manage platform users"
+msgstr "Plattformkonten verwalten"
+
+#: JTrack_Dashboard.rst:167
+msgid ""
+"A Registered User without study membership can access their profile and request Researcher access"
+" by contacting `Jona M. Fischer <mailto:j.fischer@fz-juelich.de>`_ or `Mamaka Narava "
+"<mailto:m.narava@fz-juelich.de>`_. Administrators have platform-wide access and do not need "
+"individual study memberships."
+msgstr ""
+"Registrierte Nutzende ohne Studienmitgliedschaft können ihr Profil öffnen und Researcher-Zugriff "
+"bei `Jona M. Fischer <mailto:j.fischer@fz-juelich.de>`_ oder `Mamaka Narava <mailto:m.narava@fz-"
+"juelich.de>`_ beantragen. Die Administration hat plattformweiten Zugriff und benötigt keine "
+"einzelnen Studienmitgliedschaften."
+
+#: JTrack_Dashboard.rst:172
+msgid "**Study membership access**"
+msgstr "**Zugriff durch Studienmitgliedschaft**"
+
+#: JTrack_Dashboard.rst:174
+msgid "For users with study membership, the assigned role determines what they can do within that study."
+msgstr ""
+"Bei Studienmitgliedern bestimmt die zugewiesene Rolle, welche Aktionen erlaubt sind. Die deutsche"
+" Oberfläche bezeichnet Principal Investigator als **Hauptprüfer/in**, Investigator als "
+"**Prüfer/in** und Viewer als **Betrachter/in**. Die folgende Tabelle unterscheidet QR-Code-"
+"Downloads von Studiendatenexporten."
+
+#: JTrack_Dashboard.rst:183
+msgid "Principal Investigator"
+msgstr "Hauptprüfer/in (Principal Investigator)"
+
+#: JTrack_Dashboard.rst:184
+msgid "Investigator"
+msgstr "Prüfer/in (Investigator)"
+
+#: JTrack_Dashboard.rst:185
+msgid "Viewer"
+msgstr "Betrachter/in (Viewer)"
+
+#: JTrack_Dashboard.rst:186
+msgid "View study information, analytics, and audit history"
+msgstr "Studieninformationen, Analysen und Prüfverlauf ansehen"
+
+#: JTrack_Dashboard.rst:190
+msgid "Download QR codes"
+msgstr "QR-Codes herunterladen"
+
+#: JTrack_Dashboard.rst:194
+msgid "Download study data (sensor and EMA exports)"
+msgstr "Studiendaten herunterladen (Sensor- und EMA-Exporte)"
+
+#: JTrack_Dashboard.rst:198
+msgid "Edit study configuration and surveys"
+msgstr "Studienkonfiguration und Fragebögen bearbeiten"
+
+#: JTrack_Dashboard.rst:202
+msgid "Update subject status"
+msgstr "Teilnehmerstatus aktualisieren"
+
+#: JTrack_Dashboard.rst:206
+msgid "Send notifications"
+msgstr "Mitteilungen senden"
+
+#: JTrack_Dashboard.rst:210
+msgid "Remove subjects"
+msgstr "Teilnehmende entfernen"
+
+#: JTrack_Dashboard.rst:214
+msgid "Delete subject data"
+msgstr "Teilnehmerdaten löschen"
+
+#: JTrack_Dashboard.rst:218
+msgid "Manage study access"
+msgstr "Studienzugriff verwalten"
+
+#: JTrack_Dashboard.rst:223
+msgid ""
+"For example, a Researcher assigned as a Viewer can create their own studies but can only view the"
+" study where they hold Viewer membership. An Investigator can edit an assigned study and update "
+"subject status, but cannot remove subjects or delete their data."
+msgstr ""
+"Ein Researcher mit Viewer-Mitgliedschaft kann beispielsweise eigene Studien erstellen, die "
+"zugewiesene Studie aber nur ansehen. Investigators können eine zugewiesene Studie bearbeiten und "
+"den Teilnehmerstatus aktualisieren, jedoch keine Teilnehmenden entfernen oder deren Daten "
+"löschen."
+
+#: JTrack_Dashboard.rst:228
+msgid ""
+"To grant access as a Principal Investigator, select the study (1), search for an existing "
+"username under **Registered user**, choose a **Role**, and click **Add user** (2). Review the "
+"membership table to check the assigned role."
+msgstr ""
+"Wählen Sie als **Hauptprüfer/in** die Studie (1), suchen Sie unter **Registrierter Benutzer** "
+"nach Name oder Benutzername, wählen Sie eine **Rolle** und klicken Sie auf **Benutzer "
+"hinzufügen** (2). Prüfen Sie die zugewiesene Rolle in der Mitgliedschaftstabelle."
+
+#: JTrack_Dashboard.rst:232
+msgid "Study access page with study selection, user and role controls, and memberships"
+msgstr "Zugriffsverwaltung mit Studienauswahl, Nutzer- und Rollenfeldern sowie Mitgliedschaften"
+
+#: JTrack_Dashboard.rst:240
+msgid "Studies"
+msgstr "Studien"
+
+#: JTrack_Dashboard.rst:242
+msgid ""
+"The **Studies** tab shows the studies you can access. Use search, the sensor filter, and sorting "
+"to find a study, or switch between **Grid** and **List** views. Available actions depend on your "
+"study role."
+msgstr ""
+"Der Reiter **Studien** zeigt zugängliche Studien. Nutzen Sie Suche, Sensorfilter und Sortierung "
+"oder wechseln Sie zwischen **Raster**- und **Liste**-Ansicht. Verfügbare Aktionen hängen von "
+"Ihrer Studienrolle ab."
+
+#: JTrack_Dashboard.rst:246
+msgid "Studies grid with filters and numbered study actions"
+msgstr "Studienraster mit Filtern und nummerierten Studienaktionen"
+
+#: JTrack_Dashboard.rst:253
+msgid "**Study actions:**"
+msgstr "**Studienaktionen:**"
+
+#: JTrack_Dashboard.rst:255
+msgid ":ref:`(1) – Add Study <create-study>`"
+msgstr ":ref:`(1) – Add Study <create-study>`"
+
+#: JTrack_Dashboard.rst:256
+msgid ":ref:`(2) – View <study-details-subjects-view>`"
+msgstr ":ref:`(2) – View <study-details-subjects-view>`"
+
+#: JTrack_Dashboard.rst:257
+msgid ":ref:`(3) – Edit <edit-study>`"
+msgstr ":ref:`(3) – Edit <edit-study>`"
+
+# | msgid ":ref:`(4) – QC <audit-study>`"
+#: JTrack_Dashboard.rst:258
+msgid ":ref:`(4) – Quality Checks <audit-study>`"
+msgstr ":ref:`(4) – Qualitätsprüfung <audit-study>`"
+
+#: JTrack_Dashboard.rst:263
+msgid "Create New Study"
+msgstr "Neue Studie erstellen"
+
+#: JTrack_Dashboard.rst:265
+msgid ""
+"Click **Add Study** to define the study settings and the data participants will provide. "
+"Configure the components required by your protocol."
+msgstr ""
+"Klicken Sie auf **Studie anlegen**, um Studieneinstellungen und die von Teilnehmenden "
+"bereitzustellenden Daten festzulegen. Konfigurieren Sie die im Protokoll benötigten Komponenten."
+
+#: JTrack_Dashboard.rst:268
+msgid "Study creation form with general settings and optional tracking and EMA sections"
+msgstr "Studienformular mit allgemeinen Einstellungen und optionalen Tracking- und EMA-Bereichen"
+
+#: JTrack_Dashboard.rst:275
+msgid "**Study components:**"
+msgstr "**Studienkomponenten:**"
+
+#: JTrack_Dashboard.rst:277
+msgid ":ref:`General <general>` (the **Test study** toggle is marked 1)"
+msgstr ":ref:`Allgemein <general>` (der Schalter **Teststudie** ist mit 1 markiert)"
+
+#: JTrack_Dashboard.rst:278
+msgid ":ref:`Passive Tracking (2) <passive-tracking>`"
+msgstr ":ref:`Passives Tracking (2) <passive-tracking>`"
+
+#: JTrack_Dashboard.rst:279
+msgid ":ref:`Active Tracking (3) <active-tracking>`"
+msgstr ":ref:`Aktives Tracking (3) <active-tracking>`"
+
+#: JTrack_Dashboard.rst:280
+msgid ":ref:`Ecological Momentary Assessment (EMA) (4) <ema-conf>`"
+msgstr ":ref:`Ecological Momentary Assessment (EMA) (4) <ema-conf>`"
+
+# | msgid ":ref:`Wearable Devices <wearables>`"
+#: JTrack_Dashboard.rst:281
+msgid ":ref:`Wearable Devices (5) <wearables>`"
+msgstr ":ref:`Wearable-Geräte (5) <wearables>`"
+
+#: JTrack_Dashboard.rst:286
+msgid "General"
+msgstr "Allgemein"
+
+#: JTrack_Dashboard.rst:288
+msgid ""
+"Choose a **Study name** without spaces or special characters, such as ``MyStudy_01`` instead of "
+"``My Study 01``. The name identifies the study and cannot be changed after creation."
+msgstr ""
+"Wählen Sie einen **Studienname** ohne Leer- oder Sonderzeichen, beispielsweise ``MyStudy_01`` "
+"statt ``My Study 01``. Der Name identifiziert die Studie und kann nach Erstellung nicht geändert "
+"werden."
+
+#: JTrack_Dashboard.rst:292
+msgid ""
+"Set **Study duration** to the expected number of recording days for each participant. **Number of"
+" subjects** is the recruitment target; to create additional participant IDs later, use "
+":ref:`participant management <subject-management>`."
+msgstr ""
+"Setzen Sie **Studiendauer** auf die erwarteten Aufzeichnungstage pro Person. **Anzahl der "
+"Probanden** ist das Rekrutierungsziel. Zusätzliche Teilnehmerkennungen erstellen Sie später über "
+"die :ref:`Teilnehmerverwaltung <subject-management>`."
+
+#: JTrack_Dashboard.rst:296
+msgid ""
+"Enable **Test study** (1) for a pilot or test study. Use **Study description** to summarize the "
+"research objective, participant group, and protocol for the study team."
+msgstr ""
+"Aktivieren Sie **Teststudie** (1) für eine Pilot- oder Teststudie. Fassen Sie unter "
+"**Studienbeschreibung** Forschungsziel, Teilnehmergruppe und Protokoll für das Studienteam "
+"zusammen."
+
+#: JTrack_Dashboard.rst:303
+msgid "Passive Tracking"
+msgstr "Passives Tracking"
+
+#: JTrack_Dashboard.rst:305
+msgid ""
+"Passive tracking collects data in the background through :doc:`JTrack Social <Social>`. See "
+":ref:`Permissions by Sensor <social-permissions>` for participant setup and the :ref:`platform "
+"comparison <sensor-comparison>` for sensor availability."
+msgstr ""
+"Passives Tracking erfasst über :doc:`JTrack Social <Social>` Daten im Hintergrund. Zur "
+"Einrichtung siehe :ref:`Berechtigungen nach Sensor <social-permissions>`, zur Sensorverfügbarkeit"
+" den :ref:`Plattformvergleich <sensor-comparison>`."
+
+#: JTrack_Dashboard.rst:309
+msgid "Enable **Show passive sensors**."
+msgstr "Aktivieren Sie **Show passive sensors**."
+
+#: JTrack_Dashboard.rst:310
+msgid "Select the measurements required by your protocol and click **Add**."
+msgstr "Wählen Sie die benötigten Messungen und klicken Sie auf **Add**."
+
+#: JTrack_Dashboard.rst:311
+msgid "Review the selected sensors in the table; use × to remove a selection."
+msgstr "Prüfen Sie die Sensortabelle; mit × entfernen Sie eine Auswahl."
+
+#: JTrack_Dashboard.rst:313
+msgid "Passive sensor selection and table of sensors added to the study"
+msgstr "Auswahl passiver Sensoren und Tabelle hinzugefügter Studiensensoren"
+
+#: JTrack_Dashboard.rst:321
+msgid "Active Tracking"
+msgstr "Aktives Tracking"
+
+#: JTrack_Dashboard.rst:323
+msgid ""
+"Active Tracking associates sensor recordings with tasks performed by participants. In JTrack "
+"Social, participants access this feature as **Active Labeling**."
+msgstr ""
+"Aktives Tracking verknüpft Sensoraufnahmen mit von Teilnehmenden ausgeführten Aufgaben. In JTrack"
+" Social heißt diese Funktion **Active Labeling**."
+
+#: JTrack_Dashboard.rst:327
+msgid "Enable **Show active labels**."
+msgstr "Aktivieren Sie **Show active labels**."
+
+#: JTrack_Dashboard.rst:328
+msgid ""
+"Set the **Default Recording Frequency** for continuously recorded sensors. Hertz (Hz) means "
+"measurements per second: 100 Hz records 100 measurements per second."
+msgstr ""
+"Legen Sie die **Default Recording Frequency** für kontinuierlich erfasste Sensoren fest. Hertz "
+"(Hz) bedeutet Messwerte pro Sekunde: 100 Hz entspricht 100 Messwerten pro Sekunde."
+
+#: JTrack_Dashboard.rst:331
+msgid "Select the required active sensors and click **Add**. Use × to remove a selection from the table."
+msgstr ""
+"Wählen Sie aktive Sensoren und klicken Sie auf **Add**. Mit × entfernen Sie eine Auswahl aus der "
+"Tabelle."
+
+#: JTrack_Dashboard.rst:333
+msgid "Configure tasks and participant instructions as described below."
+msgstr "Konfigurieren Sie Aufgaben und Anweisungen wie nachfolgend beschrieben."
+
+#: JTrack_Dashboard.rst:335
+msgid "Active tracking configuration with default recording frequency and selected sensors"
+msgstr "Aktives Tracking mit Standardfrequenz und ausgewählten Sensoren"
+
+#: JTrack_Dashboard.rst:342
+msgid ""
+"At least one active sensor must be selected to enable Active Labeling. Higher recording "
+"frequencies increase battery use and storage requirements; choose a rate appropriate for your "
+"protocol and devices."
+msgstr ""
+"Für Active Labeling muss mindestens ein aktiver Sensor ausgewählt sein. Höhere Frequenzen erhöhen"
+" Akkuverbrauch und Speicherbedarf. Wählen Sie eine für Protokoll und Geräte geeignete Rate."
+
+#: JTrack_Dashboard.rst:346
+msgid "**Configure tasks**"
+msgstr "**Aufgaben konfigurieren**"
+
+#: JTrack_Dashboard.rst:348
+msgid ""
+"Click **Add task** for each activity participants should perform. Use a short, recognizable name "
+"and distinguish instructions for preparing from instructions for performing the task."
+msgstr ""
+"Klicken Sie für jede Aktivität auf **Neue Aufgabe**. Verwenden Sie kurze, erkennbare Namen und "
+"unterscheiden Sie Vorbereitungs- und Ausführungsanweisungen."
+
+#: JTrack_Dashboard.rst:352
+msgid ""
+"For example, a task named **Sudoku** can give participants **5 seconds** of preparation time with"
+" the instruction “Switch to the Sudoku app,” followed by **300 seconds** of recording with the "
+"task instruction “Play Sudoku for five minutes.” Preparation and task durations are entered in "
+"seconds; preparation instructions are optional."
+msgstr ""
+"Eine Aufgabe **Sudoku** könnte beispielsweise **5 Sekunden** Vorbereitung mit „Zur Sudoku-App "
+"wechseln“ und danach **300 Sekunden** Aufnahme mit „Fünf Minuten Sudoku spielen“ vorsehen. "
+"Vorbereitungs- und Aufgabendauer werden in Sekunden eingegeben; Vorbereitungsanweisungen sind "
+"optional."
+
+#: JTrack_Dashboard.rst:358
+msgid "Two task forms showing separate preparation times, recording durations, and instructions"
+msgstr "Zwei Aufgabenformulare mit getrennten Vorbereitungszeiten, Aufnahmedauern und Anweisungen"
+
+#: JTrack_Dashboard.rst:363
+msgid ""
+"Participants access Active Labeling from the main view of JTrack Social on :ref:`Active Labeling "
+"guide <active-labeling-ios>`, which also explains task instructions and the participant workflow."
+msgstr ""
+"Teilnehmende öffnen Active Labeling in der Hauptansicht von JTrack Social. Die :ref:`Active-"
+"Labeling-Anleitung <active-labeling-ios>` erklärt Anweisungen und Teilnahmeablauf."
+
+#: JTrack_Dashboard.rst:370
+msgid "EMA (Ecological Momentary Assessment)"
+msgstr "EMA (Ecological Momentary Assessment)"
+
+#: JTrack_Dashboard.rst:372
+msgid "Enable **EMA** to assign a questionnaire to the study, then choose one of two ways to provide it:"
+msgstr ""
+"Aktivieren Sie **EMA**, um einen Fragebogen zuzuweisen, und wählen Sie eine von zwei "
+"Möglichkeiten:"
+
+#: JTrack_Dashboard.rst:375
+msgid ""
+"Select an existing questionnaire under **Survey title**. See :ref:`Create Survey <create-survey>`"
+" to prepare one first."
+msgstr ""
+"Wählen Sie unter **Survey title** einen vorhandenen Fragebogen. Zur Vorbereitung siehe "
+":ref:`Fragebogen erstellen <create-survey>`."
+
+#: JTrack_Dashboard.rst:377
+msgid "Upload a survey JSON file instead. The file must follow the JDash/JTrack EMA+ survey schema."
+msgstr ""
+"Laden Sie alternativ eine Fragebogen-JSON-Datei hoch. Sie muss dem JDash/JTrack-"
+"EMA+-Fragebogenschema entsprechen."
+
+#: JTrack_Dashboard.rst:380
+msgid ""
+"If questions use images, also upload a ZIP archive containing the image files. Filenames must "
+"match the ``Image Url`` values in the survey questions. Leave EMA disabled if the study does not "
+"collect questionnaire responses. For the participant workflow, see :doc:`JTrack EMA+ <EMA>`; for "
+"reminder settings, see :ref:`EMA calendar reminders <ema-calendar-reminders>`."
+msgstr ""
+"Bei Fragen mit Bildern laden Sie zusätzlich ein ZIP-Archiv mit den Bilddateien hoch. Dateinamen "
+"müssen den ``Image Url``-Werten der Fragen entsprechen. Lassen Sie EMA deaktiviert, wenn keine "
+"Fragebogenantworten erhoben werden. Zum Teilnahmeablauf siehe :doc:`JTrack EMA+ <EMA>`, zu "
+"Erinnerungen :ref:`EMA-Kalendererinnerungen <ema-calendar-reminders>`."
+
+#: JTrack_Dashboard.rst:386
+msgid "EMA configuration with an existing-survey selector, JSON upload, and image ZIP upload"
+msgstr "EMA-Konfiguration mit Fragebogenauswahl, JSON-Upload und Bild-ZIP-Upload"
+
+#: JTrack_Dashboard.rst:394
+msgid "Wearable Devices"
+msgstr "Wearables"
+
+#: JTrack_Dashboard.rst:396
+msgid "Configure wearable measurements alongside mobile sensor data and EMA responses:"
+msgstr "Konfigurieren Sie Wearable-Messwerte zusätzlich zu Smartphone-Sensordaten und EMA-Antworten:"
+
+#: JTrack_Dashboard.rst:398
+msgid "Enable **Show wearables** and click **Add wearable device**."
+msgstr "Aktivieren Sie **Wearables anzeigen** und klicken Sie auf **Wearable-Gerät hinzufügen**."
+
+#: JTrack_Dashboard.rst:399
+msgid "Select the **Device name** for the model participants will use."
+msgstr "Wählen Sie unter **Gerätename** das vorgesehene Modell."
+
+#: JTrack_Dashboard.rst:400
+msgid "Select measurements under **Sensors for this device** and click **Add**."
+msgstr "Wählen Sie unter **Sensoren für dieses Gerät** Messungen und klicken Sie auf **Hinzufügen**."
+
+#: JTrack_Dashboard.rst:401
+msgid "Set the sampling interval for each selected sensor. Use × to remove a sensor."
+msgstr "Legen Sie für jeden Sensor das Abtastintervall fest. Mit × entfernen Sie einen Sensor."
+
+#: JTrack_Dashboard.rst:403
+msgid ""
+"The wearable **Sampling rate** values shown here are time intervals: ``1 min`` means one minute "
+"between recordings. Active sensor frequencies in Hz instead specify measurements per second. The "
+"**Unit** column identifies what each sensor measures."
+msgstr ""
+"Die hier angezeigten **Sampling rate**-Werte sind Zeitintervalle: ``1 min`` bedeutet eine Minute "
+"zwischen Messungen. Aktive Sensorfrequenzen in Hz geben dagegen Messwerte pro Sekunde an. "
+"**Unit** bezeichnet die Maßeinheit."
+
+#: JTrack_Dashboard.rst:408
+msgid "Wearable device configuration with selected sensors, sampling intervals, and units"
+msgstr "Wearable-Konfiguration mit Sensoren, Abtastintervallen und Einheiten"
+
+#: JTrack_Dashboard.rst:415
+msgid ""
+"Sensor availability depends on the device and integration. Raw PPG and other high-frequency "
+"signals may require a compatible Garmin model and SDK license. Selecting a signal in JDash does "
+"not guarantee that every watch can provide it. Higher-frequency data also increases storage and "
+"processing requirements."
+msgstr ""
+"Sensorverfügbarkeit hängt von Gerät und Integration ab. Rohe PPG- und andere hochfrequente "
+"Signale können ein kompatibles Garmin-Modell und eine SDK-Lizenz erfordern. Die Auswahl in JDash "
+"garantiert nicht, dass jede Uhr das Signal liefert. Höhere Frequenzen erhöhen außerdem Speicher- "
+"und Verarbeitungsbedarf."
+
+#: JTrack_Dashboard.rst:421
+msgid ""
+"See :doc:`Garmin Integration <Garmin_Integration>` for compatible workflows, processing details, "
+"and device limitations."
+msgstr ""
+"Unterstützte Abläufe, Verarbeitung und Geräteeinschränkungen finden Sie unter :doc:`Garmin-"
+"Integration <Garmin_Integration>`."
+
+#: JTrack_Dashboard.rst:427
+msgid "Study Details"
+msgstr "Studiendetails"
+
+#: JTrack_Dashboard.rst:429
+msgid ""
+"Click **View** on a study to review its configuration and manage participants. Check the "
+"recording duration, recruitment target, and selected sensors before preparing participant "
+"enrollment."
+msgstr ""
+"Klicken Sie bei einer Studie auf **Übersicht**, um Konfiguration und Teilnehmende zu verwalten. "
+"Prüfen Sie vor der Anmeldung Aufzeichnungsdauer, Rekrutierungsziel und Sensoren."
+
+#: JTrack_Dashboard.rst:433
+msgid ""
+"Study details with seven numbered areas: data download, review tools, EMA, assigned members, "
+"status report, participant actions, and subject table"
+msgstr ""
+"Studiendetails mit sieben Bereichen: Download, Prüfwerkzeuge, EMA, Mitglieder, Statusbericht, "
+"Teilnehmeraktionen und Teilnehmertabelle"
+
+#: JTrack_Dashboard.rst:440
+msgid "**Study details actions:**"
+msgstr "**Aktionen der Studiendetails:**"
+
+#: JTrack_Dashboard.rst:442
+msgid ""
+"**Download data (1):** request an export of collected sensor or EMA data; download instructions "
+"are sent by email. See :ref:`Data Export <data-export>` for formats and :ref:`Roles & Permissions"
+" <jdash-permissions>` for access."
+msgstr ""
+"**Download data (1):** Export erhobener Sensor- oder EMA-Daten anfordern; Downloadhinweise kommen"
+" per E-Mail. Formate siehe :ref:`Datenexport <data-export>`, Zugriff siehe :ref:`Rollen und "
+"Berechtigungen <jdash-permissions>`."
+
+# | msgid "" "**Review tools (2):** open **EMA delivery** to review EMA notification delivery,
+# | :ref:`History " "<history-study>` to inspect recorded study changes, or :ref:`QC <audit-study>`
+# for
+# | the quality-" "control checklist."
+#: JTrack_Dashboard.rst:445
+msgid ""
+"**Review tools (2):** open **EMA delivery** to review EMA notification delivery, :ref:`Activity "
+"Log <history-study>` to inspect recorded study changes, or :ref:`Quality Checks <audit-study>` "
+"for automated validation. **Conclude study** ends the study; **Help** opens contextual guidance."
+msgstr ""
+"**Prüfwerkzeuge (2):** **EMA delivery** prüft die Zustellung von EMA-Mitteilungen. "
+":ref:`Aktivitätsprotokoll <history-study>` zeigt Studienänderungen, :ref:`Qualitätsprüfung "
+"<audit-study>` führt automatische Prüfungen durch. **Studie beenden** schließt die Studie ab; "
+"**Help** öffnet kontextbezogene Hilfe."
+
+#: JTrack_Dashboard.rst:449
+msgid ""
+"**EMA (3):** inspect the questionnaire assigned to the study. See the :ref:`survey editor "
+"<survey-edit-view>` for question configuration."
+msgstr ""
+"**EMA (3):** Zugewiesenen Fragebogen prüfen. Zur Fragenkonfiguration siehe :ref:`Survey Editor "
+"<survey-edit-view>`."
+
+#: JTrack_Dashboard.rst:451
+msgid ""
+":ref:`Assigned members (4) <study-assigned-members>`: review who has access to the study and open"
+" membership management."
+msgstr ""
+":ref:`Zugewiesene Mitglieder (4) <study-assigned-members>`: Studienzugriff prüfen und "
+"Mitgliedschaften verwalten."
+
+#: JTrack_Dashboard.rst:453
+msgid ""
+":ref:`Study status (5) <study-status>`: review reported sensor and permission checks and identify"
+" participants who may need follow-up."
+msgstr ""
+":ref:`Studienstatus (5) <study-status>`: Gemeldete Sensor- und Berechtigungsprüfungen ansehen und"
+" möglichen Nachbetreuungsbedarf erkennen."
+
+# | msgid "" ":ref:`Participant actions (6) <subject-management>`: add participants, prepare QR codes,
+# | send " "notifications, or change participant status."
+#: JTrack_Dashboard.rst:455
+msgid ""
+":ref:`Participant actions (6) <subject-management>`: download or generate QR codes, send "
+"notifications, or change participant status. **Add subjects** is now in the **Total number of "
+"subjects** card above these actions."
+msgstr ""
+":ref:`Teilnehmeraktionen (6) <subject-management>`: QR-Codes herunterladen oder erstellen, "
+"Benachrichtigungen senden oder den Status ändern. **Probanden hinzufügen** befindet sich jetzt in"
+" der darüberliegenden Karte **Gesamtzahl der Probanden**."
+
+#: JTrack_Dashboard.rst:458
+msgid ":ref:`Subject table (7) <subject-table>`: inspect participant records and received data."
+msgstr ":ref:`Teilnehmertabelle (7) <subject-table>`: Teilnehmerdatensätze und empfangene Daten prüfen."
+
+#: JTrack_Dashboard.rst:464
+msgid "Assigned members"
+msgstr "Zugewiesene Mitglieder"
+
+#: JTrack_Dashboard.rst:466
+msgid ""
+"Expand **Assigned Members** to review the study's memberships. Use the people icon to open access"
+" management. Study roles determine what each member can do; see :ref:`Roles & Permissions <jdash-"
+"permissions>` for permissions and instructions for adding members."
+msgstr ""
+"Klappen Sie **Zugewiesene Mitglieder** auf, um die Studienmitgliedschaften zu prüfen. Das "
+"Personensymbol öffnet die Zugriffsverwaltung. Studienrollen bestimmen die erlaubten Aktionen; "
+"Berechtigungen und Hinweise zum Hinzufügen finden Sie unter :ref:`Rollen und Berechtigungen "
+"<jdash-permissions>`."
+
+#: JTrack_Dashboard.rst:474
+msgid "Study Status"
+msgstr "Studienstatus"
+
+#: JTrack_Dashboard.rst:476
+msgid ""
+"Expand **Status report** for a summary of sensor and permission checks. The badge highlights the "
+"number of participants needing attention. Click the report icon to open the **Study status "
+"report** popup."
+msgstr ""
+"Klappen Sie **Status report** für die Übersicht der Sensor- und Berechtigungsprüfungen auf. Die "
+"Markierung zeigt die Anzahl der Personen mit Handlungsbedarf. Das Berichtssymbol öffnet das Popup"
+" **Study status report**."
+
+#: JTrack_Dashboard.rst:480
+msgid ""
+"Study status report with sensor and permission percentages, attention and no-report tabs, "
+"participant-specific findings, last report times, and a download button"
+msgstr ""
+"Studienstatusbericht mit Sensor- und Berechtigungsquoten, Reitern für Handlungsbedarf und "
+"fehlende Berichte, Einzelbefunden, Zeitstempeln und Download"
+
+#: JTrack_Dashboard.rst:485
+msgid ""
+"The report covers **currently enrolled participants**. **Sensors** summarizes reported sensor "
+"checks, while **Permissions** summarizes reported permission checks. Percentages use only "
+"participants who have submitted a status report. For example, the screenshot shows 14 reporting "
+"participants out of 33 enrolled: all 14 pass the sensor check, while 10 pass the permission check"
+" (71%). The remaining 19 participants are listed separately and are not counted as failures."
+msgstr ""
+"Der Bericht umfasst **aktuell angemeldete Teilnehmende**. **Sensors** fasst gemeldete "
+"Sensorprüfungen zusammen, **Permissions** die Berechtigungsprüfungen. Prozentwerte beziehen sich "
+"nur auf Personen mit eingegangenem Statusbericht. Im Screenshot haben 14 von 33 Personen "
+"berichtet: Alle 14 bestehen die Sensorprüfung, zehn die Berechtigungsprüfung (71 %). Die übrigen "
+"19 werden separat aufgeführt und nicht als fehlgeschlagene Prüfungen gezählt."
+
+#: JTrack_Dashboard.rst:492
+msgid ""
+"**Needs attention:** review the affected subject IDs, associated QR activation codes, sensor and "
+"permission findings, and each participant's **Last report** timestamp. In the example, four "
+"participants need a background-location permission check despite their sensors showing **Match**."
+msgstr ""
+"**Needs attention:** Prüfen Sie Subject IDs, zugehörige QR-Aktivierungscodes, Sensor- und "
+"Berechtigungsbefunde und den Zeitstempel **Last report**. Im Beispiel benötigen vier Personen "
+"eine Prüfung des Hintergrundstandorts, obwohl die Sensoren **Match** zeigen."
+
+#: JTrack_Dashboard.rst:496
+msgid ""
+"**No report yet:** identify enrolled participants for whom no status report is available. A "
+"missing report alone does not establish a sensor or permission problem."
+msgstr ""
+"**No report yet:** Zeigt angemeldete Personen ohne Statusbericht. Ein fehlender Bericht allein "
+"belegt kein Sensor- oder Berechtigungsproblem."
+
+#: JTrack_Dashboard.rst:499
+msgid "**Download report:** save the report for review and follow-up."
+msgstr "**Download report:** Speichert den Bericht für Prüfung und Nachbetreuung."
+
+#: JTrack_Dashboard.rst:501
+msgid ""
+"Check report timestamps before following up: status reports describe the last reported device "
+"state. They do not confirm that all measurement data has arrived. Use the :ref:`subject table "
+"<subject-table>` and :ref:`Compliance Monitoring <jdash-compliance-monitoring>` to inspect "
+"received data. For how the iOS app sends these reports, see :ref:`Weekly technical status report "
+"<social-weekly-status-report>`; for device checks, see :ref:`iOS troubleshooting <social-"
+"troubleshooting-ios>`."
+msgstr ""
+"Prüfen Sie vor der Nachbetreuung die Zeitstempel: Statusberichte beschreiben den zuletzt "
+"gemeldeten Gerätezustand. Sie bestätigen nicht den Eingang aller Messdaten. Verwenden Sie dazu "
+":ref:`Teilnehmertabelle <subject-table>` und :ref:`Compliance-Monitoring <jdash-compliance-"
+"monitoring>`. Zum Versand unter iOS siehe :ref:`Technischer Statusbericht <social-weekly-status-"
+"report>`, zu Geräteprüfungen :ref:`iOS-Fehlerbehebung <social-troubleshooting-ios>`."
+
+#: JTrack_Dashboard.rst:512
+msgid "Participant Management"
+msgstr "Teilnehmerverwaltung"
+
+# | msgid "" "Use **Add subjects** to create additional participant IDs. This is separate from editing
+# | the " "planned **Number of subjects** in the study configuration. The generated IDs follow the
+# study
+# | " "naming convention, for example ``Demo_Study_00005``."
+#: JTrack_Dashboard.rst:514
+msgid ""
+"Use **Add subjects** in the **Total number of subjects** summary card to create additional "
+"participant IDs. This is separate from editing the planned **Number of subjects** in the study "
+"configuration. The generated IDs follow the study naming convention, for example "
+"``Demo_Study_00005``."
+msgstr ""
+"Mit **Probanden hinzufügen** in der Übersichtskarte **Gesamtzahl der Probanden** erstellen Sie "
+"zusätzliche Teilnehmerkennungen. Dies ist unabhängig von der geplanten **Anzahl der Probanden** "
+"in der Konfiguration. Erzeugte Kennungen folgen der Studiennamenskonvention, etwa "
+"``Demo_Study_00005``."
+
+# | msgid "" "Use **Generate QR** for the ID range shown on the button, and the QR download control to
+# | obtain " "enrollment materials. Check the range before distributing the codes to participants.
+# | Enrollment " "instructions are available in the :doc:`JTrack Social <Social>` and :doc:`JTrack
+# EMA+
+# | <EMA>` " "guides."
+#: JTrack_Dashboard.rst:520
+msgid ""
+"Use **Generate QR codes** for the ID range shown on the button and **Download QR codes** to "
+"obtain enrollment materials. Check the range before distributing the codes to participants. "
+"Enrollment instructions are available in the :doc:`JTrack Social <Social>` and :doc:`JTrack EMA+ "
+"<EMA>` guides."
+msgstr ""
+"Verwenden Sie **QR-Codes erstellen** für den auf der Schaltfläche angezeigten ID-Bereich und "
+"**Download QR codes** zum Herunterladen der Anmeldematerialien. Prüfen Sie den Bereich vor der "
+"Ausgabe. Anmeldeanleitungen finden Sie unter :doc:`JTrack Social <Social>` und :doc:`JTrack EMA+ "
+"<EMA>`."
+
+#: JTrack_Dashboard.rst:525
+msgid "**Remove a subject**"
+msgstr "**Eine teilnehmende Person entfernen**"
+
+#: JTrack_Dashboard.rst:527
+msgid ""
+"Subject removal and subject data deletion require a Principal Investigator or Administrator. "
+"Investigators can update subject status but cannot perform either removal operation."
+msgstr ""
+"Das Entfernen von Teilnehmenden und Löschen ihrer Daten erfordert Principal Investigator oder "
+"Administrator. Investigators dürfen den Status aktualisieren, aber keine der beiden "
+"Entfernungsaktionen ausführen."
+
+#: JTrack_Dashboard.rst:531
+msgid ""
+"Click **Remove Subject** for the participant you want to remove, then choose how to handle their "
+"existing data:"
+msgstr ""
+"Klicken Sie für die betreffende Person auf **Remove Subject** und wählen Sie den Umgang mit "
+"vorhandenen Daten:"
+
+#: JTrack_Dashboard.rst:534
+msgid ""
+"**Remove and keep existing data:** stops new data from being added while retaining existing data "
+"as read-only."
+msgstr ""
+"**Remove and keep existing data:** Beendet das Hinzufügen neuer Daten und behält vorhandene Daten"
+" schreibgeschützt."
+
+#: JTrack_Dashboard.rst:536
+msgid ""
+"**Remove and delete subject data:** removes the participant's data and file references from the "
+"active study dataset. Use this option when deletion is requested."
+msgstr ""
+"**Remove and delete subject data:** Entfernt Daten und Dateiverweise aus dem aktiven "
+"Studiendatensatz. Verwenden Sie dies bei angeforderter Löschung."
+
+#: JTrack_Dashboard.rst:540
+msgid "Remove subject dialog offering removal with data retained or removal with data deletion"
+msgstr "Entfernungsdialog mit Beibehalten oder Löschen vorhandener Daten"
+
+#: JTrack_Dashboard.rst:545
+msgid "**Confirm data deletion**"
+msgstr "**Datenlöschung bestätigen**"
+
+#: JTrack_Dashboard.rst:547
+msgid "If you choose **Remove and delete subject data**:"
+msgstr "Bei Auswahl von **Remove and delete subject data**:"
+
+#: JTrack_Dashboard.rst:549
+msgid ""
+"Review **Subject IDs to delete** and the associated **QR codes and status**. Check that the "
+"selection contains only the intended participants."
+msgstr ""
+"Prüfen Sie **Subject IDs to delete** sowie die zugehörigen **QR codes and status**. Es dürfen nur"
+" die vorgesehenen Personen ausgewählt sein."
+
+#: JTrack_Dashboard.rst:551
+msgid "Select a **Removal reason**."
+msgstr "Wählen Sie einen **Removal reason**."
+
+#: JTrack_Dashboard.rst:552
+msgid ""
+"Read the deletion warning and select the acknowledgement that the active application data cannot "
+"be restored through JDash."
+msgstr ""
+"Lesen Sie die Löschwarnung und bestätigen Sie, dass die aktiven Anwendungsdaten über JDash nicht "
+"wiederhergestellt werden können."
+
+#: JTrack_Dashboard.rst:554
+msgid "Enter the confirmation text exactly as requested by the dialog."
+msgstr "Geben Sie den angeforderten Bestätigungstext genau ein."
+
+#: JTrack_Dashboard.rst:555
+msgid ""
+"Click **Delete subject data and remove** to complete the operation, or **Back** to return without"
+" confirming deletion."
+msgstr ""
+"Klicken Sie zum Abschluss auf **Delete subject data and remove** oder auf **Back**, um ohne "
+"Löschbestätigung zurückzukehren."
+
+#: JTrack_Dashboard.rst:558
+msgid ""
+"Subject data deletion form with selected IDs, removal reason, QR status, acknowledgement, and "
+"typed confirmation"
+msgstr "Löschformular mit IDs, Entfernungsgrund, QR-Status, Bestätigung und Eingabetext"
+
+#: JTrack_Dashboard.rst:565
+msgid ""
+"This option permanently deletes the selected participants' active study data from this study. "
+"After deletion, their QR codes can be reused for a new enrollment. Choose the keep-data option if"
+" existing recordings must remain available."
+msgstr ""
+"Diese Option löscht die aktiven Studiendaten der ausgewählten Personen dauerhaft aus dieser "
+"Studie. Danach können ihre QR-Codes für eine neue Anmeldung verwendet werden. Wählen Sie die "
+"Option mit Datenbeibehaltung, wenn vorhandene Aufnahmen verfügbar bleiben müssen."
+
+#: JTrack_Dashboard.rst:573
+msgid "Subject Table"
+msgstr "Teilnehmertabelle"
+
+# | msgid "" "Use the filters beneath the column headings to find a participant or restrict the view
+# by
+# | app, " "sensor information, or status. **App** distinguishes JTrack Social (``main``) from EMA
+# | (``ema``)." " A participant may have multiple entries, including records for different apps or
+# | repeated " "enrollments; inspect the individual entry before acting on it."
+#: JTrack_Dashboard.rst:575
+msgid ""
+"Use **Search subjects** above the table to search by subject ID, activation code, or app. Combine"
+" it with the **App**, **Sensor**, and **Status** filters; **Clear** resets the filters. The table"
+" shows 30 subjects per page in this example, so check the other pages when reviewing a larger "
+"cohort. **App** distinguishes JTrack Social (``main``) from EMA (``ema``). A participant may have"
+" multiple entries, including records for different apps or repeated enrollments; inspect the "
+"individual entry before acting on it."
+msgstr ""
+"Mit **Probanden suchen** oberhalb der Tabelle suchen Sie nach Teilnehmerkennung, Aktivierungscode"
+" oder App. Kombinieren Sie dies mit **App**, **Sensor** und **Status**; **Leeren** setzt die "
+"Filter zurück. Im Beispiel erscheinen 30 Personen pro Seite. Prüfen Sie bei größeren Gruppen auch"
+" weitere Seiten. **App** unterscheidet JTrack Social (``main``) von EMA (``ema``). Mehrere "
+"Einträge pro Person, etwa für verschiedene Apps oder wiederholte Anmeldungen, sind möglich. "
+"Prüfen Sie vor einer Aktion den einzelnen Eintrag."
+
+#: JTrack_Dashboard.rst:583
+msgid ""
+"Sensor badges use abbreviations such as ``at`` (activity), ``au`` (application usage), and ``lo``"
+" (location). Expand a row with **+** to inspect registration and departure dates, received batch "
+"counts, and the last-received timestamp for each sensor. These details help identify which "
+"recordings have arrived and which may need follow-up."
+msgstr ""
+"Sensorabzeichen verwenden Kürzel wie ``at`` (Aktivität), ``au`` (App-Nutzung) und ``lo`` "
+"(Standort). Klappen Sie eine Zeile mit **+** auf, um Anmelde-/Austrittsdatum, empfangene "
+"Datenpakete und letzten Eingangszeitstempel je Sensor zu prüfen. So erkennen Sie empfangene "
+"Aufnahmen und möglichen Nachbetreuungsbedarf."
+
+# | msgid "" "Use the refresh control to update the view or **Export table to CSV** to save the
+# | displayed table" " separately from the study data export."
+#: JTrack_Dashboard.rst:589
+msgid ""
+"Use the refresh control to update the view or **Export CSV** to save the displayed table "
+"separately from the study data export."
+msgstr ""
+"Aktualisieren Sie die Ansicht über die Aktualisierungsschaltfläche oder speichern Sie die "
+"angezeigte Tabelle mit **Export CSV** unabhängig vom Studiendatenexport."
+
+#: JTrack_Dashboard.rst:594
+msgid "**Send notification**"
+msgstr "**Mitteilung senden**"
+
+#: JTrack_Dashboard.rst:596
+msgid ""
+"Use **Send notification** in the participant actions to send reminders, instructions, or follow-"
+"up messages through the participant app."
+msgstr ""
+"Verwenden Sie **Benachrichtigung senden** in den Teilnehmeraktionen für Erinnerungen, Anweisungen"
+" oder Nachfragen über die App."
+
+#: JTrack_Dashboard.rst:599
+msgid "Enter a **Title** and the message in **Description**."
+msgstr "Geben Sie **Title** und Nachricht unter **Description** ein."
+
+#: JTrack_Dashboard.rst:600
+msgid ""
+"Under **Subjects**, type in **Filter subjects** to find and select recipients. Entries include "
+"the subject ID and app suffix, such as ``:main`` or ``:ema``; check both when choosing the "
+"intended app enrollment."
+msgstr ""
+"Suchen und wählen Sie unter **Subjects** über **Filter subjects** die Empfänger. Einträge "
+"enthalten Subject ID und App-Suffix wie ``:main`` oder ``:ema``. Prüfen Sie beides für die "
+"richtige App-Anmeldung."
+
+#: JTrack_Dashboard.rst:603
+msgid "Review the selected recipients and message before sending the notification."
+msgstr "Prüfen Sie vor dem Senden Empfängerauswahl und Nachricht."
+
+#: JTrack_Dashboard.rst:605
+msgid ""
+"Send notification dialog with title, description, and a searchable subject selector showing app-"
+"specific recipients"
+msgstr "Mitteilungsdialog mit Titel, Beschreibung und durchsuchbarer appbezogener Empfängerauswahl"
+
+#: JTrack_Dashboard.rst:612
+msgid ""
+"Delivery depends on the participant device's network connection and notification settings, so a "
+"message may not arrive immediately."
+msgstr ""
+"Die Zustellung hängt von Netzwerkverbindung und Mitteilungseinstellungen des Geräts ab. "
+"Nachrichten kommen daher möglicherweise verzögert an."
+
+#: JTrack_Dashboard.rst:617
+msgid "**Conclude study**"
+msgstr "**Studie abschließen**"
+
+#: JTrack_Dashboard.rst:619
+msgid ""
+"When data collection is complete, click **Conclude study** on the Study Details page. Review the "
+"confirmation dialog, then click **Confirm** to conclude the study or **Cancel** to leave it "
+"active."
+msgstr ""
+"Klicken Sie nach Ende der Datenerhebung auf der Detailseite auf **Studie beenden**. Prüfen Sie "
+"den Dialog und wählen Sie **Confirm** zum Abschluss oder **Cancel**, um die Studie aktiv zu "
+"lassen."
+
+#: JTrack_Dashboard.rst:623
+msgid ""
+"Conclude study confirmation explaining study archiving and inactive subjects, with Cancel and "
+"Confirm buttons"
+msgstr ""
+"Abschlussdialog mit Hinweisen zur Archivierung und inaktiven Teilnehmenden sowie Cancel und "
+"Confirm"
+
+#: JTrack_Dashboard.rst:628
+msgid ""
+"Concluding a study archives its study folder and marks the study as concluded. Its participants "
+"are no longer active in that study. This action does not perform the subject data deletion "
+"described under :ref:`participant management <subject-management>`."
+msgstr ""
+"Der Abschluss archiviert den Studienordner und markiert die Studie als abgeschlossen. Ihre "
+"Teilnehmenden sind dort nicht mehr aktiv. Dies führt nicht die unter :ref:`Teilnehmerverwaltung "
+"<subject-management>` beschriebene Datenlöschung aus."
+
+#: JTrack_Dashboard.rst:636
+msgid "Edit Study"
+msgstr "Studie bearbeiten"
+
+#: JTrack_Dashboard.rst:638
+msgid ""
+"Click **Edit** on a study to open its existing configuration. The form uses the same settings "
+"described under :ref:`Create New Study <create-study>`. Review the relevant component and save "
+"your changes."
+msgstr ""
+"**Bearbeiten** öffnet die bestehende Konfiguration. Das Formular verwendet die unter :ref:`Neue "
+"Studie erstellen <create-study>` beschriebenen Einstellungen. Prüfen Sie den gewünschten Bereich "
+"und speichern Sie die Änderungen."
+
+#: JTrack_Dashboard.rst:642
+msgid ""
+"Changing **Number of subjects** updates the recruitment target. To create additional participant "
+"IDs, use :ref:`participant management <subject-management>`. Saving updates the dashboard "
+"configuration; check enrolled apps after they synchronize to confirm the intended settings are in"
+" use."
+msgstr ""
+"**Anzahl der Probanden** ändert das Rekrutierungsziel. Zusätzliche Kennungen erstellen Sie in der"
+" :ref:`Teilnehmerverwaltung <subject-management>`. Speichern aktualisiert die Dashboard-"
+"Konfiguration. Prüfen Sie nach der Synchronisierung auf angemeldeten Apps, ob die vorgesehenen "
+"Einstellungen verwendet werden."
+
+#: JTrack_Dashboard.rst:649
+msgid "The study name is the fixed identifier and cannot be changed after creation."
+msgstr "Der Studienname ist die feste Kennung und kann nach Erstellung nicht geändert werden."
+
+#: JTrack_Dashboard.rst:654
+msgid "Audit / Quality Control"
+msgstr "Audit / Qualitätskontrolle"
+
+#: JTrack_Dashboard.rst:656
+msgid ""
+"Open **Quality Checks** from a study card or the Study Details toolbar before recruitment and "
+"during validation. JDash automatically checks the study setup and available test data. This "
+"replaces the earlier manually completed checklist."
+msgstr ""
+"Öffnen Sie vor der Rekrutierung und während der Validierung **Qualitätsprüfung** auf einer "
+"Studienkarte oder in den Studiendetails. JDash prüft Einrichtung und verfügbare Testdaten "
+"automatisch. Dies ersetzt die frühere manuell ausgefüllte Checkliste."
+
+#: JTrack_Dashboard.rst:660
+msgid ""
+"Under **QC test participants**, select one or more enrolled participant IDs. The page recommends "
+"testing with at least one Android device and one iOS device."
+msgstr ""
+"Wählen Sie unter **QC-Testteilnehmende** eine oder mehrere eingeschriebene Teilnehmerkennungen. "
+"Die Seite empfiehlt Tests mit mindestens einem Android- und einem iOS-Gerät."
+
+#: JTrack_Dashboard.rst:662
+msgid "Click **Save participants and run QC** to save the selection and run checks."
+msgstr ""
+"Klicken Sie auf **Teilnehmende speichern und QC ausführen**, um die Auswahl zu speichern und die "
+"Prüfungen zu starten."
+
+#: JTrack_Dashboard.rst:663
+msgid ""
+"Expand the **Android** and **iOS** panels to inspect detected test activations. **Waiting for "
+"enrollment** or **Waiting for test data** means the required evidence has not arrived; selecting "
+"an ID alone does not demonstrate a pass."
+msgstr ""
+"Klappen Sie **Android** und **iOS** auf, um erkannte Testaktivierungen zu prüfen. **Warten auf "
+"Einschreibung** oder **Warten auf Testdaten** bedeutet, dass die benötigten Nachweise noch "
+"fehlen. Eine ausgewählte ID allein belegt keine bestandene Prüfung."
+
+#: JTrack_Dashboard.rst:666
+msgid ""
+"Review **Study readiness** and the lists under **Checks passed**, **Need your action**, and "
+"**With technical team**. Follow up on each finding rather than treating an empty result list as a"
+" completed validation."
+msgstr ""
+"Prüfen Sie **Studienbereitschaft** und die Listen **Prüfungen bestanden**, **Ihre Aktion "
+"erforderlich** und **Beim technischen Team**. Verfolgen Sie jeden Befund, statt eine leere "
+"Ergebnisliste als abgeschlossene Validierung zu werten."
+
+#: JTrack_Dashboard.rst:669
+msgid ""
+"After resolving a finding or receiving new test data, click **Run QC again** and check **Last "
+"checked** to confirm the result's recency."
+msgstr ""
+"Klicken Sie nach behobenen Befunden oder neuen Testdaten auf **QC erneut ausführen** und prüfen "
+"Sie **Zuletzt geprüft**, um die Aktualität sicherzustellen."
+
+#: JTrack_Dashboard.rst:672
+msgid ""
+"Automated quality checks with test participant selection, Android and iOS activation panels, "
+"waiting status, readiness, result groups, and rerun control"
+msgstr ""
+"Automatische Qualitätsprüfung mit Testteilnehmerauswahl, Android-/iOS-Aktivierungen, Wartestatus,"
+" Bereitschaft, Ergebnisgruppen und erneuter Ausführung"
+
+#: JTrack_Dashboard.rst:679
+msgid ""
+"Analytics and exports can take up to **24 hours after enrollment**, as noted on the QC page. The "
+"screenshot's **0%** with **0 of 0 checks passed** and **Waiting for test data** is a waiting "
+"state, not evidence that checks have passed or failed. Check :ref:`received data <jdash-"
+"compliance-monitoring>` and test-device setup when results remain unavailable."
+msgstr ""
+"Analysen und Exporte können laut QC-Seite bis zu **24 Stunden nach der Einschreibung** benötigen."
+" Die gezeigten **0 %**, **0 von 0 automatischen Prüfungen bestanden** und **Warten auf "
+"Testdaten** sind ein Wartezustand, kein Nachweis bestandener oder fehlgeschlagener Prüfungen. "
+"Prüfen Sie bei ausbleibenden Ergebnissen den :ref:`Dateneingang <jdash-compliance-monitoring>` "
+"und die Testgeräteeinrichtung."
+
+#: JTrack_Dashboard.rst:688
+msgid "Study History"
+msgstr "Studienverlauf"
+
+#: JTrack_Dashboard.rst:690
+msgid ""
+"Open **Activity Log** in Study Details to inspect saved configurations or trace changes. The log "
+"separates **JSON versions** from **Audit history**; use **Back to overview** to return to the "
+"study."
+msgstr ""
+"Öffnen Sie **Aktivitätsprotokoll** in den Studiendetails, um gespeicherte Konfigurationen und "
+"Änderungen zu prüfen. Das Protokoll trennt **JSON-Versionen** und **Audit-Verlauf**. **Zurück zur"
+" Übersicht** führt zur Studie zurück."
+
+#: JTrack_Dashboard.rst:694
+msgid "**JSON versions**"
+msgstr "**JSON-Versionen**"
+
+#: JTrack_Dashboard.rst:696
+msgid ""
+"Use **Details** to inspect a saved study configuration or **Download** to save its JSON file. The"
+" **Current** badge identifies the current version. Earlier versions provide a reference when "
+"investigating how settings changed."
+msgstr ""
+"**Details** zeigt eine gespeicherte Studienkonfiguration, **Herunterladen** speichert ihre JSON-"
+"Datei. **Aktuell** markiert die aktuelle Version. Frühere Versionen helfen beim Nachvollziehen "
+"geänderter Einstellungen."
+
+#: JTrack_Dashboard.rst:700
+msgid "Saved study JSON versions with a Current badge, Details links, and Download buttons"
+msgstr "Gespeicherte JSON-Versionen mit Current-Markierung, Details und Download"
+
+#: JTrack_Dashboard.rst:705
+msgid "**Audit history**"
+msgstr "**Prüfverlauf**"
+
+#: JTrack_Dashboard.rst:707
+msgid ""
+"Switch to **Audit history** to see who changed an object and when. Use search, **Actor**, and "
+"**Action** filters (1) to narrow the records. In the table (2), **Changes** shows previous values"
+" in red and new values in green, allowing you to trace specific configuration changes."
+msgstr ""
+"Wechseln Sie zu **Audit-Verlauf**, um zu sehen, wer wann ein Objekt geändert hat. Suche sowie "
+"**Akteur**- und **Aktion**-Filter (1) grenzen die Einträge ein. In der Tabelle (2) zeigt "
+"**Changes** alte Werte rot und neue grün, um Änderungen nachzuverfolgen."
+
+#: JTrack_Dashboard.rst:712
+msgid "Audit history with actor and action filters and previous and new field values"
+msgstr "Prüfverlauf mit Akteur-/Aktionsfiltern sowie alten und neuen Feldwerten"
+
+#: JTrack_Dashboard.rst:720
+msgid "Surveys"
+msgstr "Fragebögen"
+
+#: JTrack_Dashboard.rst:722
+msgid ""
+"The **Surveys** tab manages questionnaires for :doc:`JTrack EMA+ <EMA>`. Find an existing survey "
+"with the search, category, and associated-study filters, or choose one of three starting points "
+"below."
+msgstr ""
+"Der Reiter **Umfragen** verwaltet Fragebögen für :doc:`JTrack EMA+ <EMA>`. Finden Sie vorhandene "
+"Fragebögen über Suche, Kategorie- und Studienfilter. Die zwei direkten Erstellungsmöglichkeiten "
+"sind **Umfrage anlegen** und **Aus Vorlage hochladen**; zusätzlich können Sie einen vorhandenen "
+"Fragebogen über seine Zeilenaktion duplizieren."
+
+#: JTrack_Dashboard.rst:726
+msgid ""
+"Surveys page with manual creation marked 1, template upload marked 2, and survey row actions "
+"marked 3"
+msgstr "Fragebogenseite mit manueller Erstellung (1), Vorlagen-Upload (2) und Zeilenaktionen (3)"
+
+#: JTrack_Dashboard.rst:733
+msgid "**Survey starting points:**"
+msgstr "**Ausgangspunkte für Fragebögen:**"
+
+#: JTrack_Dashboard.rst:735
+msgid ":ref:`Start from scratch (1) <create-survey>` using **New Survey**."
+msgstr ":ref:`Ohne Vorlage beginnen (1) <create-survey>` mit **Umfrage anlegen**."
+
+#: JTrack_Dashboard.rst:736
+msgid ":ref:`Start from a template (2) <upload-survey-json>` using **Download Template** and **Upload**."
+msgstr ""
+":ref:`Mit einer Vorlage beginnen (2) <upload-survey-json>` mit **Vorlage herunterladen** und "
+"**Upload**."
+
+#: JTrack_Dashboard.rst:738
+msgid ":ref:`Duplicate an existing survey (3) <duplicate-survey>` using the copy action in its row."
+msgstr ""
+":ref:`Vorhandenen Fragebogen duplizieren (3) <duplicate-survey>` über die Kopieraktion in der "
+"Zeile."
+
+#: JTrack_Dashboard.rst:741
+msgid ""
+"The other row actions (3) open the :ref:`Survey Editor <survey-edit-view>`, show its history, or "
+"delete it. Use the editor to review questions before assigning the questionnaire in :ref:`study "
+"EMA settings <ema-conf>`."
+msgstr ""
+"Weitere Zeilenaktionen (3) öffnen den :ref:`Survey Editor <survey-edit-view>`, zeigen den Verlauf"
+" oder löschen den Fragebogen. Prüfen Sie Fragen im Editor, bevor Sie den Fragebogen in den :ref"
+":`EMA-Studieneinstellungen <ema-conf>` zuweisen."
+
+#: JTrack_Dashboard.rst:749
+msgid "Start from Scratch"
+msgstr "Ohne Vorlage beginnen"
+
+#: JTrack_Dashboard.rst:751
+msgid ""
+"Click **New Survey** (1) to create an empty questionnaire. Enter a recognizable **Title** and a "
+"**Description** of its purpose. Choose **Horizontal** for side-to-side navigation or **Vertical**"
+" for a scrolling layout, then click **Create**."
+msgstr ""
+"Klicken Sie auf **Umfrage anlegen** (1), um einen leeren Fragebogen zu erstellen. Geben Sie im "
+"Dialog einen erkennbaren Titel und eine Beschreibung des Zwecks ein. **Horizontal** ermöglicht "
+"seitliches Navigieren, **Vertical** eine scrollbare Ansicht. Speichern Sie anschließend den neuen"
+" Fragebogen."
+
+#: JTrack_Dashboard.rst:756
+msgid "Create a New Survey dialog with title, description, scrolling options, and Create button"
+msgstr "Neuer-Fragebogen-Dialog mit Titel, Beschreibung, Scrolloptionen und Create"
+
+#: JTrack_Dashboard.rst:761
+msgid ""
+"Next, define :ref:`categories <survey-categories>` and :ref:`add questions <question-form>` in "
+"the :ref:`Survey Editor <survey-edit-view>`."
+msgstr ""
+"Definieren Sie danach :ref:`Kategorien <survey-categories>` und :ref:`fügen Sie Fragen hinzu "
+"<question-form>` im :ref:`Survey Editor <survey-edit-view>`."
+
+#: JTrack_Dashboard.rst:769
+msgid "Start from a Template"
+msgstr "Mit einer Vorlage beginnen"
+
+#: JTrack_Dashboard.rst:771
+msgid ""
+"Use **Download Template** (2) to prepare several questions outside the question editor, then "
+"choose the completed file and click **Upload**. The question template is a tab-separated text "
+"file, rather than a survey JSON file. A copy is available here: :download:`survey question "
+"template <_static/survey_question_template.txt>`. Use the dashboard's download for the latest "
+"version."
+msgstr ""
+"Bereiten Sie mit **Download Template** (2) mehrere Fragen außerhalb des Editors vor, wählen Sie "
+"die ausgefüllte Datei und klicken Sie auf **Upload**. Die Vorlage ist eine tabulatorgetrennte "
+"Textdatei, keine Fragebogen-JSON-Datei. Eine Kopie finden Sie hier: :download:`Fragenvorlage "
+"<_static/survey_question_template.txt>`. Die aktuelle Version erhalten Sie im Dashboard."
+
+#: JTrack_Dashboard.rst:778
+msgid ""
+"Open the template in an editor that preserves tab-separated columns and its UTF-16 text encoding."
+" Keep the header row and column order intact."
+msgstr ""
+"Öffnen Sie die Vorlage in einem Editor, der Tabulatorspalten und UTF-16-Kodierung beibehält. "
+"Lassen Sie Kopfzeile und Spaltenreihenfolge unverändert."
+
+#: JTrack_Dashboard.rst:780
+msgid ""
+"Adapt the example question rows. Give each question a distinct ``id`` and enter its ``title``, "
+"optional ``subText``, ``category``, and ``questionType``. The template uses numeric question-type"
+" codes; retain the format shown in the examples rather than substituting the display names from "
+"the editor."
+msgstr ""
+"Passen Sie die Beispielzeilen an. Jede Frage benötigt eine eigene ``id`` sowie ``title``, "
+"optionalen ``subText``, ``category`` und ``questionType``. Behalten Sie die numerischen "
+"Fragetypcodes wie in den Beispielen bei, statt die Anzeigenamen des Editors einzutragen."
+
+#: JTrack_Dashboard.rst:784
+msgid ""
+"Set the scheduling fields, such as ``frequency``, ``nextDayToAnswer``, and ``clockTime_start`` / "
+"``clockTime_end``, to match your protocol. The repeated answer-column groups hold response "
+"choices or type-specific answer settings."
+msgstr ""
+"Setzen Sie Zeitplanfelder wie ``frequency``, ``nextDayToAnswer`` und ``clockTime_start`` / "
+"``clockTime_end`` gemäß Protokoll. Die wiederholten Antwortspaltengruppen enthalten "
+"Antwortoptionen oder typspezifische Einstellungen."
+
+#: JTrack_Dashboard.rst:787
+msgid ""
+"Save in the original tab-separated format and upload the file through the Surveys page. Review "
+"the imported questions, categories, answer choices, and timing in the :ref:`Survey Editor "
+"<survey-edit-view>` before using the survey in a study."
+msgstr ""
+"Speichern Sie im ursprünglichen tabulatorgetrennten Format und laden Sie die Datei über Surveys "
+"hoch. Prüfen Sie importierte Fragen, Kategorien, Antwortoptionen und Zeiten im :ref:`Survey "
+"Editor <survey-edit-view>`, bevor der Fragebogen in einer Studie verwendet wird."
+
+#: JTrack_Dashboard.rst:794
+msgid ""
+"Example values are starting points, not recommended study settings. In particular, review "
+"repetition intervals and expiry days rather than retaining them simply because they appear in the"
+" template."
+msgstr ""
+"Beispielwerte sind Ausgangspunkte, keine empfohlenen Studieneinstellungen. Prüfen Sie "
+"insbesondere Wiederholungsintervalle und Ablaufdaten, statt diese ungeprüft aus der Vorlage zu "
+"übernehmen."
+
+#: JTrack_Dashboard.rst:801
+msgid "Duplicate an Existing Survey"
+msgstr "Vorhandenen Fragebogen duplizieren"
+
+#: JTrack_Dashboard.rst:803
+msgid ""
+"Find the questionnaire you want to reuse and select its copy action (3). Open the resulting copy "
+"in the :ref:`Survey Editor <survey-edit-view>` and adapt its title, description, categories, and "
+"questions for the new study. Review inherited schedules, answer choices, and conditional rules as"
+" carefully as the question text."
+msgstr ""
+"Suchen Sie den gewünschten Fragebogen und wählen Sie seine Kopieraktion (3). Öffnen Sie die Kopie"
+" im :ref:`Survey Editor <survey-edit-view>` und passen Sie Titel, Beschreibung, Kategorien und "
+"Fragen an. Prüfen Sie übernommene Zeitpläne, Antwortoptionen und Bedingungen ebenso sorgfältig "
+"wie den Fragetext."
+
+#: JTrack_Dashboard.rst:809
+msgid "When ready, select the new questionnaire in the :ref:`study EMA configuration <ema-conf>`."
+msgstr "Wählen Sie den fertigen Fragebogen in der :ref:`EMA-Studienkonfiguration <ema-conf>`."
+
+#: JTrack_Dashboard.rst:815
+msgid "Survey Editor"
+msgstr "Fragebogeneditor"
+
+#: JTrack_Dashboard.rst:817
+msgid ""
+"Open a survey with the edit action on the Surveys page. The numbered areas in the editor support "
+"three tasks:"
+msgstr ""
+"Öffnen Sie einen Fragebogen über die Bearbeitungsaktion auf der Surveys-Seite. Die nummerierten "
+"Bereiche unterstützen drei Aufgaben:"
+
+#: JTrack_Dashboard.rst:820
+msgid ""
+"Survey editor with toolbar marked 1, question table marked 2, and question edit and copy actions "
+"marked 3"
+msgstr "Editor mit Werkzeugleiste (1), Fragentabelle (2) und Bearbeitungs-/Kopieraktionen (3)"
+
+#: JTrack_Dashboard.rst:825
+msgid ""
+"**Toolbar (1):** manage **Categories**, add a **New Question**, delete checked questions with "
+"**Delete selected questions**, use **Commit changes to study**, or download the survey definition"
+" with the download icon. After editing a survey used by a study, use **Commit changes to study** "
+"to apply the revised questionnaire to that study."
+msgstr ""
+"**Werkzeugleiste (1):** **Kategorien** verwalten, **Neue Frage** hinzufügen, markierte Fragen mit"
+" **Delete selected questions** löschen oder die Definition über das Downloadsymbol herunterladen."
+" Mit **zum Studium verpflichten** (**Commit changes to study** in der englischen Ansicht) "
+"übernehmen Sie den überarbeiteten Fragebogen in eine Studie. Diese Schaltfläche aktualisiert den "
+"Studienfragebogen; sie meldet keine Teilnehmenden an."
+
+#: JTrack_Dashboard.rst:830
+msgid ""
+"**Question table (2):** review question order, text, type, category, first study day, repetition "
+"interval, and activation windows. Search and filters help find questions that share a type or "
+"category. Use the row checkboxes to choose questions for bulk deletion."
+msgstr ""
+"**Fragentabelle (2):** Reihenfolge, Text, Typ, Kategorie, ersten Studientag, Wiederholung und "
+"Aktivierungsfenster prüfen. Suche und Filter finden gleiche Typen oder Kategorien. Zeilenkästchen"
+" wählen Fragen zur gemeinsamen Löschung aus."
+
+#: JTrack_Dashboard.rst:834
+msgid ""
+"**Row actions (3):** edit a question or duplicate it as a starting point for another question. "
+"Review copied settings before saving."
+msgstr ""
+"**Zeilenaktionen (3):** Eine Frage bearbeiten oder als Ausgangspunkt duplizieren. Prüfen Sie "
+"kopierte Einstellungen vor dem Speichern."
+
+#: JTrack_Dashboard.rst:837
+msgid ""
+"The toolbar's history icon opens the survey history; **Help** provides contextual guidance. Use "
+"the ordering controls beside **Id** to adjust question order, then review any :ref:`conditional "
+"rules <survey-conditional-logic>` that use question IDs."
+msgstr ""
+"Das Verlaufssymbol in der Werkzeugleiste öffnet den Fragebogenverlauf; **Help** bietet "
+"kontextbezogene Hinweise. Mit den Steuerelementen neben **Id** passen Sie die Fragenreihenfolge "
+"an. Prüfen Sie danach :ref:`Bedingungsregeln <survey-conditional-logic>`, die Fragen-IDs "
+"verwenden."
+
+#: JTrack_Dashboard.rst:841
+msgid ""
+"The survey-definition download is separate from :ref:`exports of participant responses <data-"
+"export>`."
+msgstr ""
+"Der Download der Fragebogendefinition ist vom :ref:`Export der Teilnehmerantworten <data-export>`"
+" getrennt."
+
+#: JTrack_Dashboard.rst:847
+msgid "Manage Categories"
+msgstr "Kategorien verwalten"
+
+#: JTrack_Dashboard.rst:849
+msgid ""
+"Use **Categories** in the toolbar (1) to organize questions into meaningful groups, such as "
+"Mobility, Sleep, or Mood. Click **New Category** to add a name, edit an existing name, or use its"
+" trash icon to remove it. Click **Update** to save the category changes."
+msgstr ""
+"**Kategorien** in der Werkzeugleiste (1) gruppiert Fragen sinnvoll, etwa nach Mobilität, Schlaf "
+"oder Stimmung. **New Category** fügt einen Namen hinzu. Bearbeiten Sie vorhandene Namen oder "
+"entfernen Sie Kategorien über den Papierkorb. Speichern Sie mit **Update**."
+
+#: JTrack_Dashboard.rst:854
+msgid ""
+"Categories dialog with Request Subject ID option, editable category names, New Category, and "
+"Update"
+msgstr "Kategoriendialog mit Request Subject ID, bearbeitbaren Namen, New Category und Update"
+
+#: JTrack_Dashboard.rst:859
+msgid ""
+"Enable **Request Subject ID** only if your workflow requires participants to enter a subject ID "
+"each time they fill in the survey. Assign each question using the editor's **Category** field, as"
+" described below."
+msgstr ""
+"Aktivieren Sie **Request Subject ID** nur, wenn Teilnehmende bei jedem Ausfüllen eine Kennung "
+"eingeben müssen. Weisen Sie Fragen über **Category** zu, wie nachfolgend beschrieben."
+
+#: JTrack_Dashboard.rst:866
+msgid "Create / Edit Question"
+msgstr "Frage erstellen / bearbeiten"
+
+#: JTrack_Dashboard.rst:868
+msgid ""
+"Click **New Question** in the survey toolbar, or the edit action on an existing question. "
+"Configure the question through five aspects:"
+msgstr ""
+"Klicken Sie auf **Neue Frage** oder die Bearbeitungsaktion einer vorhandenen Frage. Die "
+"Konfiguration umfasst fünf Aspekte:"
+
+#: JTrack_Dashboard.rst:873
+msgid ":ref:`1. Default settings <question-default-settings>`: text, required responses, and scheduling."
+msgstr ""
+":ref:`1. Standardeinstellungen <question-default-settings>`: Text, Pflichtantworten und "
+"Zeitplanung."
+
+#: JTrack_Dashboard.rst:875
+msgid ":ref:`2. Question types <question-types>`: choose the response format within the default settings."
+msgstr ":ref:`2. Fragetypen <question-types>`: Antwortformat in den Standardeinstellungen wählen."
+
+#: JTrack_Dashboard.rst:877
+msgid ":ref:`3. Category assignment <question-category>`: group the question within the default settings."
+msgstr ":ref:`3. Kategoriezuweisung <question-category>`: Frage in den Standardeinstellungen gruppieren."
+
+#: JTrack_Dashboard.rst:879
+msgid ""
+":ref:`4. Advanced settings <question-advanced-settings>`: cross-question rules and supporting "
+"media or links."
+msgstr ""
+":ref:`4. Erweiterte Einstellungen <question-advanced-settings>`: Fragenübergreifende Regeln und "
+"ergänzende Medien oder Links."
+
+#: JTrack_Dashboard.rst:881
+msgid ""
+":ref:`5. Conditional logic <survey-conditional-logic>`: combine default and advanced settings to "
+"control what is asked."
+msgstr ""
+":ref:`5. Bedingte Logik <survey-conditional-logic>`: Standard- und erweiterte Einstellungen zur "
+"Fragesteuerung kombinieren."
+
+#: JTrack_Dashboard.rst:884
+msgid ""
+"Question editor with Type marked 1, default category and scheduling fields marked 2, and Show "
+"advanced settings marked 3"
+msgstr ""
+"Frageneditor mit Type (1), Standardfeldern für Kategorie/Zeitplanung (2) und Show advanced "
+"settings (3)"
+
+#: JTrack_Dashboard.rst:892
+msgid "1. Default Settings"
+msgstr "1. Standardeinstellungen"
+
+#: JTrack_Dashboard.rst:894
+msgid ""
+"The standard form contains the settings needed for a question without opening **Show advanced "
+"settings**. Enter the participant-facing **Title**, use **Description** for an explanation or "
+"translation, and enable **Mandatory** when an answer is required."
+msgstr ""
+"Das Standardformular enthält die grundlegenden Felder ohne Öffnen von **Show advanced settings**."
+" Geben Sie den sichtbaren **Titel** ein, verwenden Sie **Beschreibung** für Erläuterungen oder "
+"Übersetzungen und aktivieren Sie **Mandatory** für Pflichtantworten."
+
+#: JTrack_Dashboard.rst:899
+msgid ""
+"Choose the response **Type (1)** and assign a **Category** in the default settings area **(2)**. "
+"The remaining fields in area (2) control when the question is available:"
+msgstr ""
+"Wählen Sie **Fragetyp (1)** und **Kategorie** im Standardbereich **(2)**. Weitere Felder in (2) "
+"steuern die Verfügbarkeit:"
+
+#: JTrack_Dashboard.rst:903
+msgid "Default scheduling and stopping rules"
+msgstr "Standardregeln für Zeitplanung und Beendigung"
+
+#: JTrack_Dashboard.rst:907
+msgid "Setting"
+msgstr "Einstellung"
+
+#: JTrack_Dashboard.rst:908
+msgid "What to configure"
+msgstr "Konfiguration"
+
+#: JTrack_Dashboard.rst:909
+msgid "Repetition interval (days)"
+msgstr "Wiederholungsintervall (Tage)"
+
+#: JTrack_Dashboard.rst:910
+msgid "``0`` means anytime, ``1`` every day, and ``n`` every n days."
+msgstr "``0`` bedeutet jederzeit, ``1`` täglich, ``n`` alle n Tage."
+
+#: JTrack_Dashboard.rst:911
+msgid "Day to first ask"
+msgstr "Erster Fragetag"
+
+#: JTrack_Dashboard.rst:912
+msgid "First study day on which to ask the question; ``0`` is enrollment day."
+msgstr "Erster Studientag der Frage; ``0`` ist der Anmeldetag."
+
+#: JTrack_Dashboard.rst:913
+msgid "Deactivate on answer"
+msgstr "Nach Antwort deaktivieren"
+
+#: JTrack_Dashboard.rst:914
+msgid ""
+"An answer value that stops this question from being asked again. This affects the current "
+"question, not another question."
+msgstr ""
+"Antwortwert, nach dem diese Frage nicht erneut gestellt wird. Dies betrifft die aktuelle, keine "
+"andere Frage."
+
+#: JTrack_Dashboard.rst:916
+msgid "Deactivate after X days"
+msgstr "Nach X Tagen deaktivieren"
+
+#: JTrack_Dashboard.rst:917
+msgid "The question's expiry day in the study; ``0`` means no expiry by day."
+msgstr "Ablaufstag der Frage innerhalb der Studie; ``0`` bedeutet kein tagesabhängiges Ablaufdatum."
+
+#: JTrack_Dashboard.rst:918
+msgid "Activation time(s) / Deactivation time(s)"
+msgstr "Aktivierungszeit(en) / Deaktivierungszeit(en)"
+
+#: JTrack_Dashboard.rst:919
+msgid "Matching start and end times for the response windows, in minutes after midnight."
+msgstr "Zusammengehörige Start- und Endzeiten der Antwortfenster in Minuten nach Mitternacht."
+
+#: JTrack_Dashboard.rst:924
+msgid ""
+"Setting **Repetition interval (days)** to ``1`` (**daily**) schedules the question's calendar "
+"event for **07:00** in JTrack EMA+. See :ref:`Calendar Reminders <ema-calendar-reminders>` for "
+"how participants add the event to their phone calendar."
+msgstr ""
+"**Wiederholungsintervall (Tage)** auf ``1`` (**täglich**) plant das Kalenderereignis in JTrack "
+"EMA+ für **07:00 Uhr**. Wie Teilnehmende es hinzufügen, erklärt :ref:`Kalendererinnerungen <ema-"
+"calendar-reminders>`."
+
+#: JTrack_Dashboard.rst:929
+msgid ""
+"For example, ``480`` is 08:00 and ``1430`` is 23:50. For two windows, enter matching lists such "
+"as ``[480, 900]`` and ``[600, 1000]`` for 08:00–10:00 and 15:00–16:40. Keep the number of start "
+"and end times equal, with each end after its corresponding start. These windows also inform the "
+"reminder schedule; see :ref:`EMA calendar reminders <ema-calendar-reminders>` for the participant"
+" reminder workflow."
+msgstr ""
+"Beispielsweise ist ``480`` 08:00 Uhr und ``1430`` 23:50 Uhr. Zwei Fenster werden als passende "
+"Listen angegeben, etwa ``[480, 900]`` und ``[600, 1000]`` für 08:00–10:00 und 15:00–16:40 Uhr. "
+"Start- und Endlisten müssen gleich lang sein, jedes Ende nach dem zugehörigen Start liegen. Die "
+"Fenster bestimmen auch Erinnerungen; siehe :ref:`EMA-Kalendererinnerungen <ema-calendar-"
+"reminders>`."
+
+#: JTrack_Dashboard.rst:936
+msgid ""
+"Use **Use setting from previous question** when the preceding question is a suitable starting "
+"point, then review the resulting values. Reusing settings does not replace checking them against "
+"the protocol. Click **Add Question** to save a new question, or save the edited question with the"
+" editor's action."
+msgstr ""
+"Mit **Einstellungen aus vorheriger Frage übernehmen** können Sie passende Einstellungen der "
+"vorigen Frage übernehmen. Prüfen Sie die Werte anschließend gegen das Protokoll. **Frage "
+"hinzufügen** speichert neue Fragen; bearbeitete Fragen speichern Sie mit der entsprechenden "
+"Editoraktion."
+
+#: JTrack_Dashboard.rst:944
+msgid "2. Question Types"
+msgstr "2. Fragetypen"
+
+#: JTrack_Dashboard.rst:946
+msgid ""
+"Select **Type (1)** in the default form before configuring the response. Choose the type that "
+"matches the information you need, rather than asking participants to encode it in free text."
+msgstr ""
+"Wählen Sie vor der Antwortkonfiguration **Fragetyp (1)** im Standardformular. Wählen Sie das "
+"benötigte Format, statt strukturierte Angaben im Freitext abzufragen."
+
+#: JTrack_Dashboard.rst:950
+msgid ""
+"Question type menu with instruction, choice, sliding, text, number, time, date, duration, "
+"location, and consent options"
+msgstr ""
+"Fragetypmenü mit Anleitung, Auswahl, Schieberegler, Text, Zahl, Zeit, Datum, Dauer, Standort und "
+"Einwilligung"
+
+#: JTrack_Dashboard.rst:955
+msgid "Choosing a response format"
+msgstr "Ein Antwortformat wählen"
+
+#: JTrack_Dashboard.rst:959
+msgid "Type"
+msgstr "Typ"
+
+#: JTrack_Dashboard.rst:960
+msgid "Use for"
+msgstr "Verwendung"
+
+#: JTrack_Dashboard.rst:961
+msgid "Instruction for questions"
+msgstr "Instruction for questions"
+
+#: JTrack_Dashboard.rst:962
+msgid "Participant instructions or explanatory content."
+msgstr "Anweisungen oder Erläuterungen für Teilnehmende."
+
+#: JTrack_Dashboard.rst:963
+msgid "Single Choice / Multiple Choice"
+msgstr "Single Choice / Multiple Choice"
+
+#: JTrack_Dashboard.rst:964
+msgid "One answer or several answers from a defined list."
+msgstr "Eine oder mehrere Antworten aus einer festgelegten Liste."
+
+#: JTrack_Dashboard.rst:965
+msgid "Sliding"
+msgstr "Sliding"
+
+#: JTrack_Dashboard.rst:966
+msgid "A rating on a configured numeric scale."
+msgstr "Bewertung auf einer konfigurierten numerischen Skala."
+
+#: JTrack_Dashboard.rst:967
+msgid "Free Text / Free Number"
+msgstr "Free Text / Free Number"
+
+#: JTrack_Dashboard.rst:968
+msgid "A written response or a numeric value."
+msgstr "Schriftliche Antwort oder Zahlenwert."
+
+#: JTrack_Dashboard.rst:969
+msgid "Time / Date / Time and Date / Duration"
+msgstr "Time / Date / Time and Date / Duration"
+
+#: JTrack_Dashboard.rst:970
+msgid "Structured temporal responses."
+msgstr "Strukturierte Zeitangaben."
+
+#: JTrack_Dashboard.rst:971
+msgid "Location"
+msgstr "Location"
+
+#: JTrack_Dashboard.rst:972
+msgid "A location response."
+msgstr "Standortantwort."
+
+#: JTrack_Dashboard.rst:973
+msgid "Consent"
+msgstr "Consent"
+
+#: JTrack_Dashboard.rst:974
+msgid "A participant consent response."
+msgstr "Einwilligungsantwort."
+
+# | msgid "Location"
+#: JTrack_Dashboard.rst:975
+msgid "Action"
+msgstr "Aktion"
+
+#: JTrack_Dashboard.rst:976
+msgid "A button that opens a website or an app."
+msgstr "Eine Schaltfläche, die eine Website oder eine App öffnet."
+
+#: JTrack_Dashboard.rst:978
+msgid ""
+"For **Action**, enter the **Button text** participants will see and choose **Open web** or **Open"
+" app** as the action type. Test the configured action on the devices used in your study before "
+"distributing the survey."
+msgstr ""
+"Geben Sie beim Typ **Action** unter **Schaltflächentext** die Beschriftung ein, die Teilnehmende "
+"sehen. Wählen Sie als Aktionstyp **Open web** oder **Open app**. Testen Sie die konfigurierte "
+"Aktion auf den in Ihrer Studie verwendeten Geräten, bevor Sie die Umfrage verteilen."
+
+#: JTrack_Dashboard.rst:982
+msgid "Action question settings with Button text and Open web or Open app choices"
+msgstr "Einstellungen einer Aktionsfrage mit Schaltflächentext und den Optionen Open web und Open app"
+
+#: JTrack_Dashboard.rst:987
+msgid ""
+"For choice and sliding questions, also configure the :ref:`answer settings <answer-form>` before "
+"saving."
+msgstr ""
+"Konfigurieren Sie bei Auswahl- und Schiebereglerfragen vor dem Speichern auch die "
+":ref:`Antworteinstellungen <answer-form>`."
+
+#: JTrack_Dashboard.rst:993
+msgid "3. Category Assignment"
+msgstr "3. Kategoriezuweisung"
+
+#: JTrack_Dashboard.rst:995
+msgid ""
+"Choose the question's **Category** in the default settings area (2). Create or rename groups "
+"through :ref:`Categories <survey-categories>` in the survey toolbar first. Group related "
+"questions under a consistent category so the survey remains easy to navigate and filter. After "
+"importing or duplicating questions, review their inherited category assignments."
+msgstr ""
+"Wählen Sie **Kategorie** im Standardbereich (2). Erstellen oder benennen Sie Gruppen zuerst über "
+":ref:`Categories <survey-categories>` in der Werkzeugleiste. Einheitliche Kategorien erleichtern "
+"Navigation und Filterung. Prüfen Sie nach Import oder Duplizieren die übernommenen Zuordnungen."
+
+#: JTrack_Dashboard.rst:1004
+msgid "4. Advanced Settings"
+msgstr "4. Erweiterte Einstellungen"
+
+#: JTrack_Dashboard.rst:1006
+msgid "Click **Show advanced settings (3)** to reveal additional controls:"
+msgstr "**Show advanced settings (3)** zeigt zusätzliche Funktionen:"
+
+#: JTrack_Dashboard.rst:1008
+msgid ""
+"**Activate question** and **Deactivate question** target other questions by their sequence IDs. "
+"Enter a list such as ``[13]`` or ``[13, 14]``. The associated condition fields appear when "
+"targets are entered; see :ref:`Conditional Logic <survey-conditional-logic>`."
+msgstr ""
+"**Activate question** und **Deactivate question** adressieren andere Fragen über ihre "
+"Reihenfolge-IDs. Geben Sie etwa ``[13]`` oder ``[13, 14]`` ein. Nach Eingabe erscheinen "
+"Bedingungsfelder; siehe :ref:`Bedingte Logik <survey-conditional-logic>`."
+
+#: JTrack_Dashboard.rst:1012
+msgid ""
+"**Image URL** references an image used by the question. For study image uploads, match the "
+"filename to the archive provided under :ref:`EMA configuration <ema-conf>`."
+msgstr ""
+"**Image URL** verweist auf ein Fragenbild. Der Dateiname muss dem unter :ref:`EMA-Konfiguration "
+"<ema-conf>` bereitgestellten Archiv entsprechen."
+
+#: JTrack_Dashboard.rst:1015
+msgid ""
+"**Link URL** provides a supporting external resource, such as instructions or information for "
+"participants."
+msgstr ""
+"**Link URL** verweist auf ergänzende externe Ressourcen wie Anweisungen oder "
+"Teilnehmerinformationen."
+
+#: JTrack_Dashboard.rst:1018
+msgid "Expanded advanced settings with activation and deactivation targets, Image URL, and Link URL"
+msgstr "Erweiterte Einstellungen mit Aktivierungs-/Deaktivierungszielen, Image URL und Link URL"
+
+#: JTrack_Dashboard.rst:1023
+msgid "Use **Hide advanced settings** to return to the compact form."
+msgstr "**Hide advanced settings** kehrt zum kompakten Formular zurück."
+
+#: JTrack_Dashboard.rst:1028
+msgid "5. Conditional Logic"
+msgstr "5. Bedingte Logik"
+
+#: JTrack_Dashboard.rst:1030
+msgid "Conditional behavior can use both parts of the question editor:"
+msgstr "Bedingtes Verhalten kann beide Editorbereiche verwenden:"
+
+#: JTrack_Dashboard.rst:1032
+msgid ""
+"In **default settings**, **Deactivate on answer** stops the current question after a specified "
+"response. First-day, repetition, expiry, and response-window settings also determine whether that"
+" question is available."
+msgstr ""
+"In den **Standardeinstellungen** beendet **Deactivate on answer** die aktuelle Frage nach einer "
+"bestimmten Antwort. Erster Tag, Wiederholung, Ablaufdatum und Antwortfenster bestimmen ebenfalls "
+"ihre Verfügbarkeit."
+
+#: JTrack_Dashboard.rst:1035
+msgid ""
+"In **advanced settings**, **Activate question** and **Deactivate question** change other "
+"questions when the current answer meets the corresponding **Activation condition** or "
+"**Deactivation condition**."
+msgstr ""
+"In den **erweiterten Einstellungen** ändern **Activate question** und **Deactivate question** "
+"andere Fragen, wenn die aktuelle Antwort die **Activation condition** oder **Deactivation "
+"condition** erfüllt."
+
+#: JTrack_Dashboard.rst:1039
+msgid ""
+"To configure a rule, identify the target questions in the survey table, enter their IDs in the "
+"appropriate advanced field, then set the answer condition. For **Single Choice** and **Multiple "
+"Choice**, select conditions from the configured answer options. For other types, enter the "
+"condition value manually in the form."
+msgstr ""
+"Ermitteln Sie die Zielfragen in der Tabelle, geben Sie deren IDs im erweiterten Feld an und "
+"setzen Sie die Antwortbedingung. Für **Single Choice** und **Multiple Choice** wählen Sie aus "
+"konfigurierten Antworten. Bei anderen Typen geben Sie den Bedingungswert manuell ein."
+
+#: JTrack_Dashboard.rst:1045
+msgid "Advanced rule targeting question 13 with Ja selected as its activation condition"
+msgstr "Erweiterte Regel für Frage 13 mit Ja als Aktivierungsbedingung"
+
+#: JTrack_Dashboard.rst:1050
+msgid ""
+"For example, a question asking whether a participant drives can activate question ``13`` after "
+"**Ja** and deactivate question ``14`` after **Nein**. Both rules can be configured on the same "
+"source question:"
+msgstr ""
+"Eine Frage zum Autofahren kann beispielsweise Frage ``13`` nach **Ja** aktivieren und Frage "
+"``14`` nach **Nein** deaktivieren. Beide Regeln können auf derselben Ausgangsfrage liegen:"
+
+#: JTrack_Dashboard.rst:1054
+msgid "Combined rules activating question 13 on Ja and deactivating question 14 on Nein"
+msgstr "Kombinierte Regeln aktivieren Frage 13 bei Ja und deaktivieren Frage 14 bei Nein"
+
+#: JTrack_Dashboard.rst:1061
+msgid ""
+"Questions follow a paper-survey model: an activation rule alone does not make a target question "
+"initially hidden. Plan the corresponding deactivation behavior and test both matching and non-"
+"matching answers. Also check the target's default schedule, since branching and timing must work "
+"together."
+msgstr ""
+"Fragen folgen einem Papierfragebogenmodell: Eine Aktivierungsregel allein blendet das Ziel nicht "
+"anfänglich aus. Planen Sie die entsprechende Deaktivierung und testen Sie passende sowie nicht "
+"passende Antworten. Prüfen Sie auch den Standardzeitplan des Ziels, da Verzweigung und "
+"Zeitplanung zusammenwirken."
+
+#: JTrack_Dashboard.rst:1067
+msgid ""
+"Review target IDs after reordering or duplicating questions. Test the complete participant flow "
+"in :doc:`JTrack EMA+ <EMA>` before committing the survey changes to a study."
+msgstr ""
+"Prüfen Sie Ziel-IDs nach Umordnen oder Duplizieren. Testen Sie den gesamten Ablauf in "
+":doc:`JTrack EMA+ <EMA>`, bevor Sie die Änderungen in eine Studie übernehmen."
+
+#: JTrack_Dashboard.rst:1074
+msgid "Create / Edit Answer"
+msgstr "Antwort erstellen / bearbeiten"
+
+#: JTrack_Dashboard.rst:1076
+msgid ""
+"For **Single Choice** and **Multiple Choice**, click **Add Choice** to create response options. "
+"Enter clear labels, use the drag handles to arrange the options, and use the trash icon to remove"
+" an option."
+msgstr ""
+"Klicken Sie bei **Single Choice** und **Multiple Choice** auf **Antwortmöglichkeit hinzufügen**, "
+"um Antwortoptionen anzulegen. Geben Sie eindeutige Beschriftungen ein, ordnen Sie die Optionen "
+"mit den Ziehgriffen an und entfernen Sie eine Option über das Papierkorbsymbol."
+
+# | msgid "Answer choices Ja and Nein with Add Choice, drag handles, and delete controls"
+#: JTrack_Dashboard.rst:1080
+msgid "Answer choices Yes, No, and Maybe with Add Choice, drag handles, and delete controls"
+msgstr "Antwortoptionen Yes, No und Maybe mit Antwortmöglichkeit hinzufügen, Ziehgriffen und Löschsymbolen"
+
+#: JTrack_Dashboard.rst:1085
+msgid ""
+"For **Sliding**, configure minimum and maximum values, the step size, endpoint labels, and the "
+"default value."
+msgstr ""
+"Bei **Sliding** konfigurieren Sie Minimum, Maximum, Schrittweite, Endpunktbeschriftungen und "
+"Standardwert."
+
+#: JTrack_Dashboard.rst:1090
+msgid ""
+"**Use a default value outside the slider's valid range**, for example ``-1`` for a scale from "
+"``0`` to ``10``. An unchanged default is treated as unanswered, so leaving the slider untouched "
+"does not count as a response. This helps distinguish an intentional answer from a question the "
+"participant leaves unanswered or explicitly skips. See the :doc:`JTrack EMA+ guide <EMA>` for the"
+" unanswered-question workflow."
+msgstr ""
+"**Verwenden Sie einen Standardwert außerhalb des gültigen Bereichs**, etwa ``-1`` für eine Skala "
+"von ``0`` bis ``10``. Ein unveränderter Standardwert gilt als unbeantwortet. Ein unberührter "
+"Regler zählt somit nicht als Antwort. Das unterscheidet bewusste Antworten von offen gelassenen "
+"oder ausdrücklich übersprungenen Fragen. Zum Ablauf siehe :doc:`JTrack-EMA+-Anleitung <EMA>`."
+
+#: JTrack_Dashboard.rst:1097
+msgid ""
+"After changing response options, review any :ref:`conditional rules <survey-conditional-logic>` "
+"that depend on them."
+msgstr ""
+"Prüfen Sie nach Änderungen der Antwortoptionen abhängige :ref:`Bedingungsregeln <survey-"
+"conditional-logic>`."
+
+#: JTrack_Dashboard.rst:1103
+msgid "Compliance Monitoring"
+msgstr "Compliance-Monitoring"
+
+#: JTrack_Dashboard.rst:1105
+msgid ""
+"Use **Compliance Monitoring** to check whether study data is arriving and identify participants "
+"who may need follow-up. Start with total compliance across the study, then inspect an individual "
+"sensor or the EMA questionnaire to understand a gap in more detail."
+msgstr ""
+"Prüfen Sie mit **Compliance Monitoring**, ob Studiendaten eintreffen und wer Nachbetreuung "
+"benötigt. Beginnen Sie mit der Gesamtübersicht und untersuchen Sie danach einzelne Sensoren oder "
+"EMA, um Lücken zu verstehen."
+
+#: JTrack_Dashboard.rst:1110
+msgid ""
+"Choose the study under **Choose Study**. To investigate one participant, use **Choose subject for"
+" single-subject view**. **Filter Subjects** limits the cohort using **Include** or **Exclude**. "
+"Switch between **overview** and the available sensor tabs, such as **ema** in this example."
+msgstr ""
+"Wählen Sie die Studie unter **Choose Study**, einzelne Personen unter **Choose subject for "
+"single-subject view**. **Filter Subjects** begrenzt die Gruppe über **Include** oder **Exclude**."
+" Wechseln Sie zwischen **overview** und Sensorreitern wie **ema** im Beispiel."
+
+#: JTrack_Dashboard.rst:1115
+msgid ""
+"Compliance study and subject selectors, all-stream and EMA recency cards, subject filters, and "
+"follow-up table"
+msgstr ""
+"Studien-/Teilnehmerauswahl, Aktualitätskarten für alle Daten und EMA, Filter und "
+"Nachbetreuungstabelle"
+
+#: JTrack_Dashboard.rst:1121
+msgid "Total Compliance"
+msgstr "Gesamt-Compliance"
+
+#: JTrack_Dashboard.rst:1123
+msgid ""
+"The **Subjects current across all streams** card summarizes how many participants are up to date "
+"across the study's data streams. Individual stream cards, such as **EMA current**, help narrow "
+"down which data is missing. In the example, **current** means data received within the last two "
+"days. This is a recency check, rather than a percentage of all expected recordings or "
+"questionnaire answers completed."
+msgstr ""
+"**Subjects current across all streams** fasst zusammen, wie viele Personen über alle Datenströme "
+"aktuell sind. Einzelkarten wie **EMA current** grenzen fehlende Daten ein. Im Beispiel bedeutet "
+"**current**, dass innerhalb der letzten zwei Tage Daten empfangen wurden. Dies ist eine "
+"Aktualitätsprüfung, kein Anteil aller erwarteten Aufnahmen oder ausgefüllten Antworten."
+
+#: JTrack_Dashboard.rst:1130
+msgid ""
+"Use **View affected subjects** to investigate participants who need attention. The **Subject "
+"Follow-up Table** lists participants alongside their latest stream dates and **Days Since Latest "
+"Data**, helping you prioritize follow-up."
+msgstr ""
+"Mit **View affected subjects** prüfen Sie Personen mit Handlungsbedarf. Die **Subject Follow-up "
+"Table** zeigt letzte Datenzeitpunkte und **Days Since Latest Data** zur Priorisierung."
+
+#: JTrack_Dashboard.rst:1134
+msgid "**Activity over the study period**"
+msgstr "**Aktivität im Studienverlauf**"
+
+#: JTrack_Dashboard.rst:1136
+msgid "The **Subject Activity by Study Day** heatmap shows the recording pattern for the selected cohort:"
+msgstr "Die Heatmap **Subject Activity by Study Day** zeigt Aufzeichnungsmuster der ausgewählten Gruppe:"
+
+#: JTrack_Dashboard.rst:1139
+msgid "Each row represents a participant."
+msgstr "Jede Zeile entspricht einer Person."
+
+#: JTrack_Dashboard.rst:1140
+msgid ""
+"The horizontal axis shows study days in this example. Use **X axis** to change the available "
+"time-axis view."
+msgstr ""
+"Die horizontale Achse zeigt im Beispiel Studientage. **X axis** wechselt die verfügbare "
+"Zeitachsenansicht."
+
+#: JTrack_Dashboard.rst:1142
+msgid ""
+"The **Data received** color scale shows the amount of received data per cell. Darker cells "
+"indicate more data; use the legend to read the values."
+msgstr ""
+"Die Farbskala **Data received** zeigt die empfangene Datenmenge pro Zelle. Dunklere Zellen "
+"bedeuten mehr Daten; lesen Sie die Werte anhand der Legende."
+
+#: JTrack_Dashboard.rst:1144
+msgid ""
+"Hover over a participant's status marker to inspect the current study day, status, days since "
+"last data, and last data day and date."
+msgstr ""
+"Zeigen Sie auf die Statusmarkierung einer Person, um aktuellen Studientag, Status, Tage seit "
+"letzten Daten sowie letzten Datentag und Datum zu prüfen."
+
+#: JTrack_Dashboard.rst:1147
+msgid ""
+"Subject Activity by Study Day heatmap with received-data scale and a status tooltip showing "
+"current and last data days"
+msgstr "Aktivitäts-Heatmap nach Studientag mit Datenmengenskala und Status-Tooltip"
+
+#: JTrack_Dashboard.rst:1152
+msgid ""
+"Read the timeline together with the recency cards: a participant may have recordings earlier in "
+"the study but no recent uploads. Gaps identify periods to investigate; they do not by themselves "
+"establish why data is absent."
+msgstr ""
+"Lesen Sie den Verlauf gemeinsam mit den Aktualitätskarten: Frühere Aufnahmen schließen fehlende "
+"aktuelle Uploads nicht aus. Lücken markieren zu untersuchende Zeiträume, erklären aber allein "
+"nicht die Ursache."
+
+#: JTrack_Dashboard.rst:1157
+msgid "Compliance by Sensor: EMA Example"
+msgstr "Compliance nach Sensor: Beispiel EMA"
+
+#: JTrack_Dashboard.rst:1159
+msgid ""
+"Select a sensor tab to inspect that stream separately. For **ema**, the **EMA Completion Matrix**"
+" shows the percentage of expected questions answered for each participant and scheduled EMA "
+"frequency window."
+msgstr ""
+"Wählen Sie einen Sensorreiter für die Einzelansicht. Bei **ema** zeigt die **EMA Completion "
+"Matrix** den Anteil beantworteter erwarteter Fragen pro Person und geplantem EMA-Frequenzfenster."
+
+#: JTrack_Dashboard.rst:1163
+msgid ""
+"EMA Completion Matrix with participant rows, frequency windows, completion percentages, and a Not"
+" expected tooltip; the example's last-day update is visible around day 14"
+msgstr ""
+"EMA-Matrix mit Teilnehmerzeilen, Frequenzfenstern, Abschlussquoten und Not-expected-Tooltip; die "
+"Änderung des letzten Tages wird um Tag 14 sichtbar"
+
+#: JTrack_Dashboard.rst:1168
+msgid "Read this matrix differently from the total-activity heatmap:"
+msgstr "Diese Matrix ist anders zu lesen als die Gesamtaktivitäts-Heatmap:"
+
+#: JTrack_Dashboard.rst:1170
+msgid ""
+"**Orange** indicates full completion; **red** indicates zero completion where responses were "
+"expected. Read intermediate values against the **Completion %** legend."
+msgstr ""
+"**Orange** bedeutet vollständig beantwortet, **Rot** keine Antwort trotz erwarteter Fragen. "
+"Zwischenwerte lesen Sie anhand der Legende **Completion %**."
+
+#: JTrack_Dashboard.rst:1173
+msgid ""
+"**Grey** can mean **Not expected**, as shown in the tooltip. It should not automatically be "
+"counted as a missed questionnaire."
+msgstr ""
+"**Grau** kann **Not expected** bedeuten, wie im Tooltip gezeigt. Es darf nicht automatisch als "
+"versäumter Fragebogen gelten."
+
+#: JTrack_Dashboard.rst:1175
+msgid ""
+"Window labels include the repetition frequency, such as ``freq_1_window_14``. Windows are grouped"
+" by frequency, so adjacent columns from different frequency groups are not necessarily "
+"consecutive study days. Hover over a cell to inspect its window and completion status."
+msgstr ""
+"Fensterbezeichnungen enthalten die Wiederholungsfrequenz, etwa ``freq_1_window_14``. Fenster sind"
+" nach Frequenz gruppiert. Benachbarte Spalten verschiedener Gruppen sind daher nicht unbedingt "
+"aufeinanderfolgende Studientage. Zeigen Sie auf eine Zelle für Fenster- und Abschlussdetails."
+
+#: JTrack_Dashboard.rst:1180
+msgid "**Questionnaire update at day 14**"
+msgstr "**Fragebogenänderung an Tag 14**"
+
+#: JTrack_Dashboard.rst:1182
+msgid ""
+"In this example, the questionnaire's last-day setting was updated. The change is visible around "
+"**study day 14**, where many daily-question rows transition from completed windows to windows "
+"with no expected responses. Interpret that boundary in the context of the questionnaire update "
+"rather than treating it as a simultaneous loss of compliance across participants."
+msgstr ""
+"Im Beispiel wurde die Einstellung des letzten Fragebogentags aktualisiert. Um **Studientag 14** "
+"wechseln viele Zeilen täglicher Fragen von abgeschlossenen Fenstern zu Fenstern ohne erwartete "
+"Antworten. Deuten Sie diese Grenze im Zusammenhang mit der Änderung statt als gleichzeitigen "
+"Teilnahmeausfall vieler Personen."
+
+#: JTrack_Dashboard.rst:1188
+msgid ""
+"When investigating such a pattern, compare the matrix with the question's :ref:`default "
+"scheduling settings <question-default-settings>` and the :ref:`Survey Editor <survey-edit-view>`."
+" Check repetition intervals, expiry days, and which questions were expected during each window. "
+"Different sensor tabs may use different measurements; use the displayed legend and tooltips "
+"rather than applying EMA completion percentages to every stream."
+msgstr ""
+"Vergleichen Sie solche Muster mit den :ref:`Standard-Zeitplaneinstellungen <question-default-"
+"settings>` und dem :ref:`Survey Editor <survey-edit-view>`. Prüfen Sie Wiederholung, Ablaufstage "
+"und erwartete Fragen je Fenster. Andere Sensorreiter können andere Messgrößen verwenden. Nutzen "
+"Sie deren Legenden und Tooltips, statt EMA-Abschlussquoten auf alle Ströme zu übertragen."
+
+#: JTrack_Dashboard.rst:1197
+msgid ""
+"Uploaded data can appear with a delay after synchronization and processing. Before contacting a "
+"participant about a gap, check the expected schedule and latest received-data details in the "
+":ref:`subject table <subject-table>`. Participant settings that help prevent gaps are described "
+"in :doc:`Compliance Optimization <Compliance_Optimization>`."
+msgstr ""
+"Hochgeladene Daten können nach Synchronisierung und Verarbeitung verzögert erscheinen. Prüfen Sie"
+" vor Rückfragen erwarteten Zeitplan und letzte Eingangsdetails in der :ref:`Teilnehmertabelle "
+"<subject-table>`. Einstellungen zur Vermeidung von Lücken beschreibt :doc:`Teilnahme und "
+"Datenvollständigkeit verbessern <Compliance_Optimization>`."
+
+#: JTrack_Dashboard.rst:1204
+msgid "Notification Scheduler"
+msgstr "Mitteilungsplanung"
+
+#: JTrack_Dashboard.rst:1206
+msgid ""
+"JDash includes a background notification scheduler that automatically sends EMA reminders to "
+"participants based on the survey configuration."
+msgstr ""
+"JDash enthält eine Hintergrundplanung, die anhand der Fragebogenkonfiguration automatisch EMA-"
+"Erinnerungen an Teilnehmende sendet."
+
+#: JTrack_Dashboard.rst:1209
+msgid "The scheduler runs periodically as a cron job and processes a generated JSON schedule containing:"
+msgstr "Die Planung läuft regelmäßig als Cronjob und verarbeitet einen erzeugten JSON-Zeitplan mit:"
+
+#: JTrack_Dashboard.rst:1212
+msgid "Study days on which notifications should be sent"
+msgstr "Studientagen für den Mitteilungsversand"
+
+#: JTrack_Dashboard.rst:1213
+msgid "Activation times configured for survey questions"
+msgstr "Aktivierungszeiten der Fragen"
+
+#: JTrack_Dashboard.rst:1214
+msgid "Study-specific notification schedules"
+msgstr "Studienspezifischen Mitteilungszeitplänen"
+
+#: JTrack_Dashboard.rst:1217
+msgid "Workflow"
+msgstr "Ablauf"
+
+#: JTrack_Dashboard.rst:1219
+msgid "Survey activation times are configured in the EMA survey definition."
+msgstr "Aktivierungszeiten werden in der EMA-Fragebogendefinition konfiguriert."
+
+#: JTrack_Dashboard.rst:1220
+msgid "The notification schedule is generated and stored as a JSON structure."
+msgstr "Der Mitteilungszeitplan wird erzeugt und als JSON-Struktur gespeichert."
+
+#: JTrack_Dashboard.rst:1221
+msgid "The scheduler runs at regular intervals via cron."
+msgstr "Die Planung läuft regelmäßig über Cron."
+
+#: JTrack_Dashboard.rst:1222
+msgid "For each participant, the scheduler calculates the current study day based on the enrollment date."
+msgstr "Der aktuelle Studientag wird für jede Person anhand des Anmeldedatums berechnet."
+
+#: JTrack_Dashboard.rst:1224
+msgid "The scheduler checks whether the current study day exists in the generated notification schedule."
+msgstr "Die Planung prüft, ob dieser Tag im erzeugten Mitteilungszeitplan enthalten ist."
+
+#: JTrack_Dashboard.rst:1226
+msgid ""
+"If a configured activation time falls within the current processing window, a push notification "
+"is sent to the participant's device."
+msgstr ""
+"Fällt eine Aktivierungszeit in das aktuelle Verarbeitungsfenster, wird eine Push-Mitteilung an "
+"das Gerät gesendet."
+
+#: JTrack_Dashboard.rst:1228
+msgid "Notifications are delivered through Firebase Cloud Messaging (FCM)."
+msgstr "Die Zustellung erfolgt über Firebase Cloud Messaging (FCM)."
+
+#: JTrack_Dashboard.rst:1231
+msgid "Generated Schedule"
+msgstr "Erzeugter Zeitplan"
+
+#: JTrack_Dashboard.rst:1233
+msgid "The scheduler uses a generated JSON file that maps study days to activation times."
+msgstr "Die erzeugte JSON-Datei ordnet Studientagen Aktivierungszeiten zu."
+
+#: JTrack_Dashboard.rst:1236
+msgid "Example:"
+msgstr "Beispiel:"
+
+#: JTrack_Dashboard.rst:1250
+msgid "In this example:"
+msgstr "In diesem Beispiel:"
+
+#: JTrack_Dashboard.rst:1252
+msgid "Day 0: notifications at 08:00 and 12:00"
+msgstr "Tag 0: Mitteilungen um 08:00 und 12:00 Uhr"
+
+#: JTrack_Dashboard.rst:1253
+msgid "Day 1: notifications at 08:00 and 12:00"
+msgstr "Tag 1: Mitteilungen um 08:00 und 12:00 Uhr"
+
+#: JTrack_Dashboard.rst:1254
+msgid "Day 2: notification at 08:00"
+msgstr "Tag 2: Mitteilung um 08:00 Uhr"
+
+#: JTrack_Dashboard.rst:1256
+msgid "This ensures that participants receive reminders relative to their individual enrollment date."
+msgstr "So erhalten Teilnehmende Erinnerungen relativ zu ihrem individuellen Anmeldedatum."
+
+#: JTrack_Dashboard.rst:1260
+msgid "Notification Delivery"
+msgstr "Mitteilungszustellung"
+
+#: JTrack_Dashboard.rst:1262
+msgid ""
+"Notifications are delivered to enrolled participants through the mobile application and are used "
+"to inform users that new EMA questions are available."
+msgstr ""
+"Mitteilungen werden über die mobile App an angemeldete Teilnehmende zugestellt und informieren "
+"über neue EMA-Fragen."
+
+#: JTrack_Dashboard.rst:1267
+msgid ""
+"Notification schedules are derived directly from the EMA survey configuration. Any changes to "
+"survey activation times are automatically reflected in future notification schedules after the "
+"schedule is regenerated."
+msgstr ""
+"Die Zeitpläne werden direkt aus der EMA-Konfiguration abgeleitet. Geänderte Aktivierungszeiten "
+"werden nach erneuter Zeitplanerzeugung automatisch in künftigen Mitteilungen berücksichtigt."
+
+#: JTrack_Dashboard.rst:1276
+msgid "Technical Overview"
+msgstr "Technische Übersicht"
+
+#: JTrack_Dashboard.rst:1278
+msgid ""
+"JDash follows a modular Django-based architecture with a Bootstrap-powered frontend and embedded "
+"Plotly-Dash dashboards for visualizing participant compliance, sensor activity, and study "
+"progress."
+msgstr ""
+"JDash verwendet eine modulare Django-Architektur mit Bootstrap-Oberfläche und eingebetteten "
+"Plotly-Dash-Dashboards für Teilnahmeverhalten, Sensoraktivität und Studienfortschritt."
+
+#: JTrack_Dashboard.rst:1283
+msgid "Core Components"
+msgstr "Kernkomponenten"
+
+#: JTrack_Dashboard.rst:1284
+msgid ""
+"Backend: Django-based application handling authentication, routing, form processing, database "
+"operations, and server-side rendering."
+msgstr ""
+"Backend: Django-Anwendung für Authentifizierung, Routing, Formularverarbeitung, "
+"Datenbankoperationen und serverseitige Darstellung."
+
+#: JTrack_Dashboard.rst:1287
+msgid ""
+"Frontend: HTML templates styled with Bootstrap, using BootstrapTables and AJAX for interactive "
+"tables, filtering, file uploads, and dynamic UI updates."
+msgstr ""
+"Frontend: HTML-Vorlagen mit Bootstrap, BootstrapTables und AJAX für interaktive Tabellen, Filter,"
+" Datei-Uploads und dynamische Ansichten."
+
+#: JTrack_Dashboard.rst:1291
+msgid ""
+"Database: MariaDB stores studies, subjects, sensor settings, EMA surveys, tasks, audit checks, "
+"notifications, and user-related configuration."
+msgstr ""
+"Datenbank: MariaDB speichert Studien, Teilnehmende, Sensoreinstellungen, EMA-Fragebögen, "
+"Aufgaben, Prüflisten, Mitteilungen und kontobezogene Konfiguration."
+
+#: JTrack_Dashboard.rst:1294
+msgid ""
+"Visualization Components: Interactive compliance visualizations are implemented using Dash and "
+"Plotly components integrated within Django views and templates."
+msgstr ""
+"Visualisierung: Interaktive Compliance-Ansichten werden mit Dash und Plotly in Django-Ansichten "
+"und -Vorlagen eingebunden."
+
+#: JTrack_Dashboard.rst:1297
+msgid ""
+"Deployment: Supports local development with Django ``runserver`` and production deployment using "
+"Apache with ``mod_wsgi``."
+msgstr ""
+"Bereitstellung: Lokale Entwicklung mit Django ``runserver`` und produktiver Betrieb mit Apache "
+"und ``mod_wsgi`` werden unterstützt."
+
+#: JTrack_Dashboard.rst:1301
+msgid "Deployment Instructions"
+msgstr "Bereitstellungsanleitung"
+
+#: JTrack_Dashboard.rst:1304
+msgid ""
+"JDash can be deployed locally for development or on a production web server using Apache and "
+"``mod_wsgi``. The latest deployment steps, environment setup, database configuration, and server "
+"configuration details are maintained in the official GitHub repository."
+msgstr ""
+"JDash kann lokal für die Entwicklung oder produktiv mit Apache und ``mod_wsgi`` betrieben werden."
+" Aktuelle Schritte, Umgebungseinrichtung, Datenbank- und Serverkonfiguration werden im "
+"offiziellen GitHub-Repository gepflegt."
+
+#: JTrack_Dashboard.rst:1308
+msgid "`JTrack Dashboard repository <https://github.com/Biomarker-Development-at-INM7/JTrack-dashboard>`_"
+msgstr "`JTrack-Dashboard-Repository <https://github.com/Biomarker-Development-at-INM7/JTrack-dashboard>`_"
+
+#~ msgid ":ref:`(5) – History <history-study>`"
+#~ msgstr ":ref:`(5) – History <history-study>`"
+
+#~ msgid ""
+#~ "Open **QC** to check study workflows before "
+#~ "recruitment and during data collection. Use the "
+#~ "checklist to record validation results and follow up"
+#~ " on problems."
+#~ msgstr ""
+#~ "Öffnen Sie **QC**, um Studienabläufe vor der "
+#~ "Rekrutierung und während der Erhebung zu prüfen. "
+#~ "Dokumentieren Sie Validierungsergebnisse und verfolgen Sie "
+#~ "Probleme in der Checkliste."
+
+#~ msgid "Find a check using **Search** or the **Completion status** filter."
+#~ msgstr "Finden Sie Prüfungen über **Search** oder den Filter **Completion status**."
+
+#~ msgid "Follow its **Steps** and compare the result with **Expected Outcome**."
+#~ msgstr "Folgen Sie den **Steps** und vergleichen Sie das Ergebnis mit **Expected Outcome**."
+
+#~ msgid ""
+#~ "Record completion in the appropriate **Admin** or "
+#~ "**Owner** column for your role, then click "
+#~ "**Update** to save the checklist changes."
+#~ msgstr ""
+#~ "Dokumentieren Sie den Abschluss gemäß Ihrer Rolle "
+#~ "unter **Admin** oder **Owner** und speichern Sie mit"
+#~ " **Update**."
+
+#~ msgid ""
+#~ "Use **Comments** to document observations, failures, or"
+#~ " follow-up work. Comments retain the username and"
+#~ " timestamp."
+#~ msgstr ""
+#~ "Halten Sie Beobachtungen, Fehler oder Nacharbeiten unter"
+#~ " **Comments** fest. Kommentare behalten Benutzername und "
+#~ "Zeitstempel."
+
+#~ msgid "Quality-control checklist with Update, search, completion filters, and comments"
+#~ msgstr "QC-Checkliste mit Update, Suche, Abschlussfiltern und Kommentaren"
+
+#~ msgid ""
+#~ "Checklist results do not change participant data "
+#~ "collection. Allow for synchronization and processing "
+#~ "delays when checking received data; the page notes"
+#~ " that data becomes available one day after a "
+#~ "participant syncs."
+#~ msgstr ""
+#~ "Checklistenergebnisse ändern die Datenerhebung nicht. "
+#~ "Berücksichtigen Sie Synchronisierungs- und Verarbeitungsverzögerungen"
+#~ " bei der Datenprüfung. Die Seite weist darauf "
+#~ "hin, dass Daten einen Tag nach der Synchronisierung"
+#~ " einer Person verfügbar werden."
+
+#~ msgid "Open **History** on a study to inspect saved configurations or trace changes."
+#~ msgstr "Öffnen Sie **History**, um gespeicherte Konfigurationen oder Änderungen nachzuvollziehen."
+

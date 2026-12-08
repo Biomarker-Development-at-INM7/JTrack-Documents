@@ -1,0 +1,218 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-11-23 12:39+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: developers.rst:5
+msgid "Data Storage"
+msgstr "Datenspeicherung"
+
+#: developers.rst:7
+msgid ""
+"JTrack stores smartphone, wearable, and EMA data using a structured, BIDS-inspired organization. "
+"Data is grouped by study, participant, and data source, facilitating longitudinal analyses and "
+"reproducible research."
+msgstr ""
+"JTrack speichert Smartphone-, Wearable- und EMA-Daten in einer strukturierten, an BIDS "
+"angelehnten Organisation. Die Daten werden nach Studie, Teilnehmenden und Datenquelle gruppiert. "
+"Das erleichtert Längsschnittanalysen und reproduzierbare Forschung."
+
+#: developers.rst:11
+msgid ""
+"For study configuration and export controls, see :doc:`JDash <JTrack_Dashboard>`. For the watch-"
+"to-phone processing pipeline, see :ref:`Garmin Collection and Processing Architecture <garmin-"
+"architecture>`."
+msgstr ""
+"Studienkonfiguration und Exportfunktionen sind unter :doc:`JDash <JTrack_Dashboard>` beschrieben."
+" Zur Verarbeitung zwischen Uhr und Smartphone siehe :ref:`Architektur der Garmin-Erfassung und "
+"-Verarbeitung <garmin-architecture>`."
+
+#: developers.rst:13
+msgid "BIDS Structure"
+msgstr "BIDS-Struktur"
+
+#: developers.rst:18
+msgid "Data Sources"
+msgstr "Datenquellen"
+
+#: developers.rst:20
+msgid "The platform collects three primary categories of data:"
+msgstr "Die Plattform erhebt drei Hauptkategorien von Daten:"
+
+#: developers.rst:22
+msgid "Smartphone sensor data"
+msgstr "Smartphone-Sensordaten"
+
+#: developers.rst:23 developers.rst:204
+msgid "EMA questionnaire responses"
+msgstr "Antworten auf EMA-Fragebögen"
+
+#: developers.rst:24
+msgid "Wearable device data (e.g., Garmin)"
+msgstr "Wearable-Daten (z. B. Garmin)"
+
+#: developers.rst:26
+msgid "Each data source is stored independently and linked through the participant identifier."
+msgstr "Jede Datenquelle wird unabhängig gespeichert und über die Teilnehmerkennung verknüpft."
+
+#: developers.rst:31
+msgid "Smartphone Sensor Data"
+msgstr "Smartphone-Sensordaten"
+
+#: developers.rst:33
+msgid ""
+"Smartphone sensors generate timestamped JSON records. Each sensor type produces its own data "
+"structure depending on the information collected."
+msgstr ""
+"Smartphone-Sensoren erzeugen JSON-Datensätze mit Zeitstempeln. Je nach erhobenen Informationen "
+"verwendet jeder Sensortyp eine eigene Datenstruktur."
+
+#: developers.rst:36
+msgid "Example: Activity Recognition"
+msgstr "Beispiel: Aktivitätserkennung"
+
+#: developers.rst:50
+msgid "Example: Application Usage"
+msgstr "Beispiel: App-Nutzung"
+
+#: developers.rst:67
+msgid "Example: Location"
+msgstr "Beispiel: Standort"
+
+#: developers.rst:88
+msgid "EMA Data"
+msgstr "EMA-Daten"
+
+#: developers.rst:90
+msgid "EMA responses are stored as timestamped question-answer records."
+msgstr "EMA-Antworten werden als Frage-Antwort-Datensätze mit Zeitstempeln gespeichert."
+
+#: developers.rst:92
+msgid "Example:"
+msgstr "Beispiel:"
+
+#: developers.rst:117
+msgid "Garmin Wearable Data"
+msgstr "Garmin-Wearable-Daten"
+
+#: developers.rst:119
+msgid ""
+"Garmin devices can provide physiological and activity-related measurements, depending on the "
+"device model and enabled sensors."
+msgstr ""
+"Garmin-Geräte können je nach Modell und aktivierten Sensoren physiologische und "
+"aktivitätsbezogene Messwerte bereitstellen."
+
+#: developers.rst:122
+msgid ""
+"The exact signals also depend on firmware, Garmin SDK support, and licensing. See :doc:`Garmin "
+"Integration <Garmin_Integration>` for supported workflows and limitations."
+msgstr ""
+"Die verfügbaren Signale hängen außerdem von Firmware, Garmin-SDK-Unterstützung und Lizenz ab. "
+"Unterstützte Abläufe und Einschränkungen finden Sie unter :doc:`Garmin-Integration "
+"<Garmin_Integration>`."
+
+#: developers.rst:125
+msgid "Example: Heart Rate"
+msgstr "Beispiel: Herzfrequenz"
+
+#: developers.rst:144
+msgid "Example: Respiration"
+msgstr "Beispiel: Atemfrequenz"
+
+#: developers.rst:163
+msgid "Example: Steps"
+msgstr "Beispiel: Schritte"
+
+#: developers.rst:186
+msgid "Data Export"
+msgstr "Datenexport"
+
+#: developers.rst:188
+msgid ""
+"Use **Download data** on the :ref:`Study Details page <study-details-subjects-view>` in `JDash "
+"<https://jdash.inm7.de/>`_ to request study exports. See :ref:`Roles & Permissions <jdash-"
+"permissions>` for download access; QR-code downloads are separate from exports of collected study"
+" data."
+msgstr ""
+"Verwenden Sie **Download data** auf der :ref:`Studien-Detailseite <study-details-subjects-view>` "
+"in `JDash <https://jdash.inm7.de/>`_, um Studienexporte anzufordern. Zu Downloadberechtigungen "
+"siehe :ref:`Rollen und Berechtigungen <jdash-permissions>`. QR-Code-Downloads sind von Exporten "
+"erhobener Studiendaten getrennt."
+
+#: developers.rst:193
+msgid "JDash provides functionality to export both raw and processed study data."
+msgstr "JDash ermöglicht den Export sowohl roher als auch verarbeiteter Studiendaten."
+
+#: developers.rst:195
+msgid "**Raw Data Export**"
+msgstr "**Rohdatenexport**"
+
+#: developers.rst:197
+msgid ""
+"Raw exports contain the original JSON records collected from smartphones, wearable devices, and "
+"EMA questionnaires. These exports preserve the original data structure and timestamps as recorded"
+" by the JTrack applications."
+msgstr ""
+"Rohdatenexporte enthalten die ursprünglichen JSON-Datensätze aus Smartphones, Wearables und EMA-"
+"Fragebögen. Die ursprüngliche Datenstruktur und die von den JTrack-Apps erfassten Zeitstempel "
+"bleiben erhalten."
+
+#: developers.rst:201
+msgid "Examples include:"
+msgstr "Dazu gehören beispielsweise:"
+
+#: developers.rst:203
+msgid "Smartphone sensor records"
+msgstr "Smartphone-Sensordatensätze"
+
+#: developers.rst:205
+msgid "Garmin wearable measurements"
+msgstr "Garmin-Wearable-Messwerte"
+
+#: developers.rst:207
+msgid "**Processed Data Export**"
+msgstr "**Export verarbeiteter Daten**"
+
+#: developers.rst:209
+msgid ""
+"Processed exports transform raw records into tabular CSV files suitable for quality control, "
+"reporting, and downstream analysis."
+msgstr ""
+"Verarbeitete Exporte wandeln Rohdatensätze in tabellarische CSV-Dateien für Qualitätskontrolle, "
+"Berichte und weiterführende Analysen um."
+
+#: developers.rst:212
+msgid "Currently available exports include:"
+msgstr "Derzeit sind folgende Exporte verfügbar:"
+
+#: developers.rst:214
+msgid "Data-per-day summaries per subject"
+msgstr "Zusammenfassungen der Daten pro Tag und teilnehmender Person"
+
+#: developers.rst:216
+msgid "Additional processed export formats will be added in future releases."
+msgstr "Weitere Formate für verarbeitete Exporte werden in künftigen Versionen ergänzt."
+
+#: developers.rst:220
+msgid ""
+"Processed CSV files are generated from the underlying raw JSON records and may include derived "
+"metrics, aggregations, or quality-control indicators depending on the selected export type."
+msgstr ""
+"Verarbeitete CSV-Dateien werden aus den zugrunde liegenden JSON-Rohdatensätzen erzeugt. Abhängig "
+"vom Exporttyp können sie abgeleitete Kennwerte, Aggregationen oder Indikatoren zur "
+"Qualitätskontrolle enthalten."
+

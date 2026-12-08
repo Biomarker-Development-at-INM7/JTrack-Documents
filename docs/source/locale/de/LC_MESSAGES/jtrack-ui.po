@@ -1,0 +1,67 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-11-23 12:39+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#. Interface: language; preserve any {placeholders}.
+msgid "Language"
+msgstr "Sprache"
+
+#. Interface: search_results; preserve any {placeholders}.
+msgid "Search Results"
+msgstr "Suchergebnisse"
+
+#. Interface: summary; preserve any {placeholders}.
+#, python-brace-format
+msgid "{headings} matching headings · {matches} text matches across {pages} pages."
+msgstr "{headings} passende Überschriften · {matches} Texttreffer auf {pages} Seiten."
+
+#. Interface: no_matches; preserve any {placeholders}.
+msgid "No matches found. Try another word or a shorter phrase."
+msgstr "Keine Treffer gefunden. Versuchen Sie ein anderes Wort oder einen kürzeren Ausdruck."
+
+#. Interface: matching_headings; preserve any {placeholders}.
+msgid "Matching headings"
+msgstr "Passende Überschriften"
+
+#. Interface: matches_in_text; preserve any {placeholders}.
+msgid "Matches in text"
+msgstr "Treffer im Text"
+
+#. Interface: expand_hint; preserve any {placeholders}.
+msgid "Expand a page to see its text matches from top to bottom."
+msgstr "Klappen Sie eine Seite auf, um ihre Texttreffer in Seitenreihenfolge anzuzeigen."
+
+#. Interface: collapse; preserve any {placeholders}.
+msgid "Collapse"
+msgstr "Einklappen"
+
+#. Interface: expand; preserve any {placeholders}.
+msgid "Expand"
+msgstr "Aufklappen"
+
+#. Interface: repo_description; preserve any {placeholders}.
+msgid "Explore JTrack code, issues, and other details on GitHub."
+msgstr "JTrack-Code, Fehlermeldungen und weitere Informationen auf GitHub ansehen."
+
+#. Interface: repo_link; preserve any {placeholders}.
+msgid "View repository"
+msgstr "Repository ansehen"
+
+#. Interface: powered_by; preserve any {placeholders}.
+msgid "Powered by Sphinx & Furo"
+msgstr "Erstellt mit Sphinx & Furo"
+

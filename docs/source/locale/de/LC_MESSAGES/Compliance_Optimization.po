@@ -1,0 +1,166 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-11-23 12:39+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: Compliance_Optimization.rst:3
+msgid "Compliance Optimization"
+msgstr "Teilnahme und Datenvollständigkeit verbessern"
+
+#: Compliance_Optimization.rst:5
+msgid ""
+"Reliable participation depends not only on the study configuration, but also on a few phone "
+"settings and participant habits. Study teams should explain the following instructions during "
+"enrollment and repeat them when compliance decreases."
+msgstr ""
+"Eine zuverlässige Teilnahme hängt neben der Studienkonfiguration auch von einigen Smartphone-"
+"Einstellungen und Gewohnheiten der Teilnehmenden ab. Studienteams sollten die folgenden Hinweise "
+"bei der Anmeldung erklären und bei nachlassender Teilnahme erneut besprechen."
+
+#: Compliance_Optimization.rst:8
+msgid "Important Instructions"
+msgstr "Wichtige Hinweise"
+
+#: Compliance_Optimization.rst:13
+msgid "For JTrack Social"
+msgstr "Für JTrack Social"
+
+#: Compliance_Optimization.rst:16
+msgid "Keep the App Available in the Background"
+msgstr "Die App im Hintergrund verfügbar halten"
+
+#: Compliance_Optimization.rst:18
+msgid ""
+"JTrack Social performs passive collection, delayed SensorKit retrieval (only on iOS), "
+"synchronization, and uploads while participants use their phones normally. Participants do not "
+"need to keep the app visible, but they should:"
+msgstr ""
+"JTrack Social führt die passive Erfassung, den verzögerten SensorKit-Abruf (nur unter iOS), die "
+"Synchronisierung und das Hochladen durch, während Teilnehmende ihr Smartphone normal verwenden. "
+"Die App muss nicht sichtbar bleiben. Teilnehmende sollten jedoch:"
+
+#: Compliance_Optimization.rst:20
+msgid "keep JTrack Social installed and avoid force-closing it from the recent-apps view;"
+msgstr ""
+"JTrack Social installiert lassen und die App nicht in der Übersicht der zuletzt verwendeten Apps "
+"zwangsweise schließen;"
+
+#: Compliance_Optimization.rst:21
+msgid ""
+"open the app regularly, preferably once per day, so pending data and wearable synchronizations "
+"can be processed;"
+msgstr ""
+"die App regelmäßig, möglichst einmal täglich, öffnen, damit ausstehende Daten und Wearable-"
+"Synchronisierungen verarbeitet werden können;"
+
+#: Compliance_Optimization.rst:22
+msgid ""
+"allow notifications, motion/activity, Bluetooth, location, and other permissions requested for "
+"the study;"
+msgstr ""
+"Mitteilungen, Bewegung/Aktivität, Bluetooth, Standort und weitere für die Studie angeforderte "
+"Berechtigungen erlauben;"
+
+#: Compliance_Optimization.rst:23
+msgid "keep **Background App Refresh** enabled on iOS; and"
+msgstr "unter iOS die **Hintergrundaktualisierung** eingeschaltet lassen; und"
+
+#: Compliance_Optimization.rst:24
+msgid ""
+"set battery use to **Unrestricted** and disable automatic permission removal for JTrack Social on"
+" Android."
+msgstr ""
+"unter Android die Akkunutzung auf **Uneingeschränkt** setzen und das automatische Entfernen von "
+"Berechtigungen für JTrack Social deaktivieren."
+
+#: Compliance_Optimization.rst:26
+msgid ""
+"When a Garmin wearable is used, Bluetooth should remain enabled and the watch should stay charged"
+" and near the phone. Opening JTrack Social also triggers a foreground wearable synchronization."
+msgstr ""
+"Bei Verwendung eines Garmin-Wearables sollte Bluetooth eingeschaltet bleiben. Die Uhr sollte "
+"geladen sein und sich in der Nähe des Smartphones befinden. Beim Öffnen von JTrack Social wird "
+"auch eine Wearable-Synchronisierung im Vordergrund ausgelöst."
+
+#: Compliance_Optimization.rst:29
+msgid ""
+"Swiping JTrack Social away or applying aggressive battery restrictions can delay background "
+"collection and synchronization. iOS and Android ultimately decide when background work may run, "
+"so opening the app regularly is the most reliable way to process pending data."
+msgstr ""
+"Das Wegwischen von JTrack Social oder strenge Akkubeschränkungen können die Erfassung und "
+"Synchronisierung im Hintergrund verzögern. iOS und Android entscheiden letztlich, wann "
+"Hintergrundaufgaben ausgeführt werden dürfen. Regelmäßiges Öffnen der App ist daher der "
+"zuverlässigste Weg, ausstehende Daten zu verarbeiten."
+
+#: Compliance_Optimization.rst:34
+msgid "For JTrack EMA+"
+msgstr "Für JTrack EMA+"
+
+#: Compliance_Optimization.rst:37
+msgid "Use Calendar Events for Scheduled EMA Prompts"
+msgstr "Kalenderereignisse für geplante EMA-Erinnerungen verwenden"
+
+#: Compliance_Optimization.rst:39
+msgid ""
+"Calendar events are an important additional reminder channel for time-sensitive EMA surveys. When"
+" JTrack EMA+ offers to add an event, participants should select a calendar and confirm **Add "
+"Event**."
+msgstr ""
+"Kalenderereignisse sind ein wichtiger zusätzlicher Erinnerungskanal für zeitgebundene EMA-"
+"Fragebögen. Wenn JTrack EMA+ das Hinzufügen eines Ereignisses anbietet, sollten Teilnehmende "
+"einen Kalender auswählen und **Add Event** bestätigen."
+
+#: Compliance_Optimization.rst:41
+msgid "For reliable reminders, participants should:"
+msgstr "Für zuverlässige Erinnerungen sollten Teilnehmende:"
+
+#: Compliance_Optimization.rst:43
+msgid "grant calendar and notification permissions;"
+msgstr "Kalender- und Mitteilungsberechtigungen erteilen;"
+
+#: Compliance_Optimization.rst:44
+msgid "keep notifications enabled for both JTrack EMA+ and the selected calendar app;"
+msgstr "Mitteilungen sowohl für JTrack EMA+ als auch für die ausgewählte Kalender-App aktiviert lassen;"
+
+#: Compliance_Optimization.rst:45
+msgid "verify that Focus or Do Not Disturb settings do not silence study reminders; and"
+msgstr "prüfen, ob Fokus oder „Nicht stören“ die Studienerinnerungen unterdrücken; und"
+
+#: Compliance_Optimization.rst:46
+msgid "avoid deleting study events from the calendar while participation is ongoing."
+msgstr "während der Teilnahme keine Studienereignisse aus dem Kalender löschen."
+
+#: Compliance_Optimization.rst:49
+msgid ""
+"Calendar events complement JTrack notifications; they do not submit a questionnaire "
+"automatically. Participants must still open JTrack EMA+ and complete the survey within the "
+"configured time window."
+msgstr ""
+"Kalenderereignisse ergänzen die JTrack-Mitteilungen; sie senden keinen Fragebogen automatisch ab."
+" Teilnehmende müssen JTrack EMA+ weiterhin öffnen und den Fragebogen im vorgesehenen Zeitfenster "
+"ausfüllen."
+
+#: Compliance_Optimization.rst:51
+msgid ""
+"For installation and daily use, see :doc:`JTrack Social <Social>` and :doc:`JTrack EMA+ <EMA>`. "
+"If these checks do not resolve a problem, continue with :ref:`the troubleshooting checklist "
+"<before-contacting-us>`."
+msgstr ""
+"Hinweise zu Installation und täglicher Nutzung finden Sie unter :doc:`JTrack Social <Social>` und"
+" :doc:`JTrack EMA+ <EMA>`. Falls diese Prüfungen das Problem nicht lösen, fahren Sie mit der "
+":ref:`Checkliste zur Fehlerbehebung <before-contacting-us>` fort."
+

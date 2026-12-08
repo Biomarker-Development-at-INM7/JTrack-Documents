@@ -43,7 +43,7 @@ How do I get started with a new study?
 
 Contact the team to arrange an **onboarding meeting**. During onboarding, we discuss the research question, required apps and sensors, study duration, participant workflow, consent and data-protection requirements, JDash configuration, test devices, and the validation plan. A pilot study should be completed before production enrollment. See
 :ref:`Create New Study <create-study>` and the
-:ref:`QC checklist <audit-study>` for the dashboard workflow.
+:ref:`Quality Checks <audit-study>` for the dashboard workflow.
 
 .. _faq-running-study-updates:
 
@@ -123,7 +123,7 @@ and :ref:`Permissions by Sensor <social-permissions>` for setup instructions.
 Should a study be tested before enrollment?
 +++++++++++++++++++++++++++++++++++++++++++
 
-Yes. Create a pilot study in JDash and test enrollment, permissions, background behavior, sensor data, Active Labeling or EMA schedules, wearable synchronization, server uploads, and study completion on the actual phone and watch models planned for participants. Use the :ref:`JTrack Social administrator tools <social-admin-tools>` and the :ref:`JDash QC checklist <audit-study>` and
+Yes. Create a pilot study in JDash and test enrollment, permissions, background behavior, sensor data, Active Labeling or EMA schedules, wearable synchronization, server uploads, and study completion on the actual phone and watch models planned for participants. Use the :ref:`JTrack Social administrator tools <social-admin-tools>` and the :ref:`JDash Quality Checks <audit-study>` and
 :ref:`Compliance Monitoring <jdash-compliance-monitoring>` during validation.
 
 Should participants keep JTrack open?

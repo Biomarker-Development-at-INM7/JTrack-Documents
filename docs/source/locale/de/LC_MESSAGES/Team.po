@@ -1,0 +1,59 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-11-23 12:39+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: Team.rst:3
+msgid "Meet the Team"
+msgstr "Unser Team"
+
+#: Team.rst:5
+msgid ""
+"The JTrack platform is developed and maintained by the Biomarker Development Group at the "
+"Institute of Neuroscience and Medicine (INM-7, Brain and Behaviour), Forschungszentrum Jülich."
+msgstr ""
+"Die JTrack-Plattform wird von der Biomarker Development Group am Institut für Neurowissenschaften"
+" und Medizin (INM-7, Gehirn und Verhalten) des Forschungszentrums Jülich entwickelt und betreut."
+
+#: Team.rst:8
+msgid "Core Team"
+msgstr "Kernteam"
+
+#: Team.rst:10
+msgid "`Prof. Dr. Juergen Dukart <https://www.fz-juelich.de/profile/dukart_j>`_"
+msgstr "`Prof. Dr. Juergen Dukart <https://www.fz-juelich.de/profile/dukart_j>`_"
+
+#: Team.rst:12
+msgid "`Dr. Mehran Turna <https://www.fz-juelich.de/profile/turna_m>`_"
+msgstr "`Dr. Mehran Turna <https://www.fz-juelich.de/profile/turna_m>`_"
+
+#: Team.rst:14
+msgid "`Jona Fischer <https://www.fz-juelich.de/profile/fischer_j>`_"
+msgstr "`Jona Fischer <https://www.fz-juelich.de/profile/fischer_j>`_"
+
+#: Team.rst:16
+msgid "`Mamaka Narava <https://www.fz-juelich.de/profile/narava_m>`_"
+msgstr "`Mamaka Narava <https://www.fz-juelich.de/profile/narava_m>`_"
+
+#: Team.rst:18
+msgid ""
+"For technical support, follow the reporting steps in :doc:`Troubleshooting <Troubleshooting>`. "
+"For collaboration enquiries, use the contact information on the :ref:`Contact Us <contact-us>`."
+msgstr ""
+"Für technische Unterstützung folgen Sie den Schritten unter :doc:`Fehlerbehebung "
+"<Troubleshooting>`. Für Kooperationsanfragen nutzen Sie die Angaben unter :ref:`Kontakt <contact-"
+"us>`."
+

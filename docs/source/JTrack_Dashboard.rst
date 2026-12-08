@@ -22,7 +22,7 @@ Login
 Use your registered researcher account to access your studies.
 
 .. image:: image/JDash/JDashLogin.png
-    :width: 80%
+    :width: 100%
     :align: center
     :alt: Login page with numbered login, contact, deletion, and language controls
 
@@ -50,7 +50,7 @@ Login Form
 Data Deletion Form
 ------------------
 
-Participants can open **Delete Request** (3) to request removal of their
+Participants can open **Delete Request** (2) to request removal of their
 collected data. Find your **Subject ID** in the JTrack app's menu or info (i)
 view, then enter it with your email address and reason and click **Submit**.
 Deletion starts when the request is received and may take 1–2 business days
@@ -244,7 +244,7 @@ filter, and sorting to find a study, or switch between **Grid** and **List**
 views. Available actions depend on your study role.
 
 .. image:: image/JDash/JDashStudyGrid.png
-    :width: 80%
+    :width: 100%
     :align: center
     :alt: Studies grid with filters and numbered study actions
 
@@ -255,8 +255,7 @@ views. Available actions depend on your study role.
     - :ref:`(1) – Add Study <create-study>`
     - :ref:`(2) – View <study-details-subjects-view>`
     - :ref:`(3) – Edit <edit-study>`
-    - :ref:`(4) – QC <audit-study>`
-    - :ref:`(5) – History <history-study>`
+    - :ref:`(4) – Quality Checks <audit-study>`
 
 .. _create-study:
 
@@ -267,7 +266,7 @@ Click **Add Study** to define the study settings and the data participants
 will provide. Configure the components required by your protocol.
 
 .. image:: image/JDash/JDashStudyCreate.png
-    :width: 80%
+    :width: 100%
     :align: center
     :alt: Study creation form with general settings and optional tracking and EMA sections
 
@@ -279,7 +278,7 @@ will provide. Configure the components required by your protocol.
     - :ref:`Passive Tracking (2) <passive-tracking>`
     - :ref:`Active Tracking (3) <active-tracking>`
     - :ref:`Ecological Momentary Assessment (EMA) (4) <ema-conf>`
-    - :ref:`Wearable Devices <wearables>`
+    - :ref:`Wearable Devices (5) <wearables>`
 
 .. _general:
 
@@ -444,16 +443,18 @@ preparing participant enrollment.
       download instructions are sent by email. See :ref:`Data Export <data-export>`
       for formats and :ref:`Roles & Permissions <jdash-permissions>` for access.
     - **Review tools (2):** open **EMA delivery** to review EMA notification
-      delivery, :ref:`History <history-study>` to inspect recorded study changes,
-      or :ref:`QC <audit-study>` for the quality-control checklist.
+      delivery, :ref:`Activity Log <history-study>` to inspect recorded study changes,
+      or :ref:`Quality Checks <audit-study>` for automated validation.
+      **Conclude study** ends the study; **Help** opens contextual guidance.
     - **EMA (3):** inspect the questionnaire assigned to the study. See the
       :ref:`survey editor <survey-edit-view>` for question configuration.
     - :ref:`Assigned members (4) <study-assigned-members>`: review who has access
       to the study and open membership management.
     - :ref:`Study status (5) <study-status>`: review reported sensor and permission
       checks and identify participants who may need follow-up.
-    - :ref:`Participant actions (6) <subject-management>`: add participants,
-      prepare QR codes, send notifications, or change participant status.
+    - :ref:`Participant actions (6) <subject-management>`: download or generate
+      QR codes, send notifications, or change participant status. **Add subjects**
+      is now in the **Total number of subjects** card above these actions.
     - :ref:`Subject table (7) <subject-table>`: inspect participant records
       and received data.
 
@@ -510,13 +511,14 @@ checks, see :ref:`iOS troubleshooting <social-troubleshooting-ios>`.
 Participant Management
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-Use **Add subjects** to create additional participant IDs. This is separate
+Use **Add subjects** in the **Total number of subjects** summary card to create
+additional participant IDs. This is separate
 from editing the planned **Number of subjects** in the study configuration.
 The generated IDs follow the study naming convention, for example
 ``Demo_Study_00005``.
 
-Use **Generate QR** for the ID range shown on the button, and the QR download
-control to obtain enrollment materials. Check the range before distributing
+Use **Generate QR codes** for the ID range shown on the button and
+**Download QR codes** to obtain enrollment materials. Check the range before distributing
 the codes to participants. Enrollment instructions are available in the
 :doc:`JTrack Social <Social>` and :doc:`JTrack EMA+ <EMA>` guides.
 
@@ -570,8 +572,10 @@ If you choose **Remove and delete subject data**:
 Subject Table
 ~~~~~~~~~~~~~~
 
-Use the filters beneath the column headings to find a participant or restrict
-the view by app, sensor information, or status. **App** distinguishes JTrack
+Use **Search subjects** above the table to search by subject ID, activation
+code, or app. Combine it with the **App**, **Sensor**, and **Status** filters;
+**Clear** resets the filters. The table shows 30 subjects per page in this
+example, so check the other pages when reviewing a larger cohort. **App** distinguishes JTrack
 Social (``main``) from EMA (``ema``). A participant may have multiple entries,
 including records for different apps or repeated enrollments; inspect the
 individual entry before acting on it.
@@ -582,7 +586,7 @@ and departure dates, received batch counts, and the last-received timestamp
 for each sensor. These details help identify which recordings have arrived
 and which may need follow-up.
 
-Use the refresh control to update the view or **Export table to CSV** to save
+Use the refresh control to update the view or **Export CSV** to save
 the displayed table separately from the study data export.
 
 .. _notifications:
@@ -649,34 +653,43 @@ synchronize to confirm the intended settings are in use.
 Audit / Quality Control
 -------------------------
 
-Open **QC** to check study workflows before recruitment and during data
-collection. Use the checklist to record validation results and follow up on
-problems.
+Open **Quality Checks** from a study card or the Study Details toolbar before
+recruitment and during validation. JDash automatically checks the study setup
+and available test data. This replaces the earlier manually completed checklist.
 
-1. Find a check using **Search** or the **Completion status** filter.
-2. Follow its **Steps** and compare the result with **Expected Outcome**.
-3. Record completion in the appropriate **Admin** or **Owner** column for
-   your role, then click **Update** to save the checklist changes.
-4. Use **Comments** to document observations, failures, or follow-up work.
-   Comments retain the username and timestamp.
+1. Under **QC test participants**, select one or more enrolled participant IDs.
+   The page recommends testing with at least one Android device and one iOS device.
+2. Click **Save participants and run QC** to save the selection and run checks.
+3. Expand the **Android** and **iOS** panels to inspect detected test activations.
+   **Waiting for enrollment** or **Waiting for test data** means the required
+   evidence has not arrived; selecting an ID alone does not demonstrate a pass.
+4. Review **Study readiness** and the lists under **Checks passed**,
+   **Need your action**, and **With technical team**. Follow up on each finding
+   rather than treating an empty result list as a completed validation.
+5. After resolving a finding or receiving new test data, click **Run QC again**
+   and check **Last checked** to confirm the result's recency.
 
-.. image:: image/JDash/JDashQC.png
-    :width: 80%
+.. image:: image/JDash/JDashStudyQC.png
+    :width: 100%
     :align: center
-    :alt: Quality-control checklist with Update, search, completion filters, and comments
+    :alt: Automated quality checks with test participant selection, Android and iOS activation panels, waiting status, readiness, result groups, and rerun control
 
 .. note::
 
-   Checklist results do not change participant data collection. Allow for
-   synchronization and processing delays when checking received data; the
-   page notes that data becomes available one day after a participant syncs.
+   Analytics and exports can take up to **24 hours after enrollment**, as noted
+   on the QC page. The screenshot's **0%** with **0 of 0 checks passed** and
+   **Waiting for test data** is a waiting state, not evidence that checks have
+   passed or failed. Check :ref:`received data <jdash-compliance-monitoring>`
+   and test-device setup when results remain unavailable.
 
 .. _history-study:
 
 Study History
 -----------------------
 
-Open **History** on a study to inspect saved configurations or trace changes.
+Open **Activity Log** in Study Details to inspect saved configurations or trace
+changes. The log separates **JSON versions** from **Audit history**; use
+**Back to overview** to return to the study.
 
 **JSON versions**
 
@@ -821,6 +834,10 @@ in the editor support three tasks:
 - **Row actions (3):** edit a question or duplicate it as a starting point
   for another question. Review copied settings before saving.
 
+The toolbar's history icon opens the survey history; **Help** provides contextual
+guidance. Use the ordering controls beside **Id** to adjust question order, then
+review any :ref:`conditional rules <survey-conditional-logic>` that use question IDs.
+
 The survey-definition download is separate from
 :ref:`exports of participant responses <data-export>`.
 
@@ -955,6 +972,17 @@ participants to encode it in free text.
       - A location response.
     * - Consent
       - A participant consent response.
+    * - Action
+      - A button that opens a website or an app.
+
+For **Action**, enter the **Button text** participants will see and choose
+**Open web** or **Open app** as the action type. Test the configured action
+on the devices used in your study before distributing the survey.
+
+.. image:: image/JDash/JDashSurveyQuestionAction.png
+    :width: 100%
+    :align: center
+    :alt: Action question settings with Button text and Open web or Open app choices
 
 For choice and sliding questions, also configure the
 :ref:`answer settings <answer-form>` before saving.
@@ -1049,10 +1077,10 @@ For **Single Choice** and **Multiple Choice**, click **Add Choice** to create
 response options. Enter clear labels, use the drag handles to arrange the
 options, and use the trash icon to remove an option.
 
-.. image:: image/JDash/survey_edit_answer.png
+.. image:: image/JDash/JDashSurveyAnswers.png
     :width: 90%
     :align: center
-    :alt: Answer choices Ja and Nein with Add Choice, drag handles, and delete controls
+    :alt: Answer choices Yes, No, and Maybe with Add Choice, drag handles, and delete controls
 
 For **Sliding**, configure minimum and maximum values, the step size, endpoint
 labels, and the default value.

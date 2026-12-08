@@ -1,0 +1,401 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-11-23 12:39+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: FAQ.rst:3
+msgid "Frequently Asked Questions"
+msgstr "Häufig gestellte Fragen"
+
+#: FAQ.rst:6
+msgid "Which JTrack app should I use?"
+msgstr "Welche JTrack-App sollte ich verwenden?"
+
+#: FAQ.rst:8
+msgid ""
+"Use :doc:`JTrack Social <Social>` for smartphone and wearable sensing, and :doc:`JTrack EMA+ "
+"<EMA>` for questionnaires and ecological momentary assessments. A study may use either app or "
+"both. Researchers configure both through :doc:`JDash <JTrack_Dashboard>`."
+msgstr ""
+"Verwenden Sie :doc:`JTrack Social <Social>` für Smartphone- und Wearable-Sensordaten und "
+":doc:`JTrack EMA+ <EMA>` für Fragebögen und Ecological Momentary Assessments. Eine Studie kann "
+"eine oder beide Apps verwenden. Forschende konfigurieren beide über :doc:`JDash "
+"<JTrack_Dashboard>`."
+
+#: FAQ.rst:11
+msgid "Which operating systems are supported?"
+msgstr "Welche Betriebssysteme werden unterstützt?"
+
+#: FAQ.rst:13
+msgid "The current minimum versions are:"
+msgstr "Derzeit gelten folgende Mindestversionen:"
+
+#: FAQ.rst:15
+msgid "**JTrack Social:** iOS 16 or later and Android 14 or later."
+msgstr "**JTrack Social:** iOS 16 oder neuer und Android 14 oder neuer."
+
+#: FAQ.rst:16
+msgid "**JTrack EMA+:** iOS 16 or later and Android 12 or later."
+msgstr "**JTrack EMA+:** iOS 16 oder neuer und Android 12 oder neuer."
+
+#: FAQ.rst:18
+msgid ""
+"JTrack Social 2.47 was the final release supporting iOS 15. For new studies, use devices that can"
+" run a currently supported operating-system version and keep both the phone and app updated."
+msgstr ""
+"JTrack Social 2.47 war die letzte Version mit Unterstützung für iOS 15. Verwenden Sie für neue "
+"Studien Geräte mit einer aktuell unterstützten Betriebssystemversion und halten Sie Smartphone "
+"und App aktuell."
+
+#: FAQ.rst:21
+msgid "Which smartphone sensors are supported?"
+msgstr "Welche Smartphone-Sensoren werden unterstützt?"
+
+#: FAQ.rst:23
+msgid ""
+"JTrack Social can support location, activity recognition, pedometer data, app usage, lock/unlock "
+"information, derived movement features, Apple Health data, and study-configured audio. Raw "
+"accelerometer and gyroscope data are available only during **Active Labeling**, not for passive "
+"monitoring."
+msgstr ""
+"JTrack Social unterstützt Standort, Aktivitätserkennung, Schrittzählerdaten, App-Nutzung, "
+"Sperr-/Entsperrinformationen, abgeleitete Bewegungsmerkmale, Apple-Health-Daten und "
+"studienspezifische Audioaufnahmen. Rohe Beschleunigungs- und Gyroskopdaten sind nur während "
+"**Active Labeling** verfügbar, nicht für passives Monitoring."
+
+#: FAQ.rst:25
+msgid ""
+"The exact selection is study-specific, and availability differs between Android and iOS. See "
+":ref:`What JTrack Social Records <social-sensors>` and the :ref:`platform comparison <sensor-"
+"comparison>`."
+msgstr ""
+"Die Auswahl ist studienspezifisch und unterscheidet sich zwischen Android und iOS. Siehe "
+":ref:`Was JTrack Social erfasst <social-sensors>` und den :ref:`Plattformvergleich <sensor-"
+"comparison>`."
+
+#: FAQ.rst:28
+msgid "Which wearables are supported?"
+msgstr "Welche Wearables werden unterstützt?"
+
+#: FAQ.rst:30
+msgid "JTrack currently integrates:"
+msgstr "JTrack integriert derzeit:"
+
+#: FAQ.rst:32
+msgid "compatible **Garmin** devices through the Garmin Health Standard SDK"
+msgstr "kompatible **Garmin**-Geräte über das Garmin Health Standard SDK"
+
+#: FAQ.rst:34
+msgid ""
+"Garmin signal availability depends on the exact device, firmware, SDK support, and license. The "
+"vívoactive 6 is the Garmin model currently used and validated by the JTrack team. See "
+":ref:`Recommended Garmin Devices <recommended-garmin-devices>` before purchasing watches for a "
+"study."
+msgstr ""
+"Garmin-Signale hängen von Gerätemodell, Firmware, SDK-Unterstützung und Lizenz ab. Die vívoactive"
+" 6 ist das derzeit vom JTrack-Team verwendete und validierte Modell. Lesen Sie vor dem Kauf von "
+"Studienuhren :ref:`Empfohlene Garmin-Geräte <recommended-garmin-devices>`."
+
+#: FAQ.rst:37
+msgid "How do I get a JTrack account?"
+msgstr "Wie erhalte ich ein JTrack-Konto?"
+
+#: FAQ.rst:39
+msgid ""
+"Contact the JTrack team at `biomarkers.inm7@gmail.com <mailto:biomarkers.inm7@gmail.com>`_. "
+"Accounts are created for approved research collaborations; there is no public self-registration "
+"for JDash."
+msgstr ""
+"Kontaktieren Sie das JTrack-Team unter `biomarkers.inm7@gmail.com "
+"<mailto:biomarkers.inm7@gmail.com>`_. Konten werden für genehmigte Forschungskooperationen "
+"eingerichtet; eine öffentliche Selbstregistrierung für JDash ist nicht vorgesehen."
+
+#: FAQ.rst:42
+msgid "How do I get started with a new study?"
+msgstr "Wie beginne ich eine neue Studie?"
+
+# | msgid "" "Contact the team to arrange an **onboarding meeting**. During onboarding, we discuss the
+# | research" " question, required apps and sensors, study duration, participant workflow, consent and
+# | data-" "protection requirements, JDash configuration, test devices, and the validation plan. A
+# pilot
+# | " "study should be completed before production enrollment. See :ref:`Create New Study <create-"
+# | "study>` and the :ref:`QC checklist <audit-study>` for the dashboard workflow."
+#: FAQ.rst:44
+msgid ""
+"Contact the team to arrange an **onboarding meeting**. During onboarding, we discuss the research"
+" question, required apps and sensors, study duration, participant workflow, consent and data-"
+"protection requirements, JDash configuration, test devices, and the validation plan. A pilot "
+"study should be completed before production enrollment. See :ref:`Create New Study <create-"
+"study>` and the :ref:`Quality Checks <audit-study>` for the dashboard workflow."
+msgstr ""
+"Vereinbaren Sie mit dem Team ein **Einführungsgespräch**. Darin besprechen wir Forschungsfrage, "
+"benötigte Apps und Sensoren, Studiendauer, Teilnahmeablauf, Einwilligung und Datenschutz, JDash-"
+"Konfiguration, Testgeräte und Validierungsplan. Vor der regulären Rekrutierung sollte eine "
+"Pilotstudie durchgeführt werden. Den Dashboard-Ablauf finden Sie unter :ref:`Neue Studie "
+"erstellen <create-study>` und in der :ref:`automatische Qualitätsprüfung <audit-study>`."
+
+#: FAQ.rst:51
+msgid "Can a study or survey be updated after participants have enrolled?"
+msgstr "Können Studie oder Fragebogen nach der Anmeldung von Teilnehmenden aktualisiert werden?"
+
+#: FAQ.rst:53
+msgid ""
+"Yes. Researchers can edit the :ref:`study configuration <edit-study>` or :ref:`survey <survey-"
+"edit-view>` in JDash while a study is running. For a survey already assigned to a study, use "
+"**Commit changes to study** in the Survey Editor to apply the revised questionnaire to that "
+"study."
+msgstr ""
+"Ja. Forschende können die :ref:`Studienkonfiguration <edit-study>` oder den :ref:`Fragebogen "
+"<survey-edit-view>` während der laufenden Studie in JDash bearbeiten. Für einen bereits "
+"zugewiesenen Fragebogen übernehmen Sie die Änderungen mit **Commit changes to study** im Survey "
+"Editor in die Studie."
+
+#: FAQ.rst:58
+msgid ""
+"Enrolled devices also need to retrieve the updated configuration. For example, when an enrolled "
+"participant needs a revised questionnaire in JTrack EMA+:"
+msgstr ""
+"Angemeldete Geräte müssen die aktualisierte Konfiguration ebenfalls abrufen. Wenn beispielsweise "
+"eine angemeldete Person in JTrack EMA+ einen überarbeiteten Fragebogen benötigt:"
+
+#: FAQ.rst:61
+msgid "Make sure the device has an internet connection."
+msgstr "Stellen Sie sicher, dass das Gerät mit dem Internet verbunden ist."
+
+#: FAQ.rst:62
+msgid "Open the app's administration menu and enter the administrator code."
+msgstr "Öffnen Sie das Administrationsmenü der App und geben Sie den Administratorcode ein."
+
+#: FAQ.rst:63
+msgid "Select **Download questions from server** to retrieve the revised survey."
+msgstr "Wählen Sie **Download questions from server**, um den aktualisierten Fragebogen abzurufen."
+
+#: FAQ.rst:64
+msgid ""
+"Check the questions and schedule on the device against the intended version before continuing "
+"study procedures."
+msgstr ""
+"Vergleichen Sie Fragen und Zeitplan auf dem Gerät mit der vorgesehenen Version, bevor Sie die "
+"Studienabläufe fortsetzen."
+
+#: FAQ.rst:67
+msgid ""
+"The administrator code is available to study investigators on request from :ref:`our team "
+"<contact-us>`. JTrack Social also provides protected administration settings for study "
+"configuration and diagnostics; available controls depend on the app and platform. See the "
+":ref:`iOS Administrator Tools guide <social-admin-tools>` for its documented settings and checks."
+msgstr ""
+"Studienverantwortliche erhalten den Administratorcode auf Anfrage von :ref:`unserem Team "
+"<contact-us>`. JTrack Social bietet ebenfalls geschützte Administrationseinstellungen für "
+"Konfiguration und Diagnose; die Funktionen hängen von App und Plattform ab. Die dokumentierten "
+"iOS-Einstellungen und Prüfungen finden Sie unter :ref:`iOS-Administrationswerkzeuge <social-"
+"admin-tools>`."
+
+#: FAQ.rst:76
+msgid ""
+"Downloading an updated questionnaire is different from installing an app update through the "
+"store. Coordinate changes with the study team, test the revised workflow, and confirm that "
+"enrolled devices have received it. Do not uninstall or re-enroll participants simply to refresh "
+"questions."
+msgstr ""
+"Der Download eines aktualisierten Fragebogens unterscheidet sich von einem App-Update über den "
+"Store. Stimmen Sie Änderungen mit dem Studienteam ab, testen Sie den neuen Ablauf und prüfen Sie "
+"den Empfang auf den angemeldeten Geräten. Deinstallieren oder registrieren Sie Teilnehmende nicht"
+" erneut, nur um Fragen zu aktualisieren."
+
+#: FAQ.rst:84
+msgid "How do I access administrator settings in EMA and Social?"
+msgstr "Wie öffne ich die Administrationseinstellungen in EMA und Social?"
+
+#: FAQ.rst:86
+msgid ""
+"Both apps provide protected administration settings for study staff. Request the access code from"
+" :ref:`our team <contact-us>`, open the app's administration menu, and enter the code when "
+"prompted. Menu layout and available actions differ by app and platform."
+msgstr ""
+"Beide Apps bieten geschützte Administrationseinstellungen für Studienpersonal. Fordern Sie den "
+"Zugangscode bei :ref:`unserem Team <contact-us>` an, öffnen Sie das Administrationsmenü der App "
+"und geben Sie den Code ein. Menüaufbau und verfügbare Aktionen unterscheiden sich je nach App und"
+" Plattform."
+
+#: FAQ.rst:91
+msgid ""
+"In **JTrack EMA+**, **Download questions from server** retrieves the survey for an enrolled "
+"participant; see :ref:`updates during a running study <faq-running-study-updates>`. In **JTrack "
+"Social**, administration tools support checking sensor settings and investigating collection or "
+"transfer problems. The :ref:`iOS Administrator Tools guide <social-admin-tools>` explains the "
+"available iOS controls."
+msgstr ""
+"In **JTrack EMA+** ruft **Download questions from server** den Fragebogen für eine angemeldete "
+"Person ab; siehe :ref:`Änderungen während einer laufenden Studie <faq-running-study-updates>`. In"
+" **JTrack Social** helfen Administrationswerkzeuge beim Prüfen der Sensoreinstellungen und bei "
+"Erfassungs- oder Übertragungsproblemen. Die verfügbaren iOS-Funktionen erklärt die Anleitung :ref"
+":`iOS-Administrationswerkzeuge <social-admin-tools>`."
+
+#: FAQ.rst:99
+msgid "Where can I ask additional questions?"
+msgstr "Wo kann ich weitere Fragen stellen?"
+
+#: FAQ.rst:101
+msgid ""
+"Use the recurring **JTrack Hours Zoom Room** to discuss study design, configuration, technical "
+"questions, or troubleshooting with the team. Contact us at `biomarkers.inm7@gmail.com "
+"<mailto:biomarkers.inm7@gmail.com>`_ to receive the current meeting details."
+msgstr ""
+"Nutzen Sie den regelmäßigen **JTrack Hours Zoom Room**, um Studiendesign, Konfiguration, "
+"technische Fragen oder Fehlerbehebung mit dem Team zu besprechen. Die aktuellen Zugangsdaten "
+"erhalten Sie unter `biomarkers.inm7@gmail.com <mailto:biomarkers.inm7@gmail.com>`_."
+
+#: FAQ.rst:104
+msgid "Does every study collect the same data?"
+msgstr "Erhebt jede Studie dieselben Daten?"
+
+#: FAQ.rst:106
+msgid ""
+"No. The study configuration controls which sensors, wearable signals, Active Labeling tasks, "
+"surveys, and permissions are enabled. JTrack Social records only the configured modules. See "
+":ref:`What JTrack Social Records <social-sensors>` for examples."
+msgstr ""
+"Nein. Die Studienkonfiguration legt fest, welche Sensoren, Wearable-Signale, Active-Labeling-"
+"Aufgaben, Fragebögen und Berechtigungen aktiviert sind. JTrack Social erfasst nur die "
+"konfigurierten Module. Beispiele finden Sie unter :ref:`Was JTrack Social erfasst <social-"
+"sensors>`."
+
+#: FAQ.rst:109
+msgid "Which permissions does JTrack require?"
+msgstr "Welche Berechtigungen benötigt JTrack?"
+
+#: FAQ.rst:111
+msgid ""
+"Camera access is needed when enrolling by QR-code scan. Alternatively, press and hold the "
+"enrollment button to enter a Subject ID / username manually, as shown in the :ref:`Social Android"
+" <jtrack-social-android>` and :ref:`EMA enrollment <ema-install-enroll>` guides. Depending on the"
+" study, JTrack Social may additionally request location, motion/physical activity, microphone, "
+"notifications, Bluetooth, Apple Health, Android usage access, or iOS SensorKit access. JTrack "
+"EMA+ may request notifications, calendar, camera, or media access for configured questionnaire "
+"features. A granted permission does not activate a sensor that is disabled in the study "
+"configuration. See :ref:`Application Permissions <application-permissions>` for the complete "
+"table and :ref:`Permissions by Sensor <social-permissions>` for setup instructions."
+msgstr ""
+"Für die Anmeldung per QR-Code-Scan ist Kamerazugriff nötig. Alternativ halten Sie die "
+"Anmeldeschaltfläche gedrückt und geben Subject ID / Benutzername manuell ein, wie in den "
+"Anleitungen für :ref:`Social Android <jtrack-social-android>` und die :ref:`EMA-Anmeldung <ema-"
+"install-enroll>` gezeigt. Je nach Studie kann JTrack Social außerdem Standort, "
+"Bewegung/körperliche Aktivität, Mikrofon, Mitteilungen, Bluetooth, Apple Health, Android-"
+"Nutzungszugriff oder iOS SensorKit anfordern. JTrack EMA+ kann für konfigurierte "
+"Fragebogenfunktionen Mitteilungs-, Kalender-, Kamera- oder Medienzugriff anfordern. Eine erteilte"
+" Berechtigung aktiviert keinen in der Studie deaktivierten Sensor. Die vollständige Tabelle "
+"finden Sie unter :ref:`App-Berechtigungen <application-permissions>`, die Einrichtung unter "
+":ref:`Berechtigungen nach Sensor <social-permissions>`."
+
+#: FAQ.rst:124
+msgid "Should a study be tested before enrollment?"
+msgstr "Sollte eine Studie vor der Anmeldung getestet werden?"
+
+# | msgid "" "Yes. Create a pilot study in JDash and test enrollment, permissions, background
+# behavior,
+# | sensor " "data, Active Labeling or EMA schedules, wearable synchronization, server uploads, and
+# | study " "completion on the actual phone and watch models planned for participants. Use the
+# | :ref:`JTrack " "Social administrator tools <social-admin-tools>` and the :ref:`JDash QC checklist
+# | <audit-study>` " "and :ref:`Compliance Monitoring <jdash-compliance-monitoring>` during
+# validation."
+#: FAQ.rst:126
+msgid ""
+"Yes. Create a pilot study in JDash and test enrollment, permissions, background behavior, sensor "
+"data, Active Labeling or EMA schedules, wearable synchronization, server uploads, and study "
+"completion on the actual phone and watch models planned for participants. Use the :ref:`JTrack "
+"Social administrator tools <social-admin-tools>` and the :ref:`JDash Quality Checks <audit-"
+"study>` and :ref:`Compliance Monitoring <jdash-compliance-monitoring>` during validation."
+msgstr ""
+"Ja. Erstellen Sie in JDash eine Pilotstudie und testen Sie Anmeldung, Berechtigungen, "
+"Hintergrundverhalten, Sensordaten, Active Labeling oder EMA-Zeitpläne, Wearable-Synchronisierung,"
+" Server-Uploads und Studienabschluss auf den vorgesehenen Smartphone- und Uhrenmodellen. Nutzen "
+"Sie bei der Validierung die :ref:`JTrack-Social-Administrationswerkzeuge <social-admin-tools>`, "
+"die :ref:`JDash-automatische Qualitätsprüfung <audit-study>` und das :ref:`Compliance-Monitoring "
+"<jdash-compliance-monitoring>`."
+
+#: FAQ.rst:130
+msgid "Should participants keep JTrack open?"
+msgstr "Müssen Teilnehmende JTrack geöffnet lassen?"
+
+#: FAQ.rst:132
+msgid ""
+"The app does not need to remain visible, but participants should avoid force-closing it and "
+"should open it regularly so pending collection and synchronization can run. Platform-specific "
+"recommendations are listed under :doc:`Compliance Optimization <Compliance_Optimization>`."
+msgstr ""
+"Die App muss nicht sichtbar bleiben. Teilnehmende sollten sie jedoch nicht zwangsweise schließen "
+"und regelmäßig öffnen, damit ausstehende Erfassungs- und Synchronisierungsaufgaben ausgeführt "
+"werden können. Plattformspezifische Empfehlungen finden Sie unter :doc:`Teilnahme und "
+"Datenvollständigkeit verbessern <Compliance_Optimization>`."
+
+#: FAQ.rst:135
+msgid "Why are calendar events important for EMA?"
+msgstr "Warum sind Kalenderereignisse für EMA wichtig?"
+
+#: FAQ.rst:137
+msgid ""
+"Calendar events provide an additional reminder channel for scheduled questionnaires. They "
+"complement app notifications and can improve response compliance. See :ref:`Compliance "
+"Optimization for JTrack EMA+ <compliance-ema>`."
+msgstr ""
+"Kalenderereignisse bieten einen zusätzlichen Erinnerungskanal für geplante Fragebögen. Sie "
+"ergänzen App-Mitteilungen und können die Antwortquote verbessern. Siehe :ref:`Teilnahmehinweise "
+"für JTrack EMA+ <compliance-ema>`."
+
+#: FAQ.rst:140
+msgid "Does Garmin require Garmin Connect or a personal account?"
+msgstr "Benötigt Garmin Garmin Connect oder ein persönliches Konto?"
+
+#: FAQ.rst:142
+msgid ""
+"No. JTrack Social communicates directly with supported Garmin watches through the Garmin Health "
+"Standard SDK. Device support, available signals, and high-frequency access still depend on the "
+"watch, firmware, SDK, and license. See :doc:`Garmin Integration <Garmin_Integration>`."
+msgstr ""
+"Nein. JTrack Social kommuniziert über das Garmin Health Standard SDK direkt mit unterstützten "
+"Garmin-Uhren. Geräteunterstützung, verfügbare Signale und hochfrequenter Zugriff hängen weiterhin"
+" von Uhr, Firmware, SDK und Lizenz ab. Siehe :doc:`Garmin-Integration <Garmin_Integration>`."
+
+#: FAQ.rst:145
+msgid "What should I do before reporting a problem?"
+msgstr "Was sollte ich vor einer Problemmeldung tun?"
+
+#: FAQ.rst:147
+msgid ""
+"Update the app and phone, restart the device, and verify the study permissions and background "
+"settings. Do not uninstall unless instructed by the study team. Follow the complete :ref:`Before "
+"Contacting Us <before-contacting-us>` checklist and include the Study ID first in the report."
+msgstr ""
+"Aktualisieren Sie App und Smartphone, starten Sie das Gerät neu und prüfen Sie "
+"Studienberechtigungen und Hintergrundeinstellungen. Deinstallieren Sie die App nur auf Anweisung "
+"des Studienteams. Folgen Sie der vollständigen Checkliste :ref:`Bevor Sie uns kontaktieren "
+"<before-contacting-us>` und nennen Sie in der Meldung zuerst die Study ID."
+
+#: FAQ.rst:150
+msgid "How can researchers inspect or export data?"
+msgstr "Wie können Forschende Daten prüfen oder exportieren?"
+
+#: FAQ.rst:152
+msgid ""
+"Use :doc:`JDash <JTrack_Dashboard>` for study monitoring and exports. See :ref:`Data Export "
+"<data-export>` for formats and :ref:`Roles & Permissions <jdash-permissions>` for access "
+"restrictions."
+msgstr ""
+"Verwenden Sie :doc:`JDash <JTrack_Dashboard>` für Studienüberwachung und Exporte. Formate finden "
+"Sie unter :ref:`Datenexport <data-export>`, Zugriffsbeschränkungen unter :ref:`Rollen und "
+"Berechtigungen <jdash-permissions>`."
+

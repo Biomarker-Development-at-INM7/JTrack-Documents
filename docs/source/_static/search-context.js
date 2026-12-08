@@ -1,5 +1,6 @@
 // Search each section's own text so nested sections and repeated matches stay distinct.
 (() => {
+  const ui = window.JTRACK_UI;
   const escapePattern = text => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const parseQuery = query => {
     const include = [], exclude = [];
@@ -56,7 +57,7 @@
     Search.performSearch = query => {
       output.replaceChildren();
       const title = document.createElement("h2");
-      title.textContent = "Search Results";
+      title.textContent = ui.search_results;
       const status = document.createElement("p");
       status.className = "search-summary";
       const matches = findMatches(window.JTRACK_SEARCH_CONTEXT, query);
@@ -67,8 +68,8 @@
         groups.get(match.pageUrl).push(match);
       });
       status.textContent = headings.length || matches.length
-        ? `${headings.length} matching headings · ${matches.length} text matches across ${groups.size} pages.`
-        : "No matches found. Try another word or a shorter phrase.";
+        ? ui.summary.replace("{headings}", headings.length).replace("{matches}", matches.length).replace("{pages}", groups.size)
+        : ui.no_matches;
       const container = document.createElement("div");
       container.className = "search-page-groups";
       const terms = parseQuery(query).include;
@@ -109,7 +110,7 @@
       output.append(title, status);
       if (headings.length) {
         const headingTitle = document.createElement("h3");
-        headingTitle.textContent = "Matching headings";
+        headingTitle.textContent = ui.matching_headings;
         const headingList = document.createElement("ul");
         headingList.className = "search search-heading-matches";
         headings.forEach(heading => headingList.append(renderMatch(heading)));
@@ -117,9 +118,9 @@
       }
       if (matches.length) {
         const textTitle = document.createElement("h3");
-        textTitle.textContent = "Matches in text";
+        textTitle.textContent = ui.matches_in_text;
         const hint = document.createElement("p");
-        hint.textContent = "Expand a page to see its text matches from top to bottom.";
+        hint.textContent = ui.expand_hint;
         output.append(textTitle, hint, container);
       }
     };

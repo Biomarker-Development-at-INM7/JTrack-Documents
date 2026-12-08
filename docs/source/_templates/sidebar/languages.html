@@ -1,0 +1,9 @@
+<nav class="language-switcher" aria-label="{{ jtrack_ui.language }}">
+  <span class="language-switcher-label">{{ jtrack_ui.language }}</span>
+  <div class="language-switcher-options">
+    {% for code, label in [('en', 'English'), ('de', 'Deutsch')] %}
+    <a href="{{ language_links[code] }}" lang="{{ code }}" hreflang="{{ code }}"
+       data-doc-language="{{ code }}"{% if code == language %} aria-current="true"{% endif %}>{{ label }}</a>
+    {% endfor %}
+  </div>
+</nav>

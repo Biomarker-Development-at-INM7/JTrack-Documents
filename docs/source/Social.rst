@@ -215,6 +215,24 @@ request access. The following screenshots and settings apply to Android.
 For the shared permission reference, see
 :ref:`Application Permissions <application-permissions>`.
 
+
+.. only:: language_de
+
+   Use **Permission Check** in the main menu to review the permissions required by your study. Follow the requested Android prompts; a confirmation appears when all required permissions have been granted. Allow notifications so the app can show study and recording status.
+
+   .. image:: image/DE/Social/Android/permissions/SocialAndroidPermDE.jpg
+      :width: 300px
+      :align: center
+
+   .. image:: image/DE/Social/Android/permissions/SocialAndroidNotiDE.jpg
+      :width: 300px
+      :align: center
+
+   .. image:: image/DE/Social/Android/permissions/SocialAndroidPermCheckDE.jpg
+      :width: 300px
+      :align: center
+
+
 Background Settings
 ~~~~~~~~~~~~~~~~~~~
 
@@ -247,6 +265,28 @@ After enrollment, the app may prompt you to adjust Android system settings so ba
       :width: 300px
       :align: center
       :alt: Android battery setting with Unrestricted selected
+
+
+.. only:: language_de
+
+   Android may offer a direct confirmation to stop battery optimization. Confirm it, then follow any additional manufacturer-specific settings, such as the Samsung prompt. In app settings, disable automatic permission removal when the app is unused; the screenshots show the enabled setting followed by the required disabled setting.
+
+   .. image:: image/DE/Social/Android/permissions/SocialAndroidPermBatteryDE.jpg
+      :width: 300px
+      :align: center
+
+   .. image:: image/DE/Social/Android/permissions/SocialAndroidPermSamsungDE.jpg
+      :width: 300px
+      :align: center
+
+   .. image:: image/DE/Social/Android/permissions/SocialAndroidManageOnDE.jpg
+      :width: 300px
+      :align: center
+
+   .. image:: image/DE/Social/Android/permissions/SocialAndroidManageOffDE.jpg
+      :width: 300px
+      :align: center
+
 
 .. tip::
    These settings help prevent Android from stopping the app in the background, which can interrupt data collection.
@@ -285,11 +325,31 @@ Allow the location permission when prompted.
    :align: center
    :alt: Android location permission prompt
 
+
+.. only:: language_de
+
+   For background location collection, first grant location access while using the app, then follow the background-location prompt to Android settings and select **Allow all the time**.
+
+   .. image:: image/DE/Social/Android/permissions/SocialAndroidBGLocationDE.jpg
+      :width: 300px
+      :align: center
+
+
 Application Usage Sensor
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 - Collects app usage statistics, such as which apps are used and for how long.
 - On Android, this usually requires enabling **Usage access** manually.
+
+
+.. only:: language_de
+
+   The app explains why usage access is needed. Tap **Go to settings**, then enable access for JTrack Social as described below.
+
+   .. image:: image/DE/Social/Android/permissions/SocialAndroidPermAppUsageDE.jpg
+      :width: 300px
+      :align: center
+
 
 To enable it on Android:
 
@@ -317,6 +377,20 @@ Allow **Activity recognition** when prompted.
    :width: 300px
    :align: center
    :alt: Android activity recognition permission prompt
+
+
+.. only:: language_de
+
+   If Garmin is configured for the study, allow the nearby-device permissions requested for finding and connecting a watch. Depending on Android version, device discovery may also require location access. A Garmin card on the main screen indicates whether a watch is paired; it does not by itself confirm that all permissions or setup steps are complete.
+
+   .. image:: image/DE/Social/Android/garmin/SocialAndroidPermGarminDE.jpg
+      :width: 300px
+      :align: center
+
+   .. image:: image/DE/Social/Android/overview/SocialAndroidMainEmptyDE.jpg
+      :width: 300px
+      :align: center
+
 
 .. _active-labeling-android:
 
@@ -364,7 +438,7 @@ Tap **Add**.
 .. image:: image/Social/active_label_02.png
    :width: 300px
    :align: center
-   :alt: New Activity dialog with fields for name, optional duration, and audio toggle
+   :alt: New Activity dialog for choosing an activity name and optional duration
 
 As you type, suggestions may appear. Tap one to select it.
 
@@ -399,6 +473,15 @@ If your :ref:`study uses a preparation phase <jdash-studies>`, you will see a co
 - Press the **Play** button to start. The timer and progress bar will run.
 - Press the **Stop** button to end the task.
 - When finished, the task appears under **Recently completed activities** with a timestamp.
+
+
+.. only:: language_de
+
+   .. raw:: html
+
+      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
+         <img src="_static/DE/Social/Android/active-labeling/SocialAndroidActiveEndDE.jpg" alt="SocialAndroidActiveEndDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
+      </div>
 
 Notes and Tips
 ~~~~~~~~~~~~~~
@@ -483,6 +566,46 @@ follow-up.
    :width: 300px
 
 
+.. _social-admin-tools-android:
+
+Administrator Tools
+-------------------
+
+Open **Administrator settings** from the Android main menu. The administrator code is provided to study investigators on request from :ref:`our team <contact-us>`. The tools include **General**, **Garmin** when configured for the study, and **Data Overview**. Some controls retain English labels even when the app language is German.
+
+.. only:: language_de
+
+   .. raw:: html
+
+      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
+         <img src="_static/DE/Social/Android/administrator/SocialAndroidAdmintools.jpg" alt="SocialAndroidAdmintools" style="width:280px;max-width:100%;height:auto;border-radius:12px">
+      </div>
+
+Under **General**, review the app mode, participant number, recording frequency, app language, network preference, Bluetooth-beacon options, and available services. Change these settings only as directed by the study team. The screenshots illustrate available controls; their switch positions are examples rather than recommended settings.
+
+.. only:: language_de
+
+   .. raw:: html
+
+      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
+         <img src="_static/DE/Social/Android/administrator/SocialAndroidAdminSettingsDE.jpg" alt="SocialAndroidAdminSettingsDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
+         <img src="_static/DE/Social/Android/administrator/SocialAndroidAdminSettings2DE.jpg" alt="SocialAndroidAdminSettings2DE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
+         <img src="_static/DE/Social/Android/administrator/SocialAndroidAdminSettings3DE.jpg" alt="SocialAndroidAdminSettings3DE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
+         <img src="_static/DE/Social/Android/administrator/SocialAndroidAdminSettings4DE.jpg" alt="SocialAndroidAdminSettings4DE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
+      </div>
+
+Use **Data Overview** to inspect locally recorded phone and Garmin data. Select **All**, **Phone**, **Garmin**, or the non-zero filter, refresh the view, and tap a bar for recent records. Local records do not by themselves confirm a successful upload. For wearable configuration, live values, and diagnostics, see :doc:`Garmin Integration <Garmin_Integration>`.
+
+.. only:: language_de
+
+   .. raw:: html
+
+      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
+         <img src="_static/DE/Social/Android/administrator/SocialAndroidAdminDebugDE.jpg" alt="SocialAndroidAdminDebugDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
+         <img src="_static/DE/Social/Android/garmin/SocialAndroidAdminDebugGarminDE.jpg" alt="SocialAndroidAdminDebugGarminDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
+      </div>
+
+
 .. _social-troubleshooting-android:
 
 Troubleshooting
@@ -519,6 +642,13 @@ Install & Join the Study
 
 3. Open **JTrack Social** and tap **Join study**.
 
+   .. only:: language_de
+
+      .. image:: image/DE/Social/iOS/enrollment/SocialJoinDE.PNG
+         :width: 300px
+         :align: center
+         :alt: JTrack Social welcome screen with the Join study button
+
    .. image:: _static/Social_iOS_Notify.png
       :width: 300px
       :align: center
@@ -545,21 +675,110 @@ Install & Join the Study
 
    **Enroll without scanning a QR code:** press and hold the enrollment
    button (**Join study** / **Enroll to study**) for several seconds to open
-   manual entry. Enter the **Subject ID / username** provided by your study
-   team and follow the prompts to complete enrollment.
+   manual entry. Enter the **complete SubjectID** provided by your study team,
+   including the activation suffix such as ``_1``, ``_2``, ``_3``, or ``_4``.
+   The app identifies the study automatically. Tap **Sign in** to submit it.
+   Use the supplied identifier exactly; do not omit or invent the suffix.
+
+.. only:: language_de
+
+   .. image:: image/DE/Social/iOS/enrollment/SocialEnrollByInputDE.PNG
+      :width: 300px
+      :align: center
+      :alt: Manual enrollment with complete SubjectID including its suffix and the Sign in button
 
 Check Enrollment
 ~~~~~~~~~~~~~~~~
 
 After successful enrollment by QR code or manual entry, the app displays
 **Enrollment successful**. Tap **Okay** and complete any remaining study permission prompts.
-If this message does not appear, check your internet connection and camera
-permission, and ask the study team to verify the QR code.
+If this message does not appear, check your internet connection. For QR-code
+enrollment, also check camera permission and the supplied code. For manual
+entry, ask the study team to verify the complete SubjectID and suffix.
 
 Enrollment and data transfer are separate checks. Follow
 :ref:`background collection guidance <compliance-social>` and ask the study
 team to check received data in :ref:`JDash Compliance Monitoring
 <jdash-compliance-monitoring>` if collection appears incomplete.
+
+.. _social-study-info-ios:
+
+Study Menu and Information
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The main screen shows **Record activity** when Active Labeling is enabled.
+If a Garmin watch is configured, its card shows the device, connection state,
+last-send time, and whether new data is available. Open the menu using the
+three-dot button. A setup reminder can identify an incomplete component such
+as the Bluetooth beacon; dismissing the reminder does not complete that setup.
+
+.. only:: language_de
+
+   |mainReady| |mainSetup|
+
+   .. |mainReady| image:: image/DE/Social/iOS/garmin/SocialMainGarminDE.PNG
+      :width: 280px
+      :alt: Main screen with connected Garmin watch and Record activity button
+
+   .. |mainSetup| image:: image/DE/Social/iOS/overview/SocialMainIncompleteDE.PNG
+      :width: 280px
+      :alt: Main screen with incomplete Bluetooth beacon setup and reminder choices
+
+Open the main menu to check the **Subject ID**, enrollment date, current study
+day, and remaining days. **App language** changes the app language independently
+of this documentation. **Info** shows the installed app version and the sensors
+enabled for the current study. Tap a sensor entry for its explanation; technical
+wearable names such as ``HEART_RATE`` may remain in English.
+
+.. only:: language_de
+
+   .. image:: image/DE/Social/iOS/overview/SocialMenu1.jpg
+      :width: 300px
+      :align: center
+      :alt: iOS study menu with participant ID, enrollment date, study progress, Garmin, and active sensor data
+
+.. only:: language_de
+
+   |infoGeneral| |infoSensors| |infoWearables|
+
+   .. |infoGeneral| image:: image/DE/Social/iOS/overview/SocialInfo.PNG
+      :width: 240px
+      :alt: Info view with app version and study-specific recording information
+
+   .. |infoSensors| image:: image/DE/Social/iOS/overview/SocialInfoSensors.PNG
+      :width: 240px
+      :alt: Enabled smartphone sensors with links to their explanations
+
+   .. |infoWearables| image:: image/DE/Social/iOS/overview/SocialInfoWearables.PNG
+      :width: 240px
+      :alt: Enabled wearable sensors shown by their technical names
+
+Bluetooth Beacon (When Configured)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If the study uses a **Bluetooth beacon**, open its entry in the main menu.
+Select the model supplied by the study team, place the beacon next to the
+phone, and tap **Search beacon**. Select only your study beacon: other nearby
+Bluetooth devices may also be listed. Keep the study beacon at home and leave
+Bluetooth enabled, as instructed by the study team.
+
+If the beacon is not found, use the on-screen help. For the illustrated
+Accent Systems iBKS105, the app suggests removing and reinserting the battery
+before searching again. Follow the instructions for your supplied model.
+**Remind me later** and **Do not remind again** control reminders; neither
+confirms that setup or reception succeeded.
+
+The app records the beacon connection state approximately every **15 minutes**
+when iOS permits execution. Missed observations remain gaps. A saved pairing
+or a **Waiting for Bluetooth beacon** message alone does not establish recent
+reception; check the **Last seen** timestamp when available.
+
+.. only:: language_de
+
+   .. image:: image/DE/Social/iOS/overview/SocialBeaconDE.PNG
+      :width: 300px
+      :align: center
+      :alt: Bluetooth beacon setup with model selection, Search beacon, troubleshooting help, and reminder control
 
 .. _social-permissions-ios:
 
@@ -603,8 +822,9 @@ Activity and Bluetooth
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 Allow the requested motion/activity access for activity measurements. If your
-study uses a wearable, allow Bluetooth access so the phone can communicate
-with it.
+study uses a wearable or Bluetooth beacon, allow Bluetooth access so the phone
+can communicate with the configured device. This permission is separate from
+the SensorKit research-data authorization.
 
 |act|  |bt|
 
@@ -615,6 +835,32 @@ with it.
 .. |bt| image:: _static/Social_iOS_Bluetooth.png
    :width: 300px
    :alt: iOS Bluetooth permission prompt for connecting to wearable devices
+
+
+Location Access (When Configured)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If location recording is enabled for the study, choose **Allow While Using
+App** in the first location prompt. For collection outside the foreground,
+follow the later prompt to change access to **Always Allow**, or use the app's
+permission-check guidance to review the setting. Foreground-only access does
+not grant background location access.
+
+The prompt explains that location is stored relative to an origin and that
+longitude is randomly shifted on the device. Interpret movement relative to
+that origin rather than treating shifted coordinates as a real map position.
+
+.. only:: language_de
+
+   |locationInitial| |locationBackground|
+
+   .. |locationInitial| image:: image/DE/Social/iOS/permissions/SocialPermissionLocationDE.PNG
+      :width: 280px
+      :alt: Initial location permission request with Allow While Using App
+
+   .. |locationBackground| image:: image/DE/Social/iOS/permissions/SocialPermissionLocationPermDE.PNG
+      :width: 280px
+      :alt: Follow-up location request offering a change to Always Allow
 
 
 SensorKit Authorization
@@ -636,22 +882,22 @@ If the study requests SensorKit access, complete the research-data request:
       :align: center
       :alt: Research Sensor and Usage Data Request with the Review Request button
 
-2. Review the requested data category and its explanation. The example shows
-   **Motion**. Tap **Allow Collection & Sharing** to authorize it for the study.
+2. Review each requested data category and its explanation. Tap
+   **Allow Collection & Sharing** to authorize the category for the study.
 
    .. image:: _static/Social_iOS_Sensorkit2.png
       :width: 300px
       :align: center
-      :alt: Motion research-data explanation with Allow Collection and Sharing
+      :alt: Research-data category authorization with Allow Collection and Sharing
 
-3. On **Authorisation Review**, confirm that the requested category appears
-   in the access list, then tap **Done**. The example lists **Motion** under
-   the access granted to JTrack Social.
+3. On **Authorisation Review**, check the categories listed as authorized,
+   then tap **Done**. The German example lists device usage, phone usage,
+   and wrist detection; the categories shown depend on the study.
 
    .. image:: _static/Social_iOS_Sensorkit3.png
       :width: 300px
       :align: center
-      :alt: Authorisation Review showing Motion access granted and the Done button
+      :alt: Authorisation Review listing granted research-data categories and the Done button
 
 .. note::
 
@@ -665,26 +911,30 @@ If the study requests SensorKit access, complete the research-data request:
 Status Reports via Mobile Data
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-JTrack Social sends :ref:`weekly technical status reports
+JTrack Social sends :ref:`technical status reports
 <social-weekly-status-report>` to help the study team check enabled sensors,
 permissions, and pending data. If the phone rarely connects to Wi-Fi, you can
-choose **Enable** in the mobile-data prompt so these reports can still be sent.
-Choose **Cancel** to leave reports waiting for Wi-Fi.
+choose **Allow status reports only** in the mobile-data prompt so these reports
+can still be sent. Choose **Wi-Fi only** to keep reports on Wi-Fi. Older app
+versions label these choices **Enable** and **Cancel**.
 
 .. image:: image/Social/SocialStatusCellular.jpg
    :width: 300px
    :align: center
-   :alt: Mobile Data prompt offering Cancel or Enable for weekly technical status reports, estimated at less than 1 MB per week
+   :alt: Mobile-data choice for technical status reports, separate from measurement uploads
 
-The prompt estimates **less than 1 MB per week** for status reports. These
+The current app describes status reports as **less than 1 MB per report**,
+with regular reports every **three days**. Older versions of the prompt may
+still refer to the previous weekly schedule. These
 reports are linked to the Subject ID and include technical status, study and
 device identifiers, and a notification token when available. They contain no
 sensor measurements or recordings. This choice does **not** authorize
 measurement uploads over mobile data. You can review the choice under
-**Administration → General → Weekly status via mobile data**.
+**Administration → General → Status reports via mobile data**
+(labelled **Weekly status via mobile data** in older versions).
 
 For the report contents and sending schedule, see
-:ref:`Weekly technical status report <social-weekly-status-report>`.
+:ref:`Technical Status Report <social-weekly-status-report>`.
 
 .. _active-labeling-ios:
 
@@ -708,6 +958,17 @@ Participants can:
 5. Wait through the short countdown before data recording begins.
 6. Perform the task while the selected sensors run in the background.
 7. Let the task stop automatically or stop it manually.
+
+
+.. only:: language_de
+
+   |iosTask|  |iosPrep|
+
+   .. |iosTask| image:: image/DE/Social/iOS/active-labeling/SocialActiveLabelingSelect.jpg
+      :width: 280px
+
+   .. |iosPrep| image:: image/DE/Social/iOS/active-labeling/SocialActiveLabelingPrepare.PNG
+      :width: 280px
 
 The app logs:
 
@@ -816,7 +1077,7 @@ Network access and local retention
 
 Measurement uploads normally require **Wi-Fi**. Administrators can separately
 allow mobile data for regular data sending and for leaving a study with its
-final upload. Permission to send weekly status reports over mobile data does
+final upload. Permission to send technical status reports over mobile data does
 **not** authorize measurement uploads over mobile data.
 
 Records are removed from the pending upload queue only after a successful
@@ -832,14 +1093,33 @@ SensorKit retrieval across subject switches. Local retention and cleanup
 therefore depend on the data type and workflow, rather than every successful
 upload deleting every local record.
 
+.. _social-study-end-ios:
+
+Study End and Final SensorKit Retrieval
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When the configured study duration ends, new recordings stop. The main screen
+can show **Recording finished — waiting for final SensorKit data** while delayed
+SensorKit batches become available, for up to **48 hours**. Keep the app installed
+and allow network access for final processing and uploads. This waiting state
+is different from an active-labeling session's 48–167-hour fetch window and does
+not itself confirm that all data have reached the server.
+
+.. only:: language_de
+
+   .. image:: image/DE/Social/iOS/permissions/SocialSensorKitWrapUp.jpg
+      :width: 300px
+      :align: center
+      :alt: Recording finished screen waiting for final SensorKit data with a connected Garmin card
+
 .. _social-weekly-status-report:
 
-Weekly technical status report
+Technical Status Report
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In addition to measurements, the app sends a technical status report using the
 ``update_user`` endpoint. A report becomes due when no successful report has
-been sent yet or when seven days have elapsed since the previous successful
+been sent yet or when three days have elapsed since the previous successful
 report. A changed push-notification token or an explicit status update can
 trigger an earlier report. A failed report does not advance its successful-send
 timestamp.
@@ -847,7 +1127,7 @@ timestamp.
 .. image:: image/Social/SocialStatusCellular.jpg
    :width: 300px
    :align: center
-   :alt: Mobile Data consent prompt for weekly technical status reports, separate from measurement uploads
+   :alt: Mobile Data consent prompt for technical status reports, separate from measurement uploads
 
 The report includes:
 
@@ -875,15 +1155,16 @@ explicitly denied permission. Some permissions may not have been requested;
 others cannot be determined through a read-only iOS API. In particular,
 HealthKit does not expose the user's read-authorization decisions.
 
-The mobile-data question for weekly reports is presented only after enrollment
+The mobile-data question for status reports is presented only after enrollment
 and after the app's sensor-permission sequence has finished. Already-enrolled
 users who have not made this choice can receive it during a later foreground
 visit. Without this consent, status reports wait for Wi-Fi. Granting it permits
 only the technical report to use mobile data; it does not enable sensor uploads.
 
-The normal weekly status payload is small, typically **less than 1 MB per week**.
-This is an estimate for status reporting, not a limit on measurement uploads or
-a hard cap on all application network traffic.
+The current settings screen states that each status report uses **less than
+1 MB** and that regular reports are sent **every three days**. Older screenshots
+may still show the previous weekly wording. This estimate covers status reports,
+not measurement uploads or all application network traffic.
 
 Shared Phone Mode sends status reports separately for enrolled profiles,
 including the shared administrator. Configuration and pending-data counts are
@@ -927,9 +1208,9 @@ recordings, and report the phone's sensor state to the server.
 
 .. note::
 
-   Garmin is not shown in these screenshots because the example study does
-   not configure Garmin sensors. Its absence here does not mean that Garmin
-   administration tools are unavailable in studies that use them.
+   The older English screenshot omits Garmin because its example study does
+   not configure Garmin sensors. The new German screenshot shows **Garmin Debug**
+   for a study with Garmin enabled. This entry is study-dependent.
 
 .. _social-general-settings-ios:
 
@@ -947,7 +1228,7 @@ for how to use it during an investigation.
 
 Under **Mobile Data**, the controls have separate purposes:
 
-- **Weekly status via mobile data:** permits only
+- **Status reports via mobile data** (previously **Weekly status via mobile data**): permits only
   :ref:`technical status reports <social-weekly-status-report>` to use cellular
   data. It does not enable measurement uploads.
 - **Data sending:** permits routine measurement uploads over cellular data.
@@ -955,7 +1236,7 @@ Under **Mobile Data**, the controls have separate purposes:
   including final uploads.
 
 These permissions are off by default until enabled; firmware downloads remain
-Wi-Fi-only. The screenshot illustrates weekly status reporting enabled while
+Wi-Fi-only. The screenshots illustrate mobile-data status reporting enabled while
 the two measurement-upload permissions remain off.
 
 .. image:: image/Social/SocialAdminSettings.jpg
@@ -963,16 +1244,24 @@ the two measurement-upload permissions remain off.
    :align: center
    :alt: General settings showing user and device IDs, recording frequency, Advanced Notifications, and separate mobile-data toggles
 
+
+.. only:: language_de
+
+   .. image:: image/DE/Social/iOS/administrator/SocialAdminSettingsMobileDaten.jpg
+      :width: 300px
+      :align: center
+      :alt: Mobile-data settings with separate status-report, measurement-upload, and study-leave permissions
+
 **Available services** shows the local sensor toggles, while **Active Labeling**
-groups sensors used during timed tasks. In this example, accelerometer and
-gyroscope are enabled. These settings should be checked against the intended
+groups sensors used during timed tasks. The screenshots illustrate different
+study configurations; do not copy their switch positions into another study. These settings should be checked against the intended
 :ref:`study configuration <jdash-studies>`; enabling a service does not replace
 the required :ref:`iOS permissions <social-permissions-ios>`.
 
 .. image:: image/Social/SocialAdminSettingsSensor.PNG
    :width: 300px
    :align: center
-   :alt: General sensor settings with passive service toggles and Active Labeling sensors, including enabled accelerometer and gyroscope
+   :alt: General sensor settings with passive service toggles and Active Labeling sensors, with study-dependent switch states
 
 .. _social-debugging-ios:
 
@@ -986,6 +1275,22 @@ earlier but has since stopped. The debugger reports unavailable sensors or
 missing historical data. Compare the result with the expected
 :ref:`study configuration <jdash-studies>` and
 :ref:`permissions <social-permission-check-ios>`.
+
+The activity example plots changes from the previous 72 hours. Its confidence
+values **33**, **66**, and **100** are categories (low, medium, high), not
+probabilities. The displayed count is an example, not an expected study target.
+
+.. only:: language_de
+
+   |debugSensors| |debugActivity|
+
+   .. |debugSensors| image:: image/DE/Social/iOS/administrator/SocialAdminDebug.jpg
+      :width: 280px
+      :alt: Sensor debugger selection menu
+
+   .. |debugActivity| image:: image/DE/Social/iOS/administrator/SocialAdminDebugActivity.jpg
+      :width: 280px
+      :alt: Activity history over 72 hours with categorical confidence levels
 
 .. _social-forensic-logging-ios:
 
@@ -1007,6 +1312,11 @@ new entries but retains existing logs. Developer Mode is not required.
    :width: 400px
    :align: center
    :alt: Advanced settings with Forensic logging, Copy forensic log, Diagnostic notifications, and Prepare complete log export
+
+Newer versions also offer **Test background connection**, which sends a random
+session ID to the server. This is separate from preparing a local log export.
+Use it only for a coordinated technical investigation. **Delete diagnostic logs**
+removes local logs; prepare any logs needed by the team before using it.
 
 .. warning::
 
@@ -1058,6 +1368,12 @@ access to task creation for that participant.
    :width: 300px
    :align: center
    :alt: Shared Phone Dashboard with administration and active-subject cards, pending-session information, Create Label, and Switch to controls
+
+.. only:: language_de
+
+   .. image:: image/DE/Social/iOS/shared-mode/SocialSharedUser.PNG
+      :width: 300px
+      :align: center
 
 .. _social-active-session-data:
 

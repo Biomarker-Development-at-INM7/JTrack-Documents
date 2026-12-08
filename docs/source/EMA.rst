@@ -96,6 +96,15 @@ After a successful login, the app will prompt you to adjust system settings to e
       :align: center
 
 
+.. only:: language_de
+
+   Allow notifications when Android asks so JTrack EMA+ can show reminders. Calendar access is requested separately when adding calendar events.
+
+   .. image:: image/DE/EMA/Android/setup/EMAAndroidNotiDE.jpg
+      :width: 300px
+      :align: center
+
+
 Using JTrack EMA+
 +++++++++++++++++
 
@@ -136,6 +145,41 @@ For the recommended notification, Focus-mode, and calendar settings, see :ref:`C
    .. image:: image/EMA/EMA_calendar_add_event.png
       :scale: 35%
       :align: center
+
+.. only:: language_de
+
+   On Android, allow calendar access, then choose a calendar in **Add Event**. You can also create a new **JTrack EMA** calendar. Use **Show instructions** for help, or defer or decline adding events with the options shown.
+
+   .. image:: image/DE/EMA/Android/calendar/EMAAndroidCalendarDE.jpg
+      :width: 300px
+      :align: center
+
+   .. image:: image/DE/EMA/Android/calendar/EMAAndroidAddCalendarDE.jpg
+      :width: 300px
+      :align: center
+
+
+.. only:: language_de
+
+   To remove calendar events on Android, use **Delete event from calendar** in the app menu. Wait for the deletion and synchronization check. **Calendar synchronization pending** means deletion has been marked locally but calendar synchronization is incomplete. Confirm any Android request for bulk deletions, otherwise check calendar synchronization and internet access and try again later; saved event IDs are retained for the retry.
+
+   .. image:: image/DE/EMA/Android/calendar/EMAAndroidDeleteCalendarDE.jpg
+      :width: 300px
+      :align: center
+
+   .. image:: image/DE/EMA/Android/calendar/EMAAndroidCalendarSyncDE.jpg
+      :width: 300px
+      :align: center
+
+
+.. only:: language_de
+
+   When leaving a study, a separate prompt may ask whether to keep or remove the **JTrack EMA** calendar. Removing the calendar also deletes any other events stored in it. Choose **Keep** to retain the calendar, or cancel leaving the study if you need to check its contents first.
+
+   .. image:: image/DE/EMA/Android/calendar/EMAAndoidCalendarDeleteDE.jpg
+      :width: 300px
+      :align: center
+
 
 Save & Resume
 -------------

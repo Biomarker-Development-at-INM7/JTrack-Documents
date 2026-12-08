@@ -1,0 +1,278 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-11-23 12:39+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: index.rst:6
+msgid ""
+"<div style=\"text-align: center; margin: 2em 0;\">\n"
+"  <a href=\"https://apps.apple.com/sk/developer/forschungszentrum-juelich-gmbh/id1109397147\">\n"
+"    <img src=\"_static/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg\" "
+"style=\"height:50px; margin:0 1em;\" alt=\"Download on the App Store\">\n"
+"  </a>\n"
+"  <a href=\"https://play.google.com/store/apps/developer?id=Biomarker+Group\">\n"
+"    <img src=\"_static/GetItOnGooglePlay_Badge_Web_color_English.png\" style=\"height:50px; "
+"margin:0 1em;\" alt=\"Get it on Google Play\">\n"
+"  </a>\n"
+"</div>"
+msgstr ""
+"<div style=\"text-align: center; margin: 2em 0;\">\n"
+"  <a href=\"https://apps.apple.com/sk/developer/forschungszentrum-juelich-gmbh/id1109397147\">\n"
+"    <img src=\"_static/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg\" "
+"style=\"height:50px; margin:0 1em;\" alt=\"Im App Store herunterladen\">\n"
+"  </a>\n"
+"  <a href=\"https://play.google.com/store/apps/developer?id=Biomarker+Group\">\n"
+"    <img src=\"_static/GetItOnGooglePlay_Badge_Web_color_English.png\" style=\"height:50px; "
+"margin:0 1em;\" alt=\"Bei Google Play herunterladen\">\n"
+"  </a>\n"
+"</div>"
+
+#: index.rst:20
+msgid "Welcome to the JTrack Platform"
+msgstr "Willkommen auf der JTrack-Plattform"
+
+#: index.rst:22
+msgid ""
+"JTrack is an open-source platform for remote *in situ* assessments using smartphones and "
+"wearables."
+msgstr ""
+"JTrack ist eine Open-Source-Plattform für die ortsunabhängige Erfassung *in situ* mithilfe von "
+"Smartphones und Wearables."
+
+#: index.rst:24
+msgid ""
+"Developed by the Biomarker Development Group at the Institute of Neuroscience and Medicine "
+"(INM-7, Brain and Behaviour) at Forschungszentrum Jülich, JTrack is adaptable, configurable, and "
+"scalable, with a strong focus on security and privacy."
+msgstr ""
+"JTrack wurde von der Biomarker Development Group am Institut für Neurowissenschaften und Medizin "
+"(INM-7, Gehirn und Verhalten) des Forschungszentrums Jülich entwickelt. Die Plattform ist "
+"anpassbar, konfigurierbar und skalierbar und legt besonderen Wert auf Sicherheit und Datenschutz."
+
+#: index.rst:26
+msgid ""
+"JTrack enables researchers to create and manage studies, collect smartphone, wearable, and "
+"questionnaire data, monitor study progress, and export research data through one platform."
+msgstr ""
+"Mit JTrack können Forschende Studien erstellen und verwalten, Smartphone-, Wearable- und "
+"Fragebogendaten erheben, den Studienverlauf überwachen und Forschungsdaten über eine gemeinsame "
+"Plattform exportieren."
+
+#: index.rst:28
+msgid ""
+"If you are interested in using JTrack in your studies, please reach out to us at: "
+"`biomarkers.inm7@gmail.com <mailto:biomarkers.inm7@gmail.com>`_"
+msgstr ""
+"Wenn Sie JTrack in Ihren Studien einsetzen möchten, kontaktieren Sie uns unter: "
+"`biomarkers.inm7@gmail.com <mailto:biomarkers.inm7@gmail.com>`_"
+
+#: index.rst:34
+msgid "Platform Components"
+msgstr "Komponenten der Plattform"
+
+#: index.rst:36
+msgid ""
+"Start with the :doc:`platform overview <What_is_JTrack>` or :doc:`frequently asked questions "
+"<FAQ>`. Researchers can `open JDash <https://jdash.inm7.de/>`_ and follow :ref:`Create New Study "
+"<create-study>`. Participants should install the app specified by their study team:"
+msgstr ""
+"Beginnen Sie mit der :doc:`Plattformübersicht <What_is_JTrack>` oder den :doc:`häufig gestellten "
+"Fragen <FAQ>`. Forschende können `JDash öffnen <https://jdash.inm7.de/>`_ und der Anleitung "
+":ref:`Neue Studie erstellen <create-study>` folgen. Teilnehmende sollten die von ihrem "
+"Studienteam angegebene App installieren:"
+
+#: index.rst:42
+msgid "Apps and installation guides"
+msgstr "Apps und Installationsanleitungen"
+
+#: index.rst:46
+msgid "App guide"
+msgstr "App-Anleitung"
+
+#: index.rst:47
+msgid "Android"
+msgstr "Android"
+
+#: index.rst:48
+msgid "iOS"
+msgstr "iOS"
+
+#: index.rst:49
+msgid ":doc:`JTrack Social <Social>`"
+msgstr ":doc:`JTrack Social <Social>`"
+
+#: index.rst:50
+msgid "`Google Play <https://play.google.com/store/apps/details?id=inm7.JTrack.JTrack_Social>`__"
+msgstr "`Google Play <https://play.google.com/store/apps/details?id=inm7.JTrack.JTrack_Social>`__"
+
+#: index.rst:51
+msgid "`App Store <https://apps.apple.com/de/app/jtrack-social/id1645319896>`__"
+msgstr "`App Store <https://apps.apple.com/de/app/jtrack-social/id1645319896>`__"
+
+#: index.rst:52
+msgid ":doc:`JTrack EMA+ <EMA>`"
+msgstr ":doc:`JTrack EMA+ <EMA>`"
+
+#: index.rst:53
+msgid "`Google Play <https://play.google.com/store/apps/details?id=inm7.JTrack.JTrack_EMA_Plus>`__"
+msgstr "`Google Play <https://play.google.com/store/apps/details?id=inm7.JTrack.JTrack_EMA_Plus>`__"
+
+#: index.rst:54
+msgid "`App Store <https://apps.apple.com/de/app/jtrack-ema/id1605100657>`__"
+msgstr "`App Store <https://apps.apple.com/de/app/jtrack-ema/id1605100657>`__"
+
+#: index.rst:56
+msgid "The platform includes four main components:"
+msgstr "Die Plattform umfasst vier Hauptkomponenten:"
+
+#: index.rst:58
+msgid ""
+"<div style=\"border:1px solid #d0d7de; border-radius:12px; padding:10px; margin:5px 0;\">\n"
+"   <h5><a href=\"Social.html\">JTrack Social</a></h5>\n"
+"   <p>Enable passive sensing of social interactions, activity context, and daily-life behaviors "
+"to support longitudinal digital health and behavioral research.</p>\n"
+"</div>\n"
+"\n"
+"<div style=\"border:1px solid #d0d7de; border-radius:12px; padding:10px; margin:5px 0;\">\n"
+"   <h5><a href=\"EMA.html\">JTrack EMA+</a></h5>\n"
+"   <p>Collect ecological momentary assessments, daily symptoms, and study questionnaires directly"
+" from participants in real-world settings.</p>\n"
+"</div>\n"
+"\n"
+"<div style=\"border:1px solid #d0d7de; border-radius:12px; padding:10px; margin:5px 0;\">\n"
+"   <h5><a href=\"JTrack_Dashboard.html\">JDash</a></h5>\n"
+"   <p>Create studies, manage participants and surveys, configure sensor collection, and monitor "
+"study compliance and data quality from a single interface.</p>\n"
+"</div>\n"
+"<div style=\"border:1px solid #d0d7de; border-radius:12px; padding:10px; margin:5px 0;\">\n"
+"   <h5><a href=\"developers.html\">Data Storage</a></h5>\n"
+"   <p>Centralized BIDS-compliant repository for study metadata, participant records, sensor data,"
+" and EMA assessments supporting reproducible research workflows.</p>\n"
+"</div>"
+msgstr ""
+"<div style=\"border:1px solid #d0d7de; border-radius:12px; padding:10px; margin:5px 0;\">\n"
+"   <h5><a href=\"Social.html\">JTrack Social</a></h5>\n"
+"   <p>Passive Erfassung sozialer Interaktionen, von Aktivitätskontext und Alltagsverhalten für "
+"digitale Gesundheits- und Verhaltensforschung im Längsschnitt.</p>\n"
+"</div>\n"
+"\n"
+"<div style=\"border:1px solid #d0d7de; border-radius:12px; padding:10px; margin:5px 0;\">\n"
+"   <h5><a href=\"EMA.html\">JTrack EMA+</a></h5>\n"
+"   <p>Ecological Momentary Assessments, tägliche Symptome und Studienfragebögen direkt im Alltag "
+"der Teilnehmenden erfassen.</p>\n"
+"</div>\n"
+"\n"
+"<div style=\"border:1px solid #d0d7de; border-radius:12px; padding:10px; margin:5px 0;\">\n"
+"   <h5><a href=\"JTrack_Dashboard.html\">JDash</a></h5>\n"
+"   <p>Studien erstellen, Teilnehmende und Fragebögen verwalten, Sensorerfassung konfigurieren "
+"sowie Teilnahme und Datenqualität über eine gemeinsame Oberfläche überwachen.</p>\n"
+"</div>\n"
+"<div style=\"border:1px solid #d0d7de; border-radius:12px; padding:10px; margin:5px 0;\">\n"
+"   <h5><a href=\"developers.html\">Datenspeicherung</a></h5>\n"
+"   <p>Zentrale BIDS-konforme Ablage für Studienmetadaten, Teilnehmerdatensätze, Sensordaten und "
+"EMA zur Unterstützung reproduzierbarer Forschung.</p>\n"
+"</div>"
+
+#: index.rst:82
+msgid "Minimal App Requirements"
+msgstr "Mindestanforderungen der Apps"
+
+#: index.rst:84
+msgid ""
+"<div style=\"display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; "
+"margin:12px 0;\">\n"
+"   <div style=\"border:1px solid #d0d7de; border-radius:10px; padding:14px;\">\n"
+"      <h5 style=\"margin:0 0 8px 0;\">JTrack Social</h5>\n"
+"      <p style=\"margin:4px 0;\"><strong>iOS:</strong> iOS 16+</p>\n"
+"      <p style=\"margin:4px 0;\"><strong>Android:</strong> Android 14+</p>\n"
+"      <p style=\"margin:8px 0 0 0; font-size:0.9em;\"><em>iOS 15 supported up to App Version "
+"2.47.</em></p>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"border:1px solid #d0d7de; border-radius:10px; padding:14px;\">\n"
+"      <h5 style=\"margin:0 0 8px 0;\">JTrack EMA+</h5>\n"
+"      <p style=\"margin:4px 0;\"><strong>iOS:</strong> iOS 16+</p>\n"
+"      <p style=\"margin:4px 0;\"><strong>Android:</strong> Android 12+</p>\n"
+"   </div>\n"
+"</div>"
+msgstr ""
+"<div style=\"display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; "
+"margin:12px 0;\">\n"
+"   <div style=\"border:1px solid #d0d7de; border-radius:10px; padding:14px;\">\n"
+"      <h5 style=\"margin:0 0 8px 0;\">JTrack Social</h5>\n"
+"      <p style=\"margin:4px 0;\"><strong>iOS:</strong> iOS 16+</p>\n"
+"      <p style=\"margin:4px 0;\"><strong>Android:</strong> Android 14+</p>\n"
+"      <p style=\"margin:8px 0 0 0; font-size:0.9em;\"><em>iOS 15 wird bis App-Version 2.47 "
+"unterstützt.</em></p>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"border:1px solid #d0d7de; border-radius:10px; padding:14px;\">\n"
+"      <h5 style=\"margin:0 0 8px 0;\">JTrack EMA+</h5>\n"
+"      <p style=\"margin:4px 0;\"><strong>iOS:</strong> iOS 16+</p>\n"
+"      <p style=\"margin:4px 0;\"><strong>Android:</strong> Android 12+</p>\n"
+"   </div>\n"
+"</div>"
+
+#: index.rst:121
+msgid "Publications"
+msgstr "Publikationen"
+
+#: index.rst:123
+msgid ""
+"`JTrack: A Digital Biomarker Platform for Remote Monitoring of Daily-Life Behaviour in Health and"
+" Disease <https://doi.org/10.3389/fpubh.2021.763621>`_"
+msgstr ""
+"`JTrack: A Digital Biomarker Platform for Remote Monitoring of Daily-Life Behaviour in Health and"
+" Disease <https://doi.org/10.3389/fpubh.2021.763621>`_"
+
+#: index.rst:125
+msgid ""
+"`System Comparison for Gait and Balance Monitoring Used for the Evaluation of a Home-Based "
+"Training <https://www.mdpi.com/1707028>`_"
+msgstr ""
+"`System Comparison for Gait and Balance Monitoring Used for the Evaluation of a Home-Based "
+"Training <https://www.mdpi.com/1707028>`_"
+
+#: index.rst:127
+msgid ""
+"`JTrack-EMA+: A Cross-platform Ecological Momentary Assessment Application (preprint) "
+"<https://preprints.jmir.org/preprint/51689>`_"
+msgstr ""
+"`JTrack-EMA+: A Cross-platform Ecological Momentary Assessment Application (preprint) "
+"<https://preprints.jmir.org/preprint/51689>`_"
+
+#: index.rst:132
+msgid "Contact Us"
+msgstr "Kontakt"
+
+#: index.rst:134
+msgid ""
+"Interested in using JTrack in your study? Please get in touch with our team: `Contact "
+"<mailto:biomarkers.inm7@gmail.com>`_"
+msgstr ""
+"Möchten Sie JTrack in Ihrer Studie einsetzen? Wenden Sie sich an unser Team: `Kontakt "
+"<mailto:biomarkers.inm7@gmail.com>`_"
+
+#: index.rst:136
+msgid ""
+"We also offer a weekly **JTrack Zoom Hour**, where we answer all questions regarding JTrack. It "
+"takes place on **Tuesdays from 1 to 2 pm German time**. If you would like to join, please let us "
+"know, and we will send you the Zoom details."
+msgstr ""
+"Wir bieten außerdem eine wöchentliche **JTrack Zoom Hour** an, in der wir alle Fragen zu JTrack "
+"beantworten. Sie findet **dienstags von 13 bis 14 Uhr deutscher Zeit** statt. Wenn Sie teilnehmen"
+" möchten, geben Sie uns bitte Bescheid. Wir senden Ihnen dann die Zoom-Zugangsdaten."
+

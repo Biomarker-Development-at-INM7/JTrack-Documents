@@ -1,0 +1,1730 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-12-03 12:15+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: Garmin_Integration.rst:3
+msgid "Garmin Integration"
+msgstr "Garmin-Integration"
+
+#: Garmin_Integration.rst:5
+msgid ""
+"JTrack Social supports compatible Garmin wearables through the **Garmin Health Standard SDK** on "
+"Android and iOS. The phone communicates directly with the watch over Bluetooth; the Garmin "
+"Connect app and a participant-owned Garmin account are not required for the JTrack study "
+"workflow."
+msgstr ""
+"JTrack Social unterstützt kompatible Garmin-Wearables über das **Garmin Health Standard SDK** auf"
+" Android und iOS. Das Smartphone kommuniziert per Bluetooth direkt mit der Uhr. Für den JTrack-"
+"Studienablauf sind weder Garmin Connect noch ein persönliches Garmin-Konto erforderlich."
+
+#: Garmin_Integration.rst:7
+msgid ""
+"The study configuration determines which wearable signals are requested and at which supported "
+"sampling interval. Availability still depends on the watch model, firmware, SDK support, and the "
+"Garmin features licensed for the JTrack deployment."
+msgstr ""
+"Die Studienkonfiguration legt fest, welche Wearable-Signale mit welchem unterstützten "
+"Abtastintervall angefordert werden. Die Verfügbarkeit hängt weiterhin von Uhrenmodell, Firmware, "
+"SDK-Unterstützung und den für den JTrack-Einsatz lizenzierten Garmin-Funktionen ab."
+
+#: Garmin_Integration.rst:11
+msgid ""
+"**Publishing research using Garmin data?** Identify the device model and Garmin Health Standard "
+"SDK, and check the applicable attribution requirements. See :ref:`Acknowledging Garmin in "
+"Publications <garmin-publications>` for suggested wording. **Contact** :ref:`our team <contact-"
+"us>` **for more details** about the requirements for your JTrack study."
+msgstr ""
+"**Veröffentlichen Sie Forschung mit Garmin-Daten?** Nennen Sie Gerätemodell und Garmin Health "
+"Standard SDK und prüfen Sie die geltenden Anforderungen zur Quellenangabe. "
+"Formulierungsvorschläge finden Sie unter :ref:`Garmin in Publikationen erwähnen <garmin-"
+"publications>`. **Kontaktieren Sie** :ref:`unser Team <contact-us>` **für weitere Details** zu "
+"den Anforderungen Ihrer JTrack-Studie."
+
+#: Garmin_Integration.rst:17
+msgid "The Garmin integration currently supports:"
+msgstr "Die Garmin-Integration unterstützt derzeit:"
+
+#: Garmin_Integration.rst:19
+msgid "pairing and study-specific watch configuration;"
+msgstr "Kopplung und studienspezifische Uhrenkonfiguration;"
+
+#: Garmin_Integration.rst:20
+msgid "automatic background synchronization where the operating system permits it;"
+msgstr "automatische Hintergrundsynchronisierung, soweit das Betriebssystem dies zulässt;"
+
+#: Garmin_Integration.rst:21
+msgid "foreground synchronization whenever JTrack Social becomes active;"
+msgstr "Synchronisierung im Vordergrund, sobald JTrack Social aktiv wird;"
+
+#: Garmin_Integration.rst:22
+msgid "manual watch-to-phone synchronization and server upload;"
+msgstr "manuelle Synchronisierung zwischen Uhr und Smartphone sowie Server-Upload;"
+
+#: Garmin_Integration.rst:23
+msgid "local FIT-file processing and downsampling; and"
+msgstr "lokale FIT-Dateiverarbeitung und Reduktion der Abtastrate; und"
+
+#: Garmin_Integration.rst:24
+msgid "device status, firmware, configuration, and diagnostic tools for administrators."
+msgstr "Gerätestatus, Firmware-, Konfigurations- und Diagnosewerkzeuge für die Administration."
+
+#: Garmin_Integration.rst:26
+msgid "Wearable Sensors include:"
+msgstr "Zu den Wearable-Sensoren gehören:"
+
+#: Garmin_Integration.rst:28
+msgid "Actigraphy"
+msgstr "Aktigrafie"
+
+#: Garmin_Integration.rst:29
+msgid "BBI"
+msgstr "BBI"
+
+#: Garmin_Integration.rst:30
+msgid "Calories"
+msgstr "Kalorien"
+
+#: Garmin_Integration.rst:31
+msgid "Enhanced BBI"
+msgstr "Enhanced BBI"
+
+#: Garmin_Integration.rst:32
+msgid "Heart Rate"
+msgstr "Herzfrequenz"
+
+#: Garmin_Integration.rst:33
+msgid "PPG (only on supported and licensed devices)"
+msgstr "PPG (nur auf unterstützten und lizenzierten Geräten)"
+
+#: Garmin_Integration.rst:34
+msgid "Respiration"
+msgstr "Atemfrequenz"
+
+#: Garmin_Integration.rst:35
+msgid "Skin Temperature"
+msgstr "Hauttemperatur"
+
+#: Garmin_Integration.rst:36
+msgid "SpO2"
+msgstr "SpO2"
+
+#: Garmin_Integration.rst:37
+msgid "Steps"
+msgstr "Schritte"
+
+#: Garmin_Integration.rst:38
+msgid "Stress"
+msgstr "Stress"
+
+#: Garmin_Integration.rst:39
+msgid "Wrist Status"
+msgstr "Tragezustand am Handgelenk"
+
+#: Garmin_Integration.rst:40
+msgid "Zero Crossing"
+msgstr "Nulldurchgänge (Zero Crossing)"
+
+#: Garmin_Integration.rst:44
+msgid ""
+"Garmin wearable functionality is shown only when Garmin sensors are enabled by the study "
+"administrator. A signal listed here is not a guarantee that every Garmin model exposes it."
+msgstr ""
+"Garmin-Funktionen erscheinen nur, wenn die Studienadministration Garmin-Sensoren aktiviert hat. "
+"Ein hier aufgeführtes Signal ist nicht zwangsläufig auf jedem Garmin-Modell verfügbar."
+
+#: Garmin_Integration.rst:49
+msgid "Recommended Garmin Devices"
+msgstr "Empfohlene Garmin-Geräte"
+
+#: Garmin_Integration.rst:51
+msgid ""
+"The **vívoactive 6** is the primary JTrack recommendation because it is the model currently used "
+"and tested by the project. It provides a useful balance of health signals, battery life, size, "
+"availability, and cost."
+msgstr ""
+"Die **vívoactive 6** ist die wichtigste JTrack-Empfehlung, da dieses Modell derzeit im Projekt "
+"verwendet und getestet wird. Es bietet ein ausgewogenes Verhältnis von Gesundheitssignalen, "
+"Akkulaufzeit, Größe, Verfügbarkeit und Kosten."
+
+#: Garmin_Integration.rst:53
+msgid ""
+"The table below compares built-in consumer-device capabilities that are relevant when selecting "
+"study hardware. ``✓`` means that Garmin documents the feature for the device; ``✗`` means that "
+"the device does not provide it. These entries do **not** guarantee that the measurement is "
+"exposed by the Garmin Health Standard SDK or by the current JTrack license."
+msgstr ""
+"Die folgende Tabelle vergleicht integrierte Gerätefunktionen, die bei der Auswahl von "
+"Studienhardware relevant sind. ``✓`` bedeutet, dass Garmin die Funktion dokumentiert; ``✗``, dass"
+" das Gerät sie nicht bietet. Dies garantiert **nicht**, dass der Messwert über das Garmin Health "
+"Standard SDK oder die aktuelle JTrack-Lizenz zugänglich ist."
+
+#: Garmin_Integration.rst:55
+msgid "Garmin devices for study planning"
+msgstr "Garmin-Geräte für die Studienplanung"
+
+#: Garmin_Integration.rst:60
+msgid "Capability"
+msgstr "Funktion"
+
+#: Garmin_Integration.rst:61
+msgid "Forerunner 55"
+msgstr "Forerunner 55"
+
+#: Garmin_Integration.rst:62
+msgid "vívoactive 6"
+msgstr "vívoactive 6"
+
+#: Garmin_Integration.rst:63
+msgid "Forerunner 570"
+msgstr "Forerunner 570"
+
+#: Garmin_Integration.rst:64
+msgid "fēnix 8 Pro"
+msgstr "fēnix 8 Pro"
+
+#: Garmin_Integration.rst:65
+msgid "CIRQA Smart Band"
+msgstr "CIRQA Smart Band"
+
+#: Garmin_Integration.rst:66
+msgid "JTrack recommendation"
+msgstr "JTrack-Empfehlung"
+
+#: Garmin_Integration.rst:67
+msgid "Budget candidate"
+msgstr "Preisgünstiger Kandidat"
+
+#: Garmin_Integration.rst:68
+msgid "**Recommended and tested**"
+msgstr "**Empfohlen und getestet**"
+
+#: Garmin_Integration.rst:69
+msgid "Current running watch"
+msgstr "Aktuelle Laufuhr"
+
+#: Garmin_Integration.rst:70
+msgid "Flagship / specialist studies"
+msgstr "Spitzenmodell / Spezialstudien"
+
+#: Garmin_Integration.rst:71
+msgid "Promising; validate first"
+msgstr "Vielversprechend; zuerst validieren"
+
+#: Garmin_Integration.rst:72
+msgid "Approximate market position"
+msgstr "Ungefähre Marktposition"
+
+#: Garmin_Integration.rst:73
+msgid "Entry level; often discounted near €100"
+msgstr "Einstiegsmodell; häufig reduziert um 100 €"
+
+#: Garmin_Integration.rst:74
+msgid "Mid-range health and fitness"
+msgstr "Mittelklasse für Gesundheit und Fitness"
+
+#: Garmin_Integration.rst:75
+msgid "Advanced running and triathlon"
+msgstr "Fortgeschrittenes Laufen und Triathlon"
+
+#: Garmin_Integration.rst:76
+msgid "Premium multisport flagship"
+msgstr "Premium-Multisport-Spitzenmodell"
+
+#: Garmin_Integration.rst:77
+msgid "Screenless health band"
+msgstr "Gesundheitsarmband ohne Display"
+
+#: Garmin_Integration.rst:78
+msgid "Wrist heart rate"
+msgstr "Herzfrequenz am Handgelenk"
+
+#: Garmin_Integration.rst:79 Garmin_Integration.rst:80 Garmin_Integration.rst:81
+#: Garmin_Integration.rst:82 Garmin_Integration.rst:83 Garmin_Integration.rst:86
+#: Garmin_Integration.rst:87 Garmin_Integration.rst:88 Garmin_Integration.rst:89
+#: Garmin_Integration.rst:91 Garmin_Integration.rst:92 Garmin_Integration.rst:93
+#: Garmin_Integration.rst:94 Garmin_Integration.rst:95 Garmin_Integration.rst:97
+#: Garmin_Integration.rst:98 Garmin_Integration.rst:99 Garmin_Integration.rst:100
+#: Garmin_Integration.rst:101 Garmin_Integration.rst:105 Garmin_Integration.rst:106
+#: Garmin_Integration.rst:107 Garmin_Integration.rst:109 Garmin_Integration.rst:110
+#: Garmin_Integration.rst:111 Garmin_Integration.rst:112 Garmin_Integration.rst:113
+#: Garmin_Integration.rst:116 Garmin_Integration.rst:117 Garmin_Integration.rst:118
+#: Garmin_Integration.rst:121 Garmin_Integration.rst:122 Garmin_Integration.rst:123
+#: Garmin_Integration.rst:124 Garmin_Integration.rst:129 Garmin_Integration.rst:130
+msgid "✓"
+msgstr "✓"
+
+#: Garmin_Integration.rst:84
+msgid "Pulse Ox / SpO2"
+msgstr "Pulse Ox / SpO2"
+
+#: Garmin_Integration.rst:85 Garmin_Integration.rst:103 Garmin_Integration.rst:104
+#: Garmin_Integration.rst:115 Garmin_Integration.rst:119 Garmin_Integration.rst:125
+#: Garmin_Integration.rst:127 Garmin_Integration.rst:128 Garmin_Integration.rst:131
+msgid "✗"
+msgstr "✗"
+
+#: Garmin_Integration.rst:90
+msgid "Respiration, stress, and steps"
+msgstr "Atemfrequenz, Stress und Schritte"
+
+#: Garmin_Integration.rst:96
+msgid "Sleep tracking"
+msgstr "Schlaferfassung"
+
+#: Garmin_Integration.rst:102
+msgid "Skin-temperature feature"
+msgstr "Hauttemperaturfunktion"
+
+#: Garmin_Integration.rst:108
+msgid "Accelerometer"
+msgstr "Beschleunigungssensor"
+
+#: Garmin_Integration.rst:114
+msgid "Gyroscope"
+msgstr "Gyroskop"
+
+#: Garmin_Integration.rst:120
+msgid "On-device GPS"
+msgstr "Integriertes GPS"
+
+#: Garmin_Integration.rst:126
+msgid "Barometric altimeter"
+msgstr "Barometrischer Höhenmesser"
+
+#: Garmin_Integration.rst:132
+msgid "Published smartwatch-mode battery life"
+msgstr "Angegebene Akkulaufzeit im Smartwatch-Modus"
+
+#: Garmin_Integration.rst:133
+msgid "Up to 14 days"
+msgstr "Bis zu 14 Tage"
+
+#: Garmin_Integration.rst:134
+msgid "Up to 11 days"
+msgstr "Bis zu 11 Tage"
+
+#: Garmin_Integration.rst:135
+msgid "Up to 10–11 days, depending on size"
+msgstr "Je nach Größe bis zu 10–11 Tage"
+
+#: Garmin_Integration.rst:136
+msgid "Up to 27 days for the 51 mm AMOLED model"
+msgstr "Bis zu 27 Tage beim 51-mm-AMOLED-Modell"
+
+#: Garmin_Integration.rst:137
+msgid "Up to 10 days"
+msgstr "Bis zu 10 Tage"
+
+#: Garmin_Integration.rst:140
+msgid "Selection Guidance"
+msgstr "Auswahlhinweise"
+
+#: Garmin_Integration.rst:142
+msgid "**For most JTrack studies**"
+msgstr "**Für die meisten JTrack-Studien**"
+
+#: Garmin_Integration.rst:143
+msgid ""
+"Use the **vívoactive 6**. It is the project's reference device and has already produced Heart "
+"Rate, BBI, Enhanced BBI, respiration, SpO2, stress, steps, actigraphy, and related FIT data in "
+"the JTrack workflow."
+msgstr ""
+"Verwenden Sie die **vívoactive 6**. Sie ist das Referenzgerät des Projekts und hat im JTrack-"
+"Ablauf bereits Herzfrequenz, BBI, Enhanced BBI, Atemfrequenz, SpO2, Stress, Schritte, Aktigrafie "
+"und zugehörige FIT-Daten geliefert."
+
+#: Garmin_Integration.rst:145
+msgid "**For a low-cost pilot**"
+msgstr "**Für eine kostengünstige Pilotstudie**"
+
+#: Garmin_Integration.rst:146
+msgid ""
+"The **Forerunner 55** may be available near €100 through discounts or remaining stock, but it "
+"lacks Pulse Ox, skin temperature, and a gyroscope. Confirm exact Garmin Health Standard SDK "
+"support with Garmin before purchasing a study batch."
+msgstr ""
+"Der **Forerunner 55** ist durch Rabatte oder Restbestände möglicherweise um 100 € erhältlich. "
+"Pulse Ox, Hauttemperatur und Gyroskop fehlen jedoch. Lassen Sie vor dem Kauf einer Studiencharge "
+"die genaue Garmin-Health-Standard-SDK-Unterstützung von Garmin bestätigen."
+
+#: Garmin_Integration.rst:148
+msgid "**For running-focused studies**"
+msgstr "**Für laufbezogene Studien**"
+
+#: Garmin_Integration.rst:149
+msgid ""
+"The **Forerunner 570** adds newer health sensing, skin-temperature features, multi-band "
+"positioning, and advanced training functionality. It should still be validated with the study's "
+"exact JTrack signal list."
+msgstr ""
+"Der **Forerunner 570** ergänzt neuere Gesundheitssensorik, Hauttemperaturfunktionen, Multiband-"
+"Ortung und erweiterte Trainingsfunktionen. Er sollte dennoch mit der genauen Signalliste Ihrer "
+"JTrack-Studie validiert werden."
+
+#: Garmin_Integration.rst:151
+msgid "**For outdoor or specialist protocols**"
+msgstr "**Für Outdoor- oder Spezialprotokolle**"
+
+#: Garmin_Integration.rst:152
+msgid ""
+"The **fēnix 8 Pro** offers the broadest hardware set, long battery life, premium positioning, and"
+" rugged construction. It is usually unnecessary for standard passive health monitoring and "
+"substantially increases device cost."
+msgstr ""
+"Die **fēnix 8 Pro** bietet die umfangreichste Hardware, lange Akkulaufzeit, hochwertige Ortung "
+"und eine robuste Bauweise. Für übliches passives Gesundheitsmonitoring ist sie meist nicht "
+"erforderlich und erhöht die Gerätekosten deutlich."
+
+#: Garmin_Integration.rst:154
+msgid "**For discreet 24/7 wear**"
+msgstr "**Für unauffälliges Tragen rund um die Uhr**"
+
+#: Garmin_Integration.rst:155
+msgid ""
+"The new **CIRQA Smart Band** is screenless and provides heart rate, Pulse Ox, respiration, "
+"stress, sleep, skin temperature, steps, and up to 10 days of battery life. It relies on connected"
+" phone GPS and is not yet a JTrack reference device. Confirm Standard SDK compatibility and "
+"complete an end-to-end pilot before choosing it for a study."
+msgstr ""
+"Das neue **CIRQA Smart Band** hat kein Display und bietet Herzfrequenz, Pulse Ox, Atemfrequenz, "
+"Stress, Schlaf, Hauttemperatur, Schritte und bis zu zehn Tage Akkulaufzeit. Es verwendet das GPS "
+"des verbundenen Smartphones und ist noch kein JTrack-Referenzgerät. Bestätigen Sie die Standard-"
+"SDK-Kompatibilität und testen Sie den gesamten Ablauf in einer Pilotstudie, bevor Sie es "
+"auswählen."
+
+#: Garmin_Integration.rst:159
+msgid ""
+"Garmin's `Health SDK overview <https://developer.garmin.com/health-sdk/overview/>`_ lists "
+"supported device families and signal categories but warns that some individual models may not be "
+"supported. Before procurement, ask Garmin Health to confirm the exact model and required Standard"
+" SDK features, then test pairing, configuration, FIT transfer, ingestion, and upload in JTrack "
+"Social."
+msgstr ""
+"Garmins `Health-SDK-Übersicht <https://developer.garmin.com/health-sdk/overview/>`_ nennt "
+"unterstützte Gerätefamilien und Signalkategorien, weist aber darauf hin, dass einzelne Modelle "
+"nicht unterstützt sein können. Lassen Sie vor der Beschaffung Modell und benötigte Standard-SDK-"
+"Funktionen von Garmin Health bestätigen. Testen Sie dann Kopplung, Konfiguration, FIT-"
+"Übertragung, Verarbeitung und Upload in JTrack Social."
+
+#: Garmin_Integration.rst:161
+msgid ""
+"Consumer feature references: `Forerunner 55 and vívoactive 6 comparison <https://www.garmin.com"
+"/en-US/compare/?compareProduct=1555457&compareProduct=741137>`_, `Forerunner 570 announcement "
+"<https://www.garmin.com/en-US/newsroom/press-release/sports-fitness/garmin-unveils-the-"
+"forerunner-570-and-forerunner-970-its-newest-gps-running-and-triathlon-smartwatches-for-"
+"performance-driven-athletes/>`_, `fēnix 8 Pro comparison <https://www.garmin.com/en-"
+"US/compare/?compareProduct=1703902>`_, and `CIRQA product page <https://www.garmin.com/en-"
+"US/p/1989182/>`_. Features and prices can change by region, firmware, and date."
+msgstr ""
+"Quellen zu Gerätefunktionen: `Vergleich Forerunner 55 und vívoactive 6 <https://www.garmin.com"
+"/en-US/compare/?compareProduct=1555457&compareProduct=741137>`_, `Ankündigung Forerunner 570 "
+"<https://www.garmin.com/en-US/newsroom/press-release/sports-fitness/garmin-unveils-the-"
+"forerunner-570-and-forerunner-970-its-newest-gps-running-and-triathlon-smartwatches-for-"
+"performance-driven-athletes/>`_, `Vergleich fēnix 8 Pro <https://www.garmin.com/en-"
+"US/compare/?compareProduct=1703902>`_ und `CIRQA-Produktseite <https://www.garmin.com/en-"
+"US/p/1989182/>`_. Funktionen und Preise können sich je nach Region, Firmware und Zeitpunkt "
+"ändern."
+
+#: Garmin_Integration.rst:166
+msgid "Collection and Processing Architecture"
+msgstr "Architektur der Erfassung und Verarbeitung"
+
+#: Garmin_Integration.rst:168
+msgid ""
+"Garmin records data on the watch and transfers archived FIT files to JTrack Social. JTrack then "
+"processes those files into the common JTrack ``HealthSensor`` format before upload."
+msgstr ""
+"Garmin zeichnet auf der Uhr auf und überträgt archivierte FIT-Dateien an JTrack Social. JTrack "
+"verarbeitet diese vor dem Upload in das gemeinsame JTrack-Format ``HealthSensor``."
+
+#: Garmin_Integration.rst:170
+msgid ""
+"On iOS, the Garmin SDK is configured to persist FIT files while JTrack performs the data "
+"processing itself. Two input paths are handled:"
+msgstr ""
+"Unter iOS speichert das Garmin SDK die FIT-Dateien dauerhaft, während JTrack die Verarbeitung "
+"übernimmt. Zwei Eingangspfade werden verarbeitet:"
+
+#: Garmin_Integration.rst:172
+msgid ""
+"**Custom Logging FIT:** high-resolution signals such as heart rate, BBI, Enhanced BBI, "
+"respiration, SpO2, stress, steps, actigraphy, wrist status, and other configured custom-logging "
+"fields."
+msgstr ""
+"**Custom Logging FIT:** Hochauflösende Signale wie Herzfrequenz, BBI, Enhanced BBI, Atemfrequenz,"
+" SpO2, Stress, Schritte, Aktigrafie, Tragezustand und weitere konfigurierte Custom-Logging-"
+"Felder."
+
+#: Garmin_Integration.rst:173
+msgid ""
+"**Wellness FIT:** Garmin wellness records that are mapped through the corresponding Garmin "
+"wellness sensor definitions."
+msgstr ""
+"**Wellness FIT:** Garmin-Wellness-Datensätze, die über die entsprechenden Garmin-Wellness-"
+"Sensordefinitionen zugeordnet werden."
+
+#: Garmin_Integration.rst:175
+msgid ""
+"Samples are downsampled **before** Core Data objects are created. They are grouped into timestamp"
+" buckets and inserted in batches, which avoids creating millions of temporary database objects "
+"for high-frequency recordings."
+msgstr ""
+"Die Abtastrate wird **vor** dem Erstellen der Core-Data-Objekte reduziert. Messwerte werden in "
+"Zeitstempelgruppen zusammengefasst und stapelweise eingefügt. So entstehen bei hochfrequenten "
+"Aufnahmen nicht Millionen temporärer Datenbankobjekte."
+
+#: Garmin_Integration.rst:177
+msgid ""
+"Supported configured intervals currently include ``1 s``, ``10 s``, ``30 s``, ``1 min``, ``5 "
+"min``, ``10 min``, and ``15 min``. The chosen interval is applied per configured wearable signal."
+" High-resolution values present in a FIT file, such as BBI or Enhanced BBI, are retained "
+"according to their signal-specific processing rather than being interpreted as a continuous 64 Hz"
+" waveform."
+msgstr ""
+"Unterstützte Intervalle sind derzeit ``1 s``, ``10 s``, ``30 s``, ``1 min``, ``5 min``, ``10 "
+"min`` und ``15 min``. Das gewählte Intervall gilt je konfiguriertem Wearable-Signal. "
+"Hochauflösende FIT-Werte wie BBI oder Enhanced BBI bleiben entsprechend ihrer signalspezifischen "
+"Verarbeitung erhalten und werden nicht als kontinuierliches 64-Hz-Signal interpretiert."
+
+#: Garmin_Integration.rst:180
+msgid "Passive and Active Measurements"
+msgstr "Passive und aktive Messungen"
+
+#: Garmin_Integration.rst:182
+msgid ""
+"Normal Garmin monitoring uses the signals and intervals configured in JDash. Active Labeling can "
+"additionally associate wearable data with a defined task window, but it does not automatically "
+"unlock raw signals that the Garmin SDK, watch model, or license does not expose."
+msgstr ""
+"Normales Garmin-Monitoring verwendet die in JDash konfigurierten Signale und Intervalle. Active "
+"Labeling kann Wearable-Daten zusätzlich einem definierten Aufgabenzeitfenster zuordnen. Es "
+"schaltet aber keine Rohsignale frei, die Garmin SDK, Uhrenmodell oder Lizenz nicht bereitstellen."
+
+#: Garmin_Integration.rst:184
+msgid ""
+"Raw PPG and other experimental high-frequency cardio streams are therefore device- and license-"
+"dependent. Administrators can use the experimental Garmin diagnostic view to test the maximum "
+"available mode, including the explicit case where PPG is not licensed. These tests are diagnostic"
+" tools and are not part of the standard passive-monitoring protocol."
+msgstr ""
+"Rohe PPG- und andere experimentelle hochfrequente Herz-Kreislauf-Signale hängen daher von Gerät "
+"und Lizenz ab. Die Administration kann in der experimentellen Garmin-Diagnoseansicht den maximal "
+"verfügbaren Modus testen, einschließlich des Falls ohne PPG-Lizenz. Diese Diagnosetests gehören "
+"nicht zum üblichen passiven Monitoringprotokoll."
+
+#: Garmin_Integration.rst:189
+msgid "Getting Started (JDash Study Setup)"
+msgstr "Einstieg (Studieneinrichtung in JDash)"
+
+#: Garmin_Integration.rst:191
+msgid ""
+"To enable Garmin support in a study, Garmin wearable sensors must first be configured in the "
+":ref:`JDash wearable configuration <wearables>`. Open `JDash <https://jdash.inm7.de/>`_ to create"
+" or edit the study. Participants should complete :doc:`JTrack Social enrollment <Social>` before "
+"following the :ref:`pairing instructions <garmin-pair>`."
+msgstr ""
+"Für Garmin-Unterstützung müssen zuerst Sensoren in der :ref:`JDash-Wearable-Konfiguration "
+"<wearables>` eingerichtet werden. Öffnen Sie `JDash <https://jdash.inm7.de/>`_, um die Studie zu "
+"erstellen oder zu bearbeiten. Teilnehmende sollten sich zunächst in :doc:`JTrack Social anmelden "
+"<Social>` und anschließend der :ref:`Kopplungsanleitung <garmin-pair>` folgen."
+
+#: Garmin_Integration.rst:196
+msgid "Example configuration:"
+msgstr "Beispielkonfiguration:"
+
+#: Garmin_Integration.rst:202
+msgid ""
+"The wearable configuration is downloaded after enrollment and stored on the phone. Each "
+"configured entry can specify the wearable, signal name, sampling rate, and unit. JTrack Social "
+"exposes the effective wearable configuration in its information and administration views."
+msgstr ""
+"Die Wearable-Konfiguration wird nach der Anmeldung heruntergeladen und auf dem Smartphone "
+"gespeichert. Jeder Eintrag kann Wearable, Signalname, Abtastrate und Einheit festlegen. JTrack "
+"Social zeigt die wirksame Konfiguration in Informations- und Administrationsansichten."
+
+#: Garmin_Integration.rst:207
+msgid "Configure on the Phone (JTrack Social)"
+msgstr "Auf dem Smartphone konfigurieren (JTrack Social)"
+
+#: Garmin_Integration.rst:212
+msgid "Pairing after Enrollment"
+msgstr "Kopplung nach der Anmeldung"
+
+#: Garmin_Integration.rst:214
+msgid ""
+"After successful enrollment into a Garmin-enabled study, participants can pair their Garmin "
+"smartwatch directly inside the JTrack Social app by either responding to the popup or going to "
+"the Garmin Dashboard and clicking ``Pair``. The popup will guide the user through the process."
+msgstr ""
+"Nach der Anmeldung zu einer Studie mit Garmin können Sie die Uhr direkt in JTrack Social koppeln."
+" Folgen Sie dem Popup oder öffnen Sie **Garmin** im Hauptmenü und wählen Sie **Gerät koppeln**. "
+"Die Anleitung führt durch den Ablauf."
+
+#: Garmin_Integration.rst:217
+msgid ""
+"On iOS, open **Garmin** from the main menu and choose **Pair device** or **+**. Keep the watch "
+"nearby, enable Bluetooth, and pair through JTrack rather than the iPhone Bluetooth settings or "
+"Garmin Connect. Follow the watch's pairing menus: **Settings → Connectivity → Phone → Pair "
+"Phone** on newer firmware, or **Settings → Connectivity → Pair Phone** on older firmware. Keep "
+"the watch awake and **do not scan the QR code displayed on the watch**. The guide can show older "
+"menu screenshots when needed. In the device search, wait for the intended watch to appear; an "
+"empty search screen is not a successful pairing."
+msgstr ""
+"Öffnen Sie unter iOS **Garmin** im Hauptmenü und wählen Sie **Gerät koppeln** oder **+**. Halten "
+"Sie die Uhr in der Nähe und Bluetooth eingeschaltet. Koppeln Sie innerhalb von JTrack, nicht über"
+" die iPhone-Bluetooth-Einstellungen oder Garmin Connect. Öffnen Sie auf neuerer Firmware "
+"**Einstellungen → Konnektivität → Telefon → Smartphone koppeln**, auf älterer **Einstellungen → "
+"Konnektivität → Smartphone koppeln**. Lassen Sie das Uhrendisplay an und **scannen Sie nicht den "
+"QR-Code der Uhr**. Bei Bedarf zeigt die Anleitung ältere Menüs. Warten Sie in der Gerätesuche auf"
+" die richtige Uhr; eine leere Suche bestätigt keine Kopplung."
+
+#: Garmin_Integration.rst:226
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminPair1.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Step 1</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminPair2.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Step 2</strong></div>\n"
+"   </div>\n"
+" </div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin:20px "
+"0;\"><div style=\"text-align:center;\"><img "
+"src=\"_static/DE/Social/iOS/garmin/GarminPairingStart.jpg\" style=\"width:280px; border-"
+"radius:12px;\" alt=\"Bluetooth aktivieren und innerhalb von JTrack "
+"koppeln\"><div><strong>Bluetooth vorbereiten</strong></div></div><div style=\"text-"
+"align:center;\"><img src=\"_static/DE/Social/iOS/garmin/GarminPairingGuideNew.jpg\" "
+"style=\"width:280px; border-radius:12px;\" alt=\"Neuer Menüpfad der Uhr mit optionalen älteren "
+"Anweisungen\"><div><strong>Kopplungsmenü der Uhr</strong></div></div></div>"
+
+#: Garmin_Integration.rst:241
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; align-items:flex-start; flex-"
+"wrap:wrap; margin-top:20px; margin-bottom:20px;\">\n"
+"   <!-- Step 3 main image -->\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminPair3.png\"\n"
+"           style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\">\n"
+"         <strong>Step 3</strong>\n"
+"      </div>\n"
+"   </div>\n"
+"\n"
+"   <!-- Slider sequence -->\n"
+"   <div style=\"display:flex; flex-direction:column; gap:12px;\">\n"
+"      <img src=\"_static/GarminPair4.png\"\n"
+"           style=\"width:180px; border-radius:12px;\">\n"
+"      <img src=\"_static/GarminPair5.png\"\n"
+"           style=\"width:180px; border-radius:12px;\">\n"
+"      <img src=\"_static/GarminPair6.png\"\n"
+"           style=\"width:180px; border-radius:12px;\">\n"
+"   </div>\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; align-items:flex-start; flex-"
+"wrap:wrap; margin-top:20px; margin-bottom:20px;\">\n"
+"   <!-- Ältere Firmware: alternative Menüs main image -->\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminPair3.png\"\n"
+"           style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\">\n"
+"         <strong>Ältere Firmware: alternative Menüs</strong>\n"
+"      </div>\n"
+"   </div>\n"
+"\n"
+"   <!-- Slider sequence -->\n"
+"   <div style=\"display:flex; flex-direction:column; gap:12px;\">\n"
+"      <img src=\"_static/GarminPair4.png\"\n"
+"           style=\"width:180px; border-radius:12px;\">\n"
+"      <img src=\"_static/GarminPair5.png\"\n"
+"           style=\"width:180px; border-radius:12px;\">\n"
+"      <img src=\"_static/GarminPair6.png\"\n"
+"           style=\"width:180px; border-radius:12px;\">\n"
+"   </div>\n"
+"</div>"
+
+#: Garmin_Integration.rst:264
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminPairingSelect.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Step 4</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminPairingProcess.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Pairing process</strong></div>\n"
+"   </div>\n"
+" </div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminPairingSelect.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Gerätesuche (noch kein Gerät "
+"gefunden)</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminPairingProcess.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Kopplungsvorgang</strong></div>\n"
+"   </div>\n"
+" </div>"
+
+#: Garmin_Integration.rst:282
+msgid "Garmin screen with no paired devices and the Pair device control"
+msgstr "Garmin-Ansicht ohne gekoppelte Geräte mit Gerät koppeln"
+
+#: Garmin_Integration.rst:287
+msgid ""
+"On Android, open **Garmin** from the main menu, scan for nearby watches, select the intended "
+"device, and choose **Connect selected watch**. Confirm that the pairing codes match. If Android "
+"requests a companion-device association, confirm the intended watch and then check its status. "
+"Companion registration is separate from sensor settings and does not guarantee uninterrupted "
+"background collection."
+msgstr ""
+"Öffnen Sie unter Android **Garmin** im Hauptmenü, suchen Sie nach Uhren in der Nähe, wählen Sie "
+"das gewünschte Gerät und tippen Sie auf **Ausgewählte Uhr verbinden**. Bestätigen Sie, dass die "
+"Kopplungscodes übereinstimmen. Wenn Android die Zuordnung als Begleitgerät anfragt, bestätigen "
+"Sie die gewünschte Uhr und prüfen Sie anschließend ihren Status. Die Begleitgerätezuordnung ist "
+"von den Sensoreinstellungen unabhängig und garantiert keine unterbrechungsfreie "
+"Hintergrundaufzeichnung."
+
+#: Garmin_Integration.rst:291
+msgid ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminEmptyDE.jpg\" "
+"alt=\"SocialAndroidGarminEmptyDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminSelectDE.jpg\" "
+"alt=\"SocialAndroidGarminSelectDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminPairDE.jpg\" "
+"alt=\"SocialAndroidGarminPairDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminPairCompanionDE.jpg\" "
+"alt=\"SocialAndroidGarminPairCompanionDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminCompanionDE.jpg\" "
+"alt=\"SocialAndroidGarminCompanionDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminPairedDE.jpg\" "
+"alt=\"SocialAndroidGarminPairedDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminEmptyDE.jpg\" "
+"alt=\"SocialAndroidGarminEmptyDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminSelectDE.jpg\" "
+"alt=\"SocialAndroidGarminSelectDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminPairDE.jpg\" "
+"alt=\"SocialAndroidGarminPairDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminPairCompanionDE.jpg\" "
+"alt=\"SocialAndroidGarminPairCompanionDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminCompanionDE.jpg\" "
+"alt=\"SocialAndroidGarminCompanionDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminPairedDE.jpg\" "
+"alt=\"SocialAndroidGarminPairedDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+
+#: Garmin_Integration.rst:303
+msgid ""
+"After pairing, JTrack Social configures the Garmin device according to the study settings defined"
+" in JDash."
+msgstr ""
+"Nach der Kopplung konfiguriert JTrack Social das Garmin-Gerät anhand der in JDash definierten "
+"Studieneinstellungen."
+
+#: Garmin_Integration.rst:305
+msgid "This includes:"
+msgstr "Dazu gehören:"
+
+#: Garmin_Integration.rst:307
+msgid "Enabled sensors"
+msgstr "Aktivierte Sensoren"
+
+#: Garmin_Integration.rst:308
+msgid "Sampling intervals"
+msgstr "Abtastintervalle"
+
+#: Garmin_Integration.rst:309
+msgid "Supported collection settings"
+msgstr "Unterstützte Erfassungseinstellungen"
+
+#: Garmin_Integration.rst:311
+msgid "The configuration process may take several seconds."
+msgstr "Die Konfiguration kann einige Sekunden dauern."
+
+#: Garmin_Integration.rst:313
+msgid ""
+"In the device list, select the **+** beside the study watch and wait while **Connecting** is "
+"shown. If it is not listed, use **Start scan** and the on-screen pairing-mode help before trying "
+"again."
+msgstr ""
+"Wählen Sie in der Geräteliste das **+** neben der Studienuhr und warten Sie, während **Verbindung"
+" wird hergestellt…** angezeigt wird. Wird die Uhr nicht aufgeführt, verwenden Sie **Scan "
+"starten** und die Hilfe **Gerät nicht sichtbar? Kopplungsmodus aktivieren**, bevor Sie es erneut "
+"versuchen."
+
+#: Garmin_Integration.rst:320
+msgid "Configure the Watch"
+msgstr "Die Uhr konfigurieren"
+
+#: Garmin_Integration.rst:322
+msgid ""
+"When starting a Garmin watch for the first time information about the user is being asked by the "
+"watch (age, gender, weight, height, etc.). This is required by Garmin for internal Watch "
+"algorithms to function properly. Occasionally, e.g. if a watch has not been set-up by a "
+"participant, an additional configuration of user settings on the watch is needed. Therefore a "
+"configuration dialogue appears that asks for relevant information after a successful pairing. "
+"These get passed straight to the watch."
+msgstr ""
+"Beim ersten Start fragt eine Garmin-Uhr Angaben wie Alter, Geschlecht, Gewicht und Größe ab. "
+"Garmin benötigt diese für die internen Uhrenalgorithmen. Wurde eine Uhr noch nicht von "
+"Teilnehmenden eingerichtet, ist gelegentlich eine zusätzliche Profilkonfiguration erforderlich. "
+"Nach erfolgreicher Kopplung erscheint daher ein Dialog für die relevanten Angaben. Diese werden "
+"direkt an die Uhr weitergegeben."
+
+#: Garmin_Integration.rst:327
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardConfigAfterPairing.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminConfig.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardConfigAfterPairing.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminConfig.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+
+#: Garmin_Integration.rst:345
+msgid ""
+"Enter the requested birth year, height, weight, and biological sex, and review the date format, "
+"time format, and units. On iOS, use **Save to device** to apply the profile. The example values "
+"in the screenshot are not recommended settings."
+msgstr ""
+"Geben Sie Geburtsjahr, Größe, Gewicht und biologisches Geschlecht ein und prüfen Sie "
+"Datumsformat, Zeitformat und Einheiten. Unter iOS übernimmt **Auf Gerät speichern** das Profil. "
+"Die Beispielwerte im Screenshot sind keine empfohlenen Einstellungen."
+
+#: Garmin_Integration.rst:349
+msgid ""
+"On Android, the profile uses **age** rather than a birth date. Review height, weight, sex, "
+"dominant hand, date and time formats, and units, then choose **Save to Garmin watch** and wait "
+"for synchronization."
+msgstr ""
+"Unter Android wird im Profil das **Alter** statt eines Geburtsdatums verwendet. Prüfen Sie Größe,"
+" Gewicht, Geschlecht, dominante Hand, Datums- und Zeitformat sowie das Einheitensystem. Wählen "
+"Sie anschließend **Auf Garmin-Uhr speichern** und warten Sie die Synchronisierung ab."
+
+#: Garmin_Integration.rst:353
+msgid ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminCOnfig2DE.jpg\" "
+"alt=\"SocialAndroidGarminCOnfig2DE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminConfigApplyDE.jpg\" "
+"alt=\"SocialAndroidGarminConfigApplyDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminCOnfig2DE.jpg\" "
+"alt=\"SocialAndroidGarminCOnfig2DE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminConfigApplyDE.jpg\" "
+"alt=\"SocialAndroidGarminConfigApplyDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+
+#: Garmin_Integration.rst:360
+msgid ""
+"These profile values are passed to the watch so Garmin's internal algorithms can operate "
+"correctly. JTrack does not use them as research measurements or upload them as participant sensor"
+" records."
+msgstr ""
+"Diese Profilwerte werden an die Uhr übergeben, damit Garmins interne Algorithmen korrekt "
+"arbeiten. JTrack verwendet sie nicht als Forschungsmesswerte und lädt sie nicht als Teilnehmer-"
+"Sensordatensätze hoch."
+
+#: Garmin_Integration.rst:365
+msgid "Garmin Dashboard"
+msgstr "Garmin Dashboard"
+
+#: Garmin_Integration.rst:367
+msgid "The Garmin Dashboard is accessible from the main menu:"
+msgstr "Das Garmin Dashboard ist über das Hauptmenü erreichbar:"
+
+#: Garmin_Integration.rst:369
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminStart.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminStart.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminStart.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminStart.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+
+#: Garmin_Integration.rst:385
+msgid "It provides an overview of:"
+msgstr "Es bietet eine Übersicht über:"
+
+#: Garmin_Integration.rst:387
+msgid "Paired devices"
+msgstr "Gekoppelte Geräte"
+
+#: Garmin_Integration.rst:388
+msgid "Battery level"
+msgstr "Akkustand"
+
+#: Garmin_Integration.rst:389
+msgid "Connection state"
+msgstr "Verbindungsstatus"
+
+#: Garmin_Integration.rst:390
+msgid "Last synchronization"
+msgstr "Letzte Synchronisierung"
+
+#: Garmin_Integration.rst:391
+msgid "Local wearable data status"
+msgstr "Status lokaler Wearable-Daten"
+
+#: Garmin_Integration.rst:392
+msgid "Synchronization and upload progress"
+msgstr "Fortschritt von Synchronisierung und Upload"
+
+#: Garmin_Integration.rst:394
+msgid ""
+"Compare the **Synchronized** and **Sent** timestamps: retrieving data from the watch and "
+"uploading it to the server are separate steps. **New data available** can appear even after a "
+"synchronization has completed."
+msgstr ""
+"Vergleichen Sie **Synchronisiert** und **Gesendet**: Uhrendaten abrufen und an den Server senden "
+"sind getrennte Schritte. **Neue Daten verfügbar** kann auch nach abgeschlossener Synchronisierung"
+" erscheinen."
+
+#: Garmin_Integration.rst:398
+msgid ""
+"**No new data** describes the current pending-data state; it does not mean that the watch has "
+"never collected data. Use **Device configuration** to review the watch profile. **Sync all "
+"devices** retrieves wearable recordings; **Send all data** uploads locally stored wearable data. "
+"These are separate steps from the Bluetooth connection state."
+msgstr ""
+"**Keine neuen Daten** beschreibt den aktuellen Stand ausstehender Daten und bedeutet nicht, dass "
+"die Uhr noch nie Daten erfasst hat. Unter **Gerätekonfiguration** prüfen Sie das Uhrenprofil. "
+"**Alle Geräte synchronisieren** ruft Wearable-Aufzeichnungen ab; **Alle Daten senden** lädt lokal"
+" gespeicherte Wearable-Daten hoch. Diese Schritte sind vom Bluetooth-Verbindungsstatus getrennt."
+
+#: Garmin_Integration.rst:404
+msgid "The dashboard also provides manual synchronization and device management functionality."
+msgstr "Das Dashboard bietet außerdem manuelle Synchronisierung und Geräteverwaltung."
+
+#: Garmin_Integration.rst:406
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardConnected.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminOverview.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardConnected.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminOverview.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+
+#: Garmin_Integration.rst:424
+msgid ""
+"On Android, the main-screen Garmin card distinguishes an ongoing watch synchronization from a "
+"completed connection state. Check the last synchronization time separately from the server "
+"upload."
+msgstr ""
+"Unter Android unterscheidet die Garmin-Karte auf der Hauptseite zwischen einer laufenden "
+"Uhrensynchronisierung und dem Verbindungsstatus nach Abschluss. Prüfen Sie den Zeitpunkt der "
+"letzten Synchronisierung getrennt vom Server-Upload."
+
+#: Garmin_Integration.rst:428
+msgid ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidMainGarminSyncDE.jpg\" "
+"alt=\"SocialAndroidMainGarminSyncDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidMainGarminDoneDE.jpg\" "
+"alt=\"SocialAndroidMainGarminDoneDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidMainGarminSyncDE.jpg\" "
+"alt=\"SocialAndroidMainGarminSyncDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidMainGarminDoneDE.jpg\" "
+"alt=\"SocialAndroidMainGarminDoneDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+
+#: Garmin_Integration.rst:436
+msgid "Pair / Unpair Devices"
+msgstr "Geräte koppeln / entkoppeln"
+
+#: Garmin_Integration.rst:438
+msgid ""
+"Participants can pair or unpair Garmin devices directly inside the Garmin Dashboard. Pairing "
+"works in the same way as explained in :ref:`garmin-pair`."
+msgstr ""
+"Teilnehmende können Garmin-Geräte direkt im Garmin Dashboard koppeln oder entkoppeln. Die "
+"Kopplung funktioniert wie unter :ref:`garmin-pair` beschrieben."
+
+#: Garmin_Integration.rst:441
+msgid ""
+"Unpairing disables future JTrack collection from that watch and removes the app-side device "
+"association and watch-side study configuration."
+msgstr ""
+"Das Entkoppeln beendet die künftige JTrack-Erfassung dieser Uhr und entfernt die Gerätezuordnung "
+"in der App sowie die Studienkonfiguration auf der Uhr."
+
+#: Garmin_Integration.rst:443
+msgid ""
+"Before unpairing, use the available synchronization controls to retrieve and upload pending "
+"records. Unpairing removes:"
+msgstr ""
+"Rufen Sie vor dem Entkoppeln mit den verfügbaren Synchronisierungsfunktionen ausstehende Daten ab"
+" und laden Sie sie hoch. Das Entkoppeln entfernt:"
+
+#: Garmin_Integration.rst:445
+msgid "Device association"
+msgstr "Gerätezuordnung"
+
+#: Garmin_Integration.rst:446
+msgid "Active synchronization"
+msgstr "Aktive Synchronisierung"
+
+#: Garmin_Integration.rst:447
+msgid "Watch-side study configuration"
+msgstr "Studienkonfiguration auf der Uhr"
+
+#: Garmin_Integration.rst:451
+msgid "Unpairing a device stops future wearable data collection for the study."
+msgstr "Das Entkoppeln beendet die künftige Erhebung von Wearable-Daten für die Studie."
+
+#: Garmin_Integration.rst:453
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminUnpair.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Unpair</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardUnconnected.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Status after unpair</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminUnpair.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Entkoppeln</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardUnconnected.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Status nach dem Entkoppeln</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+
+#: Garmin_Integration.rst:470
+msgid ""
+"The app cannot override iOS Bluetooth settings. To remove the system-level Bluetooth association,"
+" open ``Settings -> Bluetooth`` on the iPhone and remove the Garmin watch manually."
+msgstr ""
+"Die App kann iOS-Bluetooth-Einstellungen nicht überschreiben. Zum Entfernen der systemweiten "
+"Bluetooth-Verknüpfung öffnen Sie auf dem iPhone ``Einstellungen -> Bluetooth`` und entfernen Sie "
+"die Garmin-Uhr manuell."
+
+#: Garmin_Integration.rst:474
+msgid ""
+"On Android, **Remove watch** removes the watch from JTrack, disables Garmin logging, and removes "
+"this app's companion association. The watch may remain paired in Android or Garmin system "
+"settings."
+msgstr ""
+"Unter Android entfernt **Uhr entfernen** die Uhr aus JTrack, deaktiviert das Garmin-Logging und "
+"löscht die Begleitgerätezuordnung dieser App. Die Uhr kann in den Android- oder Garmin-"
+"Systemeinstellungen weiterhin gekoppelt bleiben."
+
+#: Garmin_Integration.rst:478
+msgid ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminUnpairDE.jpg\" "
+"alt=\"SocialAndroidGarminUnpairDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminUnpairDE.jpg\" "
+"alt=\"SocialAndroidGarminUnpairDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+
+#: Garmin_Integration.rst:485
+msgid "Sync to Phone"
+msgstr "Mit dem Smartphone synchronisieren"
+
+#: Garmin_Integration.rst:487
+msgid ""
+"Wearable data is first synchronized locally from the Garmin watch to the participant phone and "
+"then ingested from FIT into Core Data."
+msgstr ""
+"Wearable-Daten werden zunächst lokal von der Garmin-Uhr zum Smartphone synchronisiert und "
+"anschließend aus FIT in Core Data übernommen."
+
+#: Garmin_Integration.rst:489
+msgid "Synchronization can occur:"
+msgstr "Die Synchronisierung kann erfolgen:"
+
+#: Garmin_Integration.rst:491
+msgid "Automatically in the background"
+msgstr "Automatisch im Hintergrund"
+
+#: Garmin_Integration.rst:492
+msgid "Whenever the app becomes active"
+msgstr "Sobald die App aktiv wird"
+
+#: Garmin_Integration.rst:493
+msgid "Manually using ``Sync to Phone``"
+msgstr "Manuell mit **Alle Geräte synchronisieren**"
+
+#: Garmin_Integration.rst:495
+msgid ""
+"The synchronization process downloads new recordings, processes both custom-logging and wellness "
+"FIT files, downsamples configured signals, and inserts the resulting records in batches. iOS may "
+"limit background execution time; JTrack therefore also retries this work in the foreground."
+msgstr ""
+"Dabei werden neue Aufnahmen heruntergeladen, Custom-Logging- und Wellness-FIT-Dateien "
+"verarbeitet, konfigurierte Signale heruntergerechnet und die Datensätze stapelweise eingefügt. "
+"iOS kann die Hintergrundlaufzeit begrenzen; JTrack versucht die Verarbeitung daher auch im "
+"Vordergrund erneut."
+
+#: Garmin_Integration.rst:498
+msgid ""
+"On iOS, the synchronization popup shows percentage progress and explains that firmware transfers "
+"or larger Garmin recordings may take a few minutes. Keep the watch nearby and let the operation "
+"finish before checking the timestamps."
+msgstr ""
+"Unter iOS zeigt das Fenster **Synchronisieren** den Fortschritt in Prozent und erläutert, dass "
+"Firmware-Übertragungen oder größere Garmin-Datenmengen einige Minuten dauern können. Lassen Sie "
+"die Uhr in der Nähe und warten Sie den Abschluss ab, bevor Sie die Zeitstempel prüfen."
+
+#: Garmin_Integration.rst:504
+msgid "Synchronization popup showing progress and an explanation of firmware or larger Garmin transfers"
+msgstr ""
+"Synchronisierungsfenster mit Fortschritt und Hinweis auf Firmware-Übertragungen oder größere "
+"Garmin-Datenmengen"
+
+#: Garmin_Integration.rst:518
+msgid "Send to Server"
+msgstr "An den Server senden"
+
+#: Garmin_Integration.rst:520
+msgid ""
+"After synchronization and local FIT ingestion, Garmin records are sent sequentially by sensor to "
+"the study server."
+msgstr ""
+"Nach Synchronisierung und lokaler FIT-Verarbeitung werden Garmin-Datensätze nacheinander nach "
+"Sensor an den Studienserver gesendet."
+
+#: Garmin_Integration.rst:522
+msgid "Uploads occur automatically when all of these conditions are met:"
+msgstr "Uploads erfolgen automatisch, wenn alle Bedingungen erfüllt sind:"
+
+#: Garmin_Integration.rst:524
+msgid "Wi-Fi is connected"
+msgstr "WLAN ist verbunden"
+
+#: Garmin_Integration.rst:525
+msgid "Internet access is available"
+msgstr "Internetzugang ist verfügbar"
+
+#: Garmin_Integration.rst:526
+msgid "The server is reachable"
+msgstr "Der Server ist erreichbar"
+
+#: Garmin_Integration.rst:527
+msgid "Background processing is permitted"
+msgstr "Hintergrundverarbeitung ist erlaubt"
+
+#: Garmin_Integration.rst:529
+msgid ""
+"Wearable transfer is Wi-Fi-only. Participants and administrators may also trigger synchronization"
+" and upload from the Garmin Dashboard. General manual phone-data synchronization does not "
+"duplicate Garmin transfer because the wearable dashboard owns this workflow."
+msgstr ""
+"Wearable-Übertragungen erfolgen nur über WLAN. Teilnehmende und Administration können "
+"Synchronisierung und Upload auch im Garmin Dashboard starten. Die allgemeine manuelle Smartphone-"
+"Datensynchronisierung dupliziert Garmin-Übertragungen nicht, da dieser Ablauf vom Wearable-"
+"Dashboard verwaltet wird."
+
+#: Garmin_Integration.rst:533
+msgid ""
+"When the study duration has ended, JTrack stops starting new Garmin collection and does not fetch"
+" additional wearable data during the 48-hour final SensorKit waiting period. The final verified "
+"study-leave workflow handles data that was already stored locally."
+msgstr ""
+"Nach Ende der Studiendauer startet JTrack keine neue Garmin-Erfassung und ruft während der "
+"abschließenden 48-stündigen SensorKit-Wartezeit keine zusätzlichen Wearable-Daten ab. Bereits "
+"lokal gespeicherte Daten werden beim abschließend geprüften Studienaustritt behandelt."
+
+#: Garmin_Integration.rst:544
+msgid "Firmware Update"
+msgstr "Firmware aktualisieren"
+
+#: Garmin_Integration.rst:546
+msgid ""
+"The Garmin Dashboard can detect and perform firmware updates made available through Garmin device"
+" services."
+msgstr ""
+"Das Garmin Dashboard kann über Garmin-Gerätedienste verfügbare Firmware-Updates erkennen und "
+"durchführen."
+
+#: Garmin_Integration.rst:548
+msgid ""
+"Participants may be prompted to update the watch firmware. Study staff should schedule updates so"
+" they do not interrupt an active measurement or synchronization."
+msgstr ""
+"Teilnehmende können zur Aktualisierung der Uhrenfirmware aufgefordert werden. Das Studienpersonal"
+" sollte Updates so planen, dass sie keine aktive Messung oder Synchronisierung unterbrechen."
+
+#: Garmin_Integration.rst:550
+msgid ""
+"The iOS **Garmin Update available** prompt offers **Perform now** or **Remind me later** and asks"
+" you to keep the watch nearby with more than **50% battery**. Charge it first if necessary. The "
+"transfer screen shows the watch, version information, percentage progress, and estimated "
+"remaining time. Treat the displayed versions as an example; confirm the device's reported "
+"firmware after completion rather than inferring success from a progress bar."
+msgstr ""
+"Die iOS-Abfrage **Garmin Update verfügbar** bietet **Jetzt durchführen** oder **Später erinnern**"
+" und fordert dazu auf, die Uhr mit mehr als **50 % Akkuladung** in der Nähe zu lassen. Laden Sie "
+"sie bei Bedarf zuerst auf. Der Übertragungsbildschirm zeigt die Uhr, Versionsinformationen, den "
+"Fortschritt in Prozent und eine geschätzte Restzeit. Die angezeigten Versionen sind Beispiele; "
+"prüfen Sie nach Abschluss die vom Gerät gemeldete Firmware, statt den Erfolg allein aus einem "
+"Fortschrittsbalken abzuleiten."
+
+#: Garmin_Integration.rst:559
+msgid "Garmin firmware update prompt with battery guidance, Perform now, and Remind me later"
+msgstr "Garmin-Firmware-Abfrage mit Akkuhinweis, Jetzt durchführen und Später erinnern"
+
+#: Garmin_Integration.rst:567
+msgid "Firmware updates are handled through Garmin device services and may require several minutes."
+msgstr "Firmware-Updates erfolgen über Garmin-Gerätedienste und können mehrere Minuten dauern."
+
+#: Garmin_Integration.rst:575
+msgid ""
+"Paired Garmin dashboard displaying firmware version, battery level, and synchronization and sent "
+"timestamps"
+msgstr ""
+"Dashboard der gekoppelten Garmin-Uhr mit Firmware-Version, Akkuladung und Zeitstempeln für "
+"Synchronisiert und Gesendet"
+
+#: Garmin_Integration.rst:581
+msgid ""
+"On Android, the firmware prompt lists available updates. **Queue update** schedules the download;"
+" the next Garmin synchronization needs internet access to complete correctly."
+msgstr ""
+"Unter Android listet die Firmware-Abfrage verfügbare Updates auf. **Update vormerken** plant den "
+"Download ein; für den korrekten Abschluss benötigt die nächste Garmin-Synchronisierung "
+"Internetzugang."
+
+#: Garmin_Integration.rst:585
+msgid ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminFirmwareDE.jpg\" "
+"alt=\"SocialAndroidGarminFirmwareDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidGarminFirmwareDE.jpg\" "
+"alt=\"SocialAndroidGarminFirmwareDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+
+#: Garmin_Integration.rst:597
+msgid "Features for Study Administrators"
+msgstr "Funktionen für die Studienadministration"
+
+#: Garmin_Integration.rst:599
+msgid ""
+"On iOS, open **Administration → Garmin Debug** for the protected diagnostics. Some **Advanced** "
+"and **Console** controls remain in English even when the app language is German; use their "
+"displayed labels. These tools are for study staff, not routine participant actions."
+msgstr ""
+"Öffnen Sie unter iOS **Administration → Garmin Debug** für geschützte Diagnosen. Einige "
+"Funktionen unter **Advanced** und **Console** bleiben auch in der deutschen App englisch. "
+"Verwenden Sie die angezeigten Bezeichnungen. Diese Werkzeuge sind für Studienpersonal, nicht für "
+"reguläre Teilnehmeraktionen gedacht."
+
+#: Garmin_Integration.rst:605
+msgid "Overwrite Watch Configuration"
+msgstr "Uhrenkonfiguration überschreiben"
+
+# | msgid "" "Administrators can overwrite the active Garmin watch configuration directly from the app
+# | via " "``Settings -> Garmin Dashboard -> Config``."
+#: Garmin_Integration.rst:607
+msgid ""
+"Administrators can overwrite the active Garmin watch configuration directly from the app via the "
+"``Config`` tab in the Garmin administration dashboard. The device card also offers **Device "
+"configuration**."
+msgstr ""
+"Die Administration kann die aktive Uhrenkonfiguration im Reiter ``Config`` des Garmin-"
+"Administrationsdashboards ändern. Die Gerätekarte bietet außerdem **Gerätekonfiguration**."
+
+#: Garmin_Integration.rst:610
+msgid ""
+"This allows updated user settings (age, gender, weight, height, etc.) for improved accuracy of "
+"Garmin measurements."
+msgstr ""
+"Dadurch können Nutzerangaben wie Alter, Geschlecht, Gewicht und Größe für genauere Garmin-"
+"Messwerte aktualisiert werden."
+
+#: Garmin_Integration.rst:612
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardConfig.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminConfig.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardConfig.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminConfig.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+
+#: Garmin_Integration.rst:630
+msgid "It may take some time for these changes to be properly applied to the Garmin watch."
+msgstr "Es kann etwas dauern, bis diese Änderungen auf der Garmin-Uhr vollständig übernommen sind."
+
+#: Garmin_Integration.rst:638
+msgid "Status Messages and Counters"
+msgstr "Statusmeldungen und Zähler"
+
+#: Garmin_Integration.rst:640
+msgid ""
+"Open **Messages** on the Garmin dashboard to inspect connection errors and the last completed "
+"synchronization and data send. Read each timestamp separately: a connection error can coexist "
+"with a successful earlier transfer. Sensor counters accumulate **since counting began**; they do "
+"not represent the current number of records stored on the phone or the number still awaiting "
+"upload."
+msgstr ""
+"Öffnen Sie **Meldungen** im Garmin Dashboard, um Verbindungsfehler sowie die letzten "
+"abgeschlossenen Synchronisierungen und Sendevorgänge zu prüfen. Lesen Sie die Zeitstempel "
+"getrennt: Ein Verbindungsfehler kann neben einer früher erfolgreichen Übertragung stehen. "
+"Sensorzähler summieren **seit Beginn der Zählung**. Sie zeigen weder den aktuellen Smartphone-"
+"Speicherbestand noch die Zahl noch ausstehender Datensätze."
+
+#: Garmin_Integration.rst:648
+msgid ""
+"Garmin messages showing connection error, completed transfers, timestamps, and cumulative sensor "
+"counters"
+msgstr ""
+"Garmin-Meldungen mit Verbindungsfehler, abgeschlossenen Übertragungen, Zeitstempeln und "
+"kumulativen Sensorzählern"
+
+#: Garmin_Integration.rst:656
+msgid "Stored Sleep History"
+msgstr "Gespeicherter Schlafverlauf"
+
+#: Garmin_Integration.rst:658
+msgid ""
+"The **Sleep** tab shows locally stored sleep history, including data already sent, limited to "
+"enrollment through study end. **Refresh sleep data** reads the local database; it does not fetch "
+"new data from the watch. Switch between week, day, and eight-hour views and tap a night for "
+"details. Nights are assigned to their start date. Missing data remain blank and incomplete sleep "
+"phases grey; neither should be treated as proof that no sleep occurred."
+msgstr ""
+"Der Reiter **Schlaf** zeigt lokal gespeicherten Schlafverlauf einschließlich bereits gesendeter "
+"Daten, begrenzt auf Beitritt bis Studienende. **Schlafdaten aktualisieren** liest nur die lokale "
+"Datenbank und ruft nichts neu von der Uhr ab. Wechseln Sie zwischen **Woche**, **Tag** und **8 "
+"Stunden** und tippen Sie eine Nacht für Details an. Nächte erscheinen am Startdatum. Fehlende "
+"Daten bleiben leer und unvollständige Schlafphasen grau; beides beweist nicht, dass kein Schlaf "
+"stattgefunden hat."
+
+#: Garmin_Integration.rst:667
+msgid "Garmin sleep history with week/day/eight-hour views, nightly details, and sleep stages"
+msgstr "Garmin-Schlafverlauf mit Wochen-/Tages-/Achtstundenansicht, Nachtdetails und Schlafphasen"
+
+#: Garmin_Integration.rst:672
+msgid ""
+"Android provides **Garmin Settings** for sensor switches and sampling frequencies, **Garmin "
+"Live** for current values, and **Garmin Sleep Debug** for inspecting already synchronized sleep "
+"files from the last eight days. Sleep-debug results are not saved in JTrack or uploaded. Sensor "
+"names and some diagnostic controls remain in English in the German app."
+msgstr ""
+"Android bietet **Garmin Settings** für Sensorschalter und Abtastintervalle, **Garmin Live** für "
+"aktuelle Werte und **Garmin-Schlafdebug** zum Prüfen bereits synchronisierter Schlafdateien der "
+"letzten acht Tage. Die Ergebnisse des Schlafdebugs werden weder in JTrack gespeichert noch "
+"hochgeladen. Sensornamen und einige Diagnose-Bedienelemente bleiben in der deutschen App "
+"englisch."
+
+#: Garmin_Integration.rst:676
+msgid ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings1.jpg\" "
+"alt=\"SocialAndroidAdminGarminSettings1\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings2.jpg\" "
+"alt=\"SocialAndroidAdminGarminSettings2\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings3.jpg\" "
+"alt=\"SocialAndroidAdminGarminSettings3\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminLiveDE.jpg\" "
+"alt=\"SocialAndroidAdminGarminLiveDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSleepDE.jpg\" "
+"alt=\"SocialAndroidAdminGarminSleepDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
+"start;margin:20px 0\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings1.jpg\" "
+"alt=\"SocialAndroidAdminGarminSettings1\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings2.jpg\" "
+"alt=\"SocialAndroidAdminGarminSettings2\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings3.jpg\" "
+"alt=\"SocialAndroidAdminGarminSettings3\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminLiveDE.jpg\" "
+"alt=\"SocialAndroidAdminGarminLiveDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"   <img src=\"_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSleepDE.jpg\" "
+"alt=\"SocialAndroidAdminGarminSleepDE\" style=\"width:280px;max-width:100%;height:auto;border-"
+"radius:12px\">\n"
+"</div>"
+
+#: Garmin_Integration.rst:687
+msgid "Advanced SDK Status"
+msgstr "Erweiterter SDK-Status"
+
+#: Garmin_Integration.rst:689
+msgid ""
+"The Garmin Dashboard includes advanced SDK status information for debugging and monitoring via "
+"the ``Advanced`` tab. These controls are available independently of the normal participant "
+"workflow."
+msgstr ""
+"Das Garmin Dashboard bietet auf dem Reiter ``Advanced`` erweiterte SDK-Statusinformationen für "
+"Diagnose und Überwachung. Diese Funktionen sind unabhängig vom normalen Teilnahmeablauf "
+"verfügbar."
+
+#: Garmin_Integration.rst:691
+msgid "Available information includes:"
+msgstr "Verfügbare Informationen sind:"
+
+#: Garmin_Integration.rst:693
+msgid "SDK initialization state"
+msgstr "SDK-Initialisierungsstatus"
+
+#: Garmin_Integration.rst:694
+msgid "Bluetooth connection state"
+msgstr "Bluetooth-Verbindungsstatus"
+
+#: Garmin_Integration.rst:695
+msgid "Device readiness"
+msgstr "Gerätebereitschaft"
+
+#: Garmin_Integration.rst:696
+msgid "FIT ingestion and local-data state"
+msgstr "FIT-Verarbeitung und lokaler Datenstatus"
+
+#: Garmin_Integration.rst:697
+msgid "Effective study configuration"
+msgstr "Wirksame Studienkonfiguration"
+
+#: Garmin_Integration.rst:699
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardAdvanced.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminAdvanced.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardAdvanced.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminAdvanced.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+
+#: Garmin_Integration.rst:718
+msgid "Console Logging for Debugging"
+msgstr "Konsolenprotokolle zur Fehleranalyse"
+
+#: Garmin_Integration.rst:720
+msgid ""
+"Garmin SDK and JTrack processing messages can be inspected through the ``Console`` tab. Logging "
+"covers the watch-to-phone, FIT-processing, and upload stages so administrators can distinguish "
+"connection problems from ingestion or server-transfer problems."
+msgstr ""
+"Auf dem Reiter ``Console`` können Garmin-SDK- und JTrack-Verarbeitungsmeldungen geprüft werden. "
+"Die Protokolle decken Uhr-Smartphone-Übertragung, FIT-Verarbeitung und Upload ab. So lassen sich "
+"Verbindungsprobleme von Verarbeitungs- oder Serverübertragungsproblemen unterscheiden."
+
+#: Garmin_Integration.rst:722
+msgid ""
+"The console separates **Trigger Sync (download new FIT)**, FIT inspection and summary, **Store "
+"last FIT → CoreData**, and **Send Garmin Data (All Sensors)**. Downloading a FIT file does not "
+"establish that it was processed or uploaded. Use **Copy Console** to share diagnostic text when "
+"requested by the study team."
+msgstr ""
+"Die Konsole trennt **Trigger Sync (download new FIT)**, FIT-Prüfung und Zusammenfassung, **Store "
+"last FIT → CoreData** sowie **Send Garmin Data (All Sensors)**. Ein heruntergeladenes FIT "
+"bestätigt noch keine Verarbeitung oder Übertragung. Mit **Copy Console** teilen Sie Diagnosetext "
+"auf Anfrage mit dem Studienteam."
+
+#: Garmin_Integration.rst:727
+msgid "Logs may include:"
+msgstr "Protokolle können enthalten:"
+
+#: Garmin_Integration.rst:729
+msgid "Pairing events"
+msgstr "Kopplungsereignisse"
+
+#: Garmin_Integration.rst:730
+msgid "Synchronization progress"
+msgstr "Synchronisierungsfortschritt"
+
+#: Garmin_Integration.rst:731
+msgid "Device communication"
+msgstr "Gerätekommunikation"
+
+#: Garmin_Integration.rst:732
+msgid "Sensor configuration"
+msgstr "Sensorkonfiguration"
+
+#: Garmin_Integration.rst:733
+msgid "Snippets of logged data"
+msgstr "Ausschnitte protokollierter Daten"
+
+#: Garmin_Integration.rst:734
+msgid "FIT-file processing and downsampling"
+msgstr "FIT-Dateiverarbeitung und Reduktion der Abtastrate"
+
+#: Garmin_Integration.rst:735
+msgid "Upload operations"
+msgstr "Upload-Vorgänge"
+
+#: Garmin_Integration.rst:739
+msgid ""
+"Beware that the possible actions here are only for debugging purposes and can temporarily "
+"interfere with the participant workflow."
+msgstr ""
+"Die hier verfügbaren Aktionen dienen ausschließlich der Diagnose und können den Teilnahmeablauf "
+"vorübergehend beeinträchtigen."
+
+#: Garmin_Integration.rst:741
+msgid ""
+"For phone-sensor debugging and the other protected iOS tools, see :ref:`Administrator Tools "
+"<social-admin-tools>`. For general connection and reporting checks, see :doc:`Troubleshooting "
+"<Troubleshooting>`."
+msgstr ""
+"Für die Smartphone-Sensordiagnose und weitere geschützte iOS-Werkzeuge siehe "
+":ref:`Administrationswerkzeuge <social-admin-tools>`. Allgemeine Verbindungs- und Meldeprüfungen "
+"finden Sie unter :doc:`Fehlerbehebung <Troubleshooting>`."
+
+#: Garmin_Integration.rst:743
+msgid ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardConsole1.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminConsole.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+msgstr ""
+"<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
+"margin-bottom:20px;\">\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/GarminDashboardConsole1.png\" style=\"width:280px; border-"
+"radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>iOS</strong></div>\n"
+"   </div>\n"
+"\n"
+"   <div style=\"text-align:center;\">\n"
+"      <img src=\"_static/AndroidGarminConsole.png\" style=\"width:280px; border-radius:12px;\">\n"
+"      <div style=\"margin-top:8px;\"><strong>Android</strong></div>\n"
+"   </div>\n"
+"\n"
+"</div>"
+
+#~ msgid "Enter the requested birth year, height, weight, and biological sex, and review"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "the date format, time format, and units. On "
+#~ "iOS, use **Save to device** to apply the "
+#~ "profile. The example values in the screenshot are"
+#~ " not recommended settings."
+#~ msgstr ""
+

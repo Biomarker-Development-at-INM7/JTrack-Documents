@@ -1,0 +1,501 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-11-23 12:39+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: What_is_JTrack.rst:3
+msgid "What is JTrack?"
+msgstr "Was ist JTrack?"
+
+#: What_is_JTrack.rst:5
+msgid "A Collaborative Tool for Passive Monitoring and Ecological Momentary Assessments"
+msgstr "Ein gemeinsames Werkzeug für passives Monitoring und Ecological Momentary Assessments"
+
+#: What_is_JTrack.rst:8
+msgid "Scope of Application"
+msgstr "Anwendungsbereich"
+
+#: What_is_JTrack.rst:10
+msgid ""
+"The JTrack platform consists of the :doc:`JDash web dashboard <JTrack_Dashboard>`, the "
+":doc:`JTrack EMA+ <EMA>` and :doc:`JTrack Social <Social>` mobile applications, and server "
+"infrastructure for central study data collection."
+msgstr ""
+"Die JTrack-Plattform besteht aus dem :doc:`JDash-Web-Dashboard <JTrack_Dashboard>`, den mobilen "
+"Apps :doc:`JTrack EMA+ <EMA>` und :doc:`JTrack Social <Social>` sowie einer Serverinfrastruktur "
+"zur zentralen Erfassung von Studiendaten."
+
+#: What_is_JTrack.rst:12
+msgid ""
+"The platform was developed to gather study-specific digital phenotyping information, including "
+":ref:`sensor data <sensor-data>` and participants' :ref:`self-reports <ema-data>` about events or"
+" activities in daily life."
+msgstr ""
+"Die Plattform wurde entwickelt, um studienspezifische Informationen zum digitalen Phänotyp zu "
+"erheben, darunter :ref:`Sensordaten <sensor-data>` und :ref:`Selbstauskünfte <ema-data>` zu "
+"Ereignissen oder Aktivitäten im Alltag."
+
+#: What_is_JTrack.rst:14
+msgid ""
+"JTrack was designed as an open-source collaboration tool to enable clinical and behavioral "
+"researchers to collect their own digital phenotyping data from study populations."
+msgstr ""
+"JTrack wurde als offenes Kooperationswerkzeug konzipiert, mit dem klinische und "
+"verhaltenswissenschaftliche Forschende eigene Daten zum digitalen Phänotyp in Studienpopulationen"
+" erheben können."
+
+#: What_is_JTrack.rst:16
+msgid ""
+"The :doc:`JTrack Social <Social>` application collects study-configured sensor data from "
+"smartphones and supported wearables, together with supported smartphone-usage summaries. "
+"Available modules and platform APIs differ between Android and iOS, but both apps use the same "
+"study-centered workflow and common JTrack data model."
+msgstr ""
+"Die App :doc:`JTrack Social <Social>` erfasst studienspezifische Sensordaten von Smartphones und "
+"unterstützten Wearables sowie unterstützte Zusammenfassungen der Smartphone-Nutzung. Module und "
+"Plattform-APIs unterscheiden sich zwischen Android und iOS. Beide Apps verwenden jedoch denselben"
+" studienzentrierten Ablauf und ein gemeinsames JTrack-Datenmodell."
+
+#: What_is_JTrack.rst:18
+msgid ""
+"Data minimization and privacy are central design goals. JTrack uses pseudonymous study, "
+"participant, and device identifiers, and location data can be transformed into a relative "
+"coordinate system before storage. The applicable consent form and study protocol define which "
+"data are collected and how they may be used."
+msgstr ""
+"Datenminimierung und Datenschutz sind zentrale Entwicklungsziele. JTrack verwendet pseudonyme "
+"Studien-, Teilnehmer- und Gerätekennungen. Standortdaten können vor der Speicherung in ein "
+"relatives Koordinatensystem umgewandelt werden. Die geltende Einwilligung und das "
+"Studienprotokoll legen fest, welche Daten erhoben werden und wie sie genutzt werden dürfen."
+
+#: What_is_JTrack.rst:20
+msgid "JTrack Social has two different modes that can be used selectively or in combination:"
+msgstr "JTrack Social bietet zwei Modi, die einzeln oder gemeinsam verwendet werden können:"
+
+#: What_is_JTrack.rst:22
+msgid ""
+"**Passive monitoring:** collects configured low-frequency or event-based data with minimal "
+"participant interaction."
+msgstr ""
+"**Passives Monitoring:** Erfasst konfigurierte niederfrequente oder ereignisbasierte Daten mit "
+"minimaler Interaktion der Teilnehmenden."
+
+#: What_is_JTrack.rst:23
+msgid ""
+"**Active Labeling:** records configured sensors during a defined task and associates the samples "
+"with that task label. Raw accelerometer and gyroscope data are supported only in this mode."
+msgstr ""
+"**Active Labeling:** Erfasst konfigurierte Sensoren während einer definierten Aufgabe und "
+"verknüpft die Messwerte mit der Aufgabenbezeichnung. Rohe Beschleunigungs- und Gyroskopdaten "
+"werden nur in diesem Modus unterstützt."
+
+#: What_is_JTrack.rst:25
+msgid ""
+"The :doc:`JTrack EMA+ <EMA>` application collects questionnaire data in longitudinal studies. "
+"Researchers can configure surveys, schedules, conditional questions, media, and reminder "
+"workflows in JDash; responses are transferred with pseudonymous study identifiers."
+msgstr ""
+"Die App :doc:`JTrack EMA+ <EMA>` erfasst Fragebogendaten in Längsschnittstudien. Forschende "
+"können Fragebögen, Zeitpläne, bedingte Fragen, Medien und Erinnerungen in JDash konfigurieren. "
+"Antworten werden mit pseudonymen Studienkennungen übertragen."
+
+#: What_is_JTrack.rst:27
+msgid ""
+"Additionally, both apps may collect \"derivative data\", which is gathered automatically for "
+"technical purposes — such as sending push notifications, logging errors, or maintaining smooth "
+"app performance. This data is not stored permanently and does not include any user-identifying "
+"information."
+msgstr ""
+"Zusätzlich können beide Apps automatisch technische „abgeleitete Daten“ erheben, etwa zum Senden "
+"von Push-Mitteilungen, Protokollieren von Fehlern oder für einen reibungslosen App-Betrieb. Diese"
+" Daten werden nicht dauerhaft gespeichert und enthalten keine Angaben zur Identifizierung von "
+"Nutzenden."
+
+#: What_is_JTrack.rst:29
+msgid ""
+"Both apps collect study data only after enrollment and after the participant grants the required "
+"permissions. Installing an app without joining a study does not start study data collection. Only"
+" modules configured for the enrolled study should be enabled."
+msgstr ""
+"Beide Apps erheben Studiendaten erst nach der Anmeldung und der Erteilung der erforderlichen "
+"Berechtigungen. Die Installation ohne Studienanmeldung startet keine Studiendatenerfassung. Es "
+"sollten nur die für die angemeldete Studie konfigurierten Module aktiviert werden."
+
+#: What_is_JTrack.rst:31
+msgid ""
+"For practical settings that improve data completeness, see :doc:`Compliance Optimization "
+"<Compliance_Optimization>`."
+msgstr ""
+"Praktische Einstellungen für vollständigere Daten finden Sie unter :doc:`Teilnahme und "
+"Datenvollständigkeit verbessern <Compliance_Optimization>`."
+
+#: What_is_JTrack.rst:36
+msgid "Sensor Data"
+msgstr "Sensordaten"
+
+#: What_is_JTrack.rst:38
+msgid ""
+"JTrack Social collects only the modules enabled in the enrolled study. The actual data depend on "
+"the operating system, device capabilities, granted permissions, and study configuration. "
+"Installing the app does not by itself activate every module."
+msgstr ""
+"JTrack Social erfasst nur die in der angemeldeten Studie aktivierten Module. Die tatsächlichen "
+"Daten hängen von Betriebssystem, Gerätefunktionen, erteilten Berechtigungen und "
+"Studienkonfiguration ab. Die Installation allein aktiviert nicht alle Module."
+
+#: What_is_JTrack.rst:43
+msgid "Depending on the study, JTrack Social can collect:"
+msgstr "Je nach Studie kann JTrack Social Folgendes erfassen:"
+
+#: What_is_JTrack.rst:45
+msgid "relative location and mobility information;"
+msgstr "relative Standort- und Mobilitätsinformationen;"
+
+#: What_is_JTrack.rst:46
+msgid "activity recognition and pedometer data;"
+msgstr "Aktivitätserkennung und Schrittzählerdaten;"
+
+#: What_is_JTrack.rst:47
+msgid "application usage and device lock/unlock summaries;"
+msgstr "Zusammenfassungen zur App-Nutzung und zum Sperren/Entsperren;"
+
+#: What_is_JTrack.rst:48
+msgid "high-frequency accelerometer and gyroscope data during Active Labeling;"
+msgstr "hochfrequente Beschleunigungs- und Gyroskopdaten während Active Labeling;"
+
+#: What_is_JTrack.rst:49
+msgid "study-configured audio recordings;"
+msgstr "studienspezifische Audioaufnahmen;"
+
+#: What_is_JTrack.rst:50
+msgid "read-only Apple Health measurements;"
+msgstr "Apple-Health-Messwerte mit reinem Lesezugriff;"
+
+#: What_is_JTrack.rst:51
+msgid "measurements from supported Garmin wearables; and"
+msgstr "Messwerte unterstützter Garmin-Wearables; und"
+
+#: What_is_JTrack.rst:52
+msgid ""
+"technical metadata such as app and operating-system versions, phone model, synchronization "
+"status, and effective sensor states."
+msgstr ""
+"technische Metadaten wie App- und Betriebssystemversion, Smartphone-Modell, "
+"Synchronisierungsstatus und wirksame Sensorzustände."
+
+#: What_is_JTrack.rst:55
+msgid ""
+"JTrack does not collect typed text, message content, or content viewed inside other applications."
+" Study data are associated with pseudonymous JTrack identifiers. When configured, location "
+"coordinates are transformed into a relative coordinate system on the device before stored."
+msgstr ""
+"JTrack erfasst keine eingegebenen Texte, Nachrichteninhalte oder in anderen Apps betrachteten "
+"Inhalte. Studiendaten werden pseudonymen JTrack-Kennungen zugeordnet. Falls konfiguriert, werden "
+"Standortkoordinaten vor der Speicherung auf dem Gerät in ein relatives Koordinatensystem "
+"umgewandelt."
+
+#: What_is_JTrack.rst:60
+msgid ""
+"See :ref:`What JTrack Social Records <social-sensors>` for descriptions of each module and the "
+":ref:`platform comparison <sensor-comparison>` for iOS and Android differences. Wearable signals "
+"and device limitations are documented separately under :doc:`Garmin Integration "
+"<Garmin_Integration>`."
+msgstr ""
+"Beschreibungen der Module finden Sie unter :ref:`Was JTrack Social erfasst <social-sensors>`, "
+"Unterschiede zwischen iOS und Android im :ref:`Plattformvergleich <sensor-comparison>`. Wearable-"
+"Signale und Geräteeinschränkungen sind unter :doc:`Garmin-Integration <Garmin_Integration>` "
+"dokumentiert."
+
+#: What_is_JTrack.rst:66
+msgid "Sample Data"
+msgstr "Beispieldaten"
+
+#: What_is_JTrack.rst:67
+msgid ""
+"*Curious about how this data would look like?* :ref:`Contact us <contact-us>` *to get a sample "
+"dataset.*"
+msgstr ""
+"*Möchten Sie wissen, wie diese Daten aussehen?* :ref:`Kontaktieren Sie uns <contact-us>`, *um "
+"einen Beispieldatensatz zu erhalten.*"
+
+#: What_is_JTrack.rst:69
+msgid "Technical record examples and export formats are available under :doc:`Data Storage <developers>`."
+msgstr ""
+"Technische Datensatzbeispiele und Exportformate finden Sie unter :doc:`Datenspeicherung "
+"<developers>`."
+
+#: What_is_JTrack.rst:74
+msgid "Ecological Momentary Assessments"
+msgstr "Ecological Momentary Assessments"
+
+#: What_is_JTrack.rst:76
+msgid ""
+"Information collected in each study is outlined in the written informed consent and study "
+"protocol. Such information may include:"
+msgstr ""
+"Welche Informationen in einer Studie erhoben werden, ist in der schriftlichen Einwilligung und im"
+" Studienprotokoll festgelegt. Dazu können gehören:"
+
+#: What_is_JTrack.rst:79
+msgid "3.1 User-Generated Survey Data"
+msgstr "3.1 Von Teilnehmenden eingegebene Fragebogendaten"
+
+#: What_is_JTrack.rst:81
+msgid ""
+"Information provided by participants when completing surveys is stored with pseudonymous study "
+"identifiers and handled according to the study protocol and consent materials."
+msgstr ""
+"Angaben aus Fragebögen werden mit pseudonymen Studienkennungen gespeichert und entsprechend "
+"Studienprotokoll und Einwilligung behandelt."
+
+#: What_is_JTrack.rst:83
+msgid ""
+"*Demographic and clinical data may be collected if specified by the study protocol. Access to "
+"this information is restricted to authorized study personnel only.*"
+msgstr ""
+"*Demografische und klinische Daten können erhoben werden, wenn dies im Studienprotokoll "
+"vorgesehen ist. Nur autorisiertes Studienpersonal erhält Zugriff.*"
+
+#: What_is_JTrack.rst:86
+msgid "3.2 Derivative Data"
+msgstr "3.2 Abgeleitete Daten"
+
+#: What_is_JTrack.rst:88
+msgid ""
+"Technical metadata such as app version, operating-system version, device model, effective sensor "
+"states, and diagnostic logs may be processed to operate the platform and troubleshoot study "
+"devices. Retention and access follow the applicable study and infrastructure policies."
+msgstr ""
+"Technische Metadaten wie App-Version, Betriebssystemversion, Gerätemodell, wirksame "
+"Sensorzustände und Diagnoseprotokolle können zum Betrieb der Plattform und zur Fehlerbehebung auf"
+" Studiengeräten verarbeitet werden. Aufbewahrung und Zugriff richten sich nach den geltenden "
+"Studien- und Infrastrukturrichtlinien."
+
+#: What_is_JTrack.rst:93
+msgid "Application Permissions"
+msgstr "App-Berechtigungen"
+
+#: What_is_JTrack.rst:95
+msgid ""
+"JTrack requests permissions in context: enrollment needs camera access, while sensor permissions "
+"depend on the enrolled study. A permission allows the app to use an operating-system API; it does"
+" not mean that every study collects the corresponding data. Participants can review or revoke "
+"permissions in system settings, although doing so can create missing study data."
+msgstr ""
+"JTrack fordert Berechtigungen im jeweiligen Kontext an: Für die Anmeldung wird Kamerazugriff "
+"benötigt; Sensorberechtigungen hängen von der angemeldeten Studie ab. Eine Berechtigung erlaubt "
+"die Nutzung einer Betriebssystem-API. Sie bedeutet nicht, dass jede Studie die entsprechenden "
+"Daten erhebt. Teilnehmende können Berechtigungen in den Systemeinstellungen prüfen oder "
+"widerrufen; dadurch können jedoch Datenlücken entstehen."
+
+#: What_is_JTrack.rst:101
+msgid ""
+"Depending on the application and study configuration, JTrack may request access to the camera, "
+"location, motion or physical activity, application-usage summaries, SensorKit, microphone, "
+"Bluetooth, Apple Health, notifications, calendar, or selected media and files. Permission names "
+"and availability differ between Android and iOS."
+msgstr ""
+"Je nach App und Studienkonfiguration kann JTrack Zugriff auf Kamera, Standort, Bewegung oder "
+"körperliche Aktivität, App-Nutzungszusammenfassungen, SensorKit, Mikrofon, Bluetooth, Apple "
+"Health, Mitteilungen, Kalender oder ausgewählte Medien und Dateien anfordern. Namen und "
+"Verfügbarkeit der Berechtigungen unterscheiden sich zwischen Android und iOS."
+
+#: What_is_JTrack.rst:107
+msgid ""
+"Background operation also depends on system settings such as Android battery optimization and iOS"
+" Background App Refresh. These settings are not permissions, but disabling them can interrupt "
+"data collection or synchronization."
+msgstr ""
+"Der Hintergrundbetrieb hängt außerdem von Systemeinstellungen wie der Android-Akkuoptimierung und"
+" der iOS-Hintergrundaktualisierung ab. Dies sind keine Berechtigungen; ihre Deaktivierung kann "
+"aber Erfassung oder Synchronisierung unterbrechen."
+
+#: What_is_JTrack.rst:111
+msgid ""
+"See :ref:`Permissions by Sensor <social-permissions>` for the JTrack Social permission purposes "
+"and platform-specific setup instructions. EMA+ permissions are described in :doc:`JTrack EMA+ "
+"<EMA>`, and the recommended background settings are collected under :doc:`Compliance Optimization"
+" <Compliance_Optimization>`."
+msgstr ""
+"Zweck und plattformspezifische Einrichtung der JTrack-Social-Berechtigungen finden Sie unter "
+":ref:`Berechtigungen nach Sensor <social-permissions>`. EMA+-Berechtigungen sind unter "
+":doc:`JTrack EMA+ <EMA>` beschrieben, empfohlene Hintergrundeinstellungen unter :doc:`Teilnahme "
+"und Datenvollständigkeit verbessern <Compliance_Optimization>`."
+
+#: What_is_JTrack.rst:118
+msgid "Push Notifications"
+msgstr "Push-Mitteilungen"
+
+#: What_is_JTrack.rst:120
+msgid "If required, we may request permission to send push notifications. Notifications can be:"
+msgstr "Bei Bedarf bitten wir um Erlaubnis für Push-Mitteilungen. Es gibt:"
+
+#: What_is_JTrack.rst:122
+msgid "**Online notifications**, sent by our servers to deliver information."
+msgstr "**Online-Mitteilungen**, die unsere Server zur Informationsübermittlung senden."
+
+#: What_is_JTrack.rst:123
+msgid ""
+"**Offline notifications**, generated by the app to inform users about new questions or "
+"operational status."
+msgstr "**Offline-Mitteilungen**, die die App zu neuen Fragen oder zum Betriebsstatus erzeugt."
+
+#: What_is_JTrack.rst:126
+msgid "Data Usage"
+msgstr "Datennutzung"
+
+#: What_is_JTrack.rst:129
+msgid "5.1 Intended Use of Collected Information"
+msgstr "5.1 Vorgesehene Nutzung erhobener Informationen"
+
+#: What_is_JTrack.rst:131
+msgid "We may use information collected via JTrack applications to:"
+msgstr "Wir können über JTrack erhobene Informationen für folgende Zwecke verwenden:"
+
+#: What_is_JTrack.rst:133
+msgid ""
+"Conduct data analysis for internal purposes and publication (e.g., journals, conferences) as "
+"specified in study protocols."
+msgstr ""
+"Datenanalysen für interne Zwecke und Veröffentlichungen (z. B. Fachzeitschriften, Konferenzen), "
+"wie im Studienprotokoll festgelegt."
+
+#: What_is_JTrack.rst:134
+msgid ""
+"Share anonymized data with other researchers (if covered by study protocols and informed "
+"consents)."
+msgstr ""
+"Weitergabe anonymisierter Daten an andere Forschende, sofern Studienprotokoll und Einwilligung "
+"dies erlauben."
+
+#: What_is_JTrack.rst:135
+msgid "Improve the efficiency and operation of the applications."
+msgstr "Verbesserung von Effizienz und Betrieb der Apps."
+
+#: What_is_JTrack.rst:136
+msgid "Resolve technical issues and troubleshoot problems."
+msgstr "Behebung technischer Probleme und Fehlersuche."
+
+#: What_is_JTrack.rst:139
+msgid "5.2 Third-Party Data Sharing"
+msgstr "5.2 Datenweitergabe an Dritte"
+
+#: What_is_JTrack.rst:141
+msgid ""
+"Personal information will **never** be shared with third-party applications or organizations. If "
+"covered by study protocol and informed consent, anonymized study data may be shared with other "
+"researchers."
+msgstr ""
+"Personenbezogene Informationen werden **niemals** an Drittanbieter-Apps oder -Organisationen "
+"weitergegeben. Soweit Studienprotokoll und Einwilligung dies erlauben, können anonymisierte "
+"Studiendaten mit anderen Forschenden geteilt werden."
+
+#: What_is_JTrack.rst:144
+msgid "5.3 Disclosure of Information"
+msgstr "5.3 Offenlegung von Informationen"
+
+#: What_is_JTrack.rst:146
+msgid ""
+"Personal information is **never** shared with individuals not involved in the study. It will "
+"**never** be used to contact you for reasons unrelated to the study. Data you provide will "
+"**never** be sold or used for marketing or advertising. We may share anonymized data to address "
+"scientific questions or verify study results."
+msgstr ""
+"Personenbezogene Informationen werden **niemals** mit nicht an der Studie beteiligten Personen "
+"geteilt. Sie werden **niemals** für studienfremde Kontaktaufnahmen verwendet. Ihre Daten werden "
+"**niemals** verkauft oder für Marketing oder Werbung verwendet. Anonymisierte Daten können zur "
+"Beantwortung wissenschaftlicher Fragen oder zur Überprüfung von Studienergebnissen geteilt "
+"werden."
+
+#: What_is_JTrack.rst:149
+msgid "Data Security"
+msgstr "Datensicherheit"
+
+#: What_is_JTrack.rst:151
+msgid "To help secure information, we use administrative, technological, and physical safeguards."
+msgstr ""
+"Zum Schutz der Informationen setzen wir organisatorische, technische und physische "
+"Sicherheitsmaßnahmen ein."
+
+#: What_is_JTrack.rst:153
+msgid ""
+"All data transfers are protected via HTTPS. Additional checks (e.g., MD5 checksums) prevent "
+"errors and ensure integrity. Unique identifiers (e.g., user and device IDs) are generated "
+"randomly."
+msgstr ""
+"Alle Datenübertragungen sind durch HTTPS geschützt. Zusätzliche Prüfungen (z. B. MD5-Prüfsummen) "
+"vermeiden Fehler und sichern die Integrität. Eindeutige Kennungen wie Nutzer- und Geräte-IDs "
+"werden zufällig erzeugt."
+
+#: What_is_JTrack.rst:155
+msgid ""
+"Any personally identifiable information is stored separately and never linked to user-generated "
+"data. All employees with access to study data are contractually obligated to maintain data "
+"security."
+msgstr ""
+"Personenbezogene Angaben werden getrennt gespeichert und niemals mit nutzergenerierten Daten "
+"verknüpft. Alle Mitarbeitenden mit Zugriff auf Studiendaten sind vertraglich zur Datensicherheit "
+"verpflichtet."
+
+#: What_is_JTrack.rst:158
+msgid "Study Participants"
+msgstr "Studienteilnehmende"
+
+#: What_is_JTrack.rst:160
+msgid ""
+"Participants may request to leave a study according to its protocol. JTrack stops new sensor "
+"recording when the configured study duration is reached; on iOS, delayed SensorKit batches may "
+"still be retrieved for up to 48 hours before final verification. If a device is lost, "
+"participants should contact the study team."
+msgstr ""
+"Teilnehmende können gemäß Studienprotokoll den Austritt beantragen. JTrack beendet neue "
+"Sensoraufzeichnungen nach der konfigurierten Studiendauer. Unter iOS können verzögerte SensorKit-"
+"Datenpakete vor der abschließenden Prüfung noch bis zu 48 Stunden abgerufen werden. Bei "
+"Geräteverlust sollten Teilnehmende das Studienteam kontaktieren."
+
+#: What_is_JTrack.rst:162
+msgid ""
+"If data collection is not anonymized and a participant leaves the study, they can request "
+"deletion of their data—unless the data have already been used in publications, in which case "
+"regulations require retention for up to 10 years (or as specified in the protocol)."
+msgstr ""
+"Werden Daten nicht anonym erhoben und verlässt eine Person die Studie, kann sie deren Löschung "
+"verlangen. Wurden die Daten bereits in Publikationen verwendet, gelten jedoch "
+"Aufbewahrungsfristen von bis zu zehn Jahren oder gemäß Protokoll."
+
+#: What_is_JTrack.rst:165
+msgid "Data Access"
+msgstr "Datenzugriff"
+
+#: What_is_JTrack.rst:167
+msgid ""
+"Access to collected data is limited to qualified employees or researchers involved in the study. "
+"Access to personal information is limited to study personnel responsible for data collection."
+msgstr ""
+"Nur qualifizierte, an der Studie beteiligte Mitarbeitende oder Forschende haben Zugriff auf die "
+"erhobenen Daten. Zugriff auf personenbezogene Informationen ist auf das für die Datenerhebung "
+"zuständige Studienpersonal beschränkt."
+
+#: What_is_JTrack.rst:169
+msgid ""
+"All employees are contractually obligated to maintain data security and comply with this policy. "
+"They will never attempt to re-identify participants or contact them for purposes beyond the study"
+" protocol."
+msgstr ""
+"Alle Mitarbeitenden sind vertraglich zur Datensicherheit und Einhaltung dieser Richtlinie "
+"verpflichtet. Sie werden niemals versuchen, Teilnehmende zu reidentifizieren oder außerhalb des "
+"Studienprotokolls zu kontaktieren."
+

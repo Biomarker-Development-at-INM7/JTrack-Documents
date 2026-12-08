@@ -1,4 +1,8 @@
 docs/source/image/.DS_Store
 docs/.DS_Store
 .venv/*
+.DS_Store
 
+# Compiled translation catalogs and Python caches
+docs/source/locale/**/*.mo
+__pycache__/

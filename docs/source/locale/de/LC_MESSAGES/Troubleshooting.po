@@ -1,0 +1,192 @@
+# German translations for JTrack.
+# Copyright (C) 2026 INM-7
+# Distributed under the same license as the JTrack documentation.
+msgid ""
+msgstr ""
+"Project-Id-Version: JTrack 2.31 (11/26)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 16:27+0100\n"
+"PO-Revision-Date: 2026-11-23 12:39+0000\n"
+"Last-Translator: JTrack documentation\n"
+"Language: de\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: Troubleshooting.rst:3
+msgid "Troubleshooting"
+msgstr "Fehlerbehebung"
+
+#: Troubleshooting.rst:5
+msgid ""
+"This section provides guidance on how to report technical issues for the JTrack platform, "
+"including the JTrack Social and EMA apps (Android and iOS), as well as the JDash dashboard."
+msgstr ""
+"Dieser Abschnitt erklärt, wie Sie technische Probleme mit der JTrack-Plattform melden, "
+"einschließlich der Apps JTrack Social und EMA (Android und iOS) sowie des JDash-Dashboards."
+
+#: Troubleshooting.rst:10
+msgid "Before Contacting Us"
+msgstr "Bevor Sie uns kontaktieren"
+
+#: Troubleshooting.rst:12
+msgid "Please complete these checks first:"
+msgstr "Führen Sie bitte zunächst diese Prüfungen durch:"
+
+#: Troubleshooting.rst:14
+msgid ""
+"**Update the app** using the store links in the :doc:`JTrack Social <Social>` or :doc:`JTrack "
+"EMA+ <EMA>` guide."
+msgstr ""
+"**Aktualisieren Sie die App** über die Store-Links in der Anleitung zu :doc:`JTrack Social "
+"<Social>` oder :doc:`JTrack EMA+ <EMA>`."
+
+#: Troubleshooting.rst:16
+msgid "**Update the phone** to the latest operating-system version supported by the device."
+msgstr "**Aktualisieren Sie das Smartphone** auf die neueste vom Gerät unterstützte Betriebssystemversion."
+
+#: Troubleshooting.rst:17
+msgid "Restart the phone and open JTrack again."
+msgstr "Starten Sie das Smartphone neu und öffnen Sie JTrack erneut."
+
+#: Troubleshooting.rst:18
+msgid "Confirm that the permissions and background settings required by the study are still enabled."
+msgstr ""
+"Prüfen Sie, ob die für die Studie erforderlichen Berechtigungen und Hintergrundeinstellungen "
+"weiterhin aktiviert sind."
+
+#: Troubleshooting.rst:19
+msgid "Reproduce the issue once more and note the exact date and time."
+msgstr "Versuchen Sie erneut, das Problem auszulösen, und notieren Sie Datum und genaue Uhrzeit."
+
+#: Troubleshooting.rst:21
+msgid ""
+"For background and notification settings, see :doc:`Compliance Optimization "
+"<Compliance_Optimization>`. For watch pairing and transfer issues, see :doc:`Garmin Integration "
+"<Garmin_Integration>`."
+msgstr ""
+"Hinweise zu Hintergrund- und Mitteilungseinstellungen finden Sie unter :doc:`Teilnahme und "
+"Datenvollständigkeit verbessern <Compliance_Optimization>`. Bei Problemen mit der Uhrenkopplung "
+"oder Datenübertragung siehe :doc:`Garmin-Integration <Garmin_Integration>`."
+
+#: Troubleshooting.rst:25
+msgid ""
+"Do not uninstall the app unless the study team explicitly asks you to do so. Uninstalling can "
+"remove data that has not yet been transferred."
+msgstr ""
+"Deinstallieren Sie die App nur, wenn das Studienteam Sie ausdrücklich dazu auffordert. Eine "
+"Deinstallation kann noch nicht übertragene Daten löschen."
+
+#: Troubleshooting.rst:28
+msgid "How to Report Technical Issues"
+msgstr "Technische Probleme melden"
+
+#: Troubleshooting.rst:30
+msgid ""
+"To ensure quick and effective resolution of any technical problem, please include the following "
+"information when reaching out:"
+msgstr ""
+"Damit wir technische Probleme schnell und gezielt bearbeiten können, geben Sie bei Ihrer Anfrage "
+"bitte Folgendes an:"
+
+#: Troubleshooting.rst:32
+msgid "**1. Study Identifier**"
+msgstr "**1. Studienkennung**"
+
+#: Troubleshooting.rst:34
+msgid ""
+"Include the **Study ID** first. If applicable, also provide the participant ID. Do not include "
+"unnecessary identifying information."
+msgstr ""
+"Nennen Sie zuerst die **Study ID**. Geben Sie gegebenenfalls auch die Teilnehmerkennung an. "
+"Vermeiden Sie unnötige personenbezogene Angaben."
+
+#: Troubleshooting.rst:36
+msgid "**2. Describe the Issue Clearly**"
+msgstr "**2. Das Problem klar beschreiben**"
+
+#: Troubleshooting.rst:38
+msgid "What exactly is not working?"
+msgstr "Was genau funktioniert nicht?"
+
+#: Troubleshooting.rst:39
+msgid "When did the issue occur (date/time)?"
+msgstr "Wann ist das Problem aufgetreten (Datum/Uhrzeit)?"
+
+#: Troubleshooting.rst:40
+msgid "Was it a one-time issue or recurring?"
+msgstr "War es ein einmaliges oder ein wiederkehrendes Problem?"
+
+#: Troubleshooting.rst:42
+msgid "**3. Specify the Platform**"
+msgstr "**3. Plattform angeben**"
+
+#: Troubleshooting.rst:44
+msgid "**App name:** JTrack Social or JTrack EMA+"
+msgstr "**App-Name:** JTrack Social oder JTrack EMA+"
+
+#: Troubleshooting.rst:45
+msgid "**Platform:** Android, iOS, or JDash (web)"
+msgstr "**Plattform:** Android, iOS oder JDash (Web)"
+
+#: Troubleshooting.rst:46
+msgid "**Device model** (mobile): for example, Samsung Galaxy S21 or iPhone 13"
+msgstr "**Gerätemodell** (mobil): zum Beispiel Samsung Galaxy S21 oder iPhone 13"
+
+#: Troubleshooting.rst:47
+msgid "**Operating-system version:** for example, iOS 18 or Android 14"
+msgstr "**Betriebssystemversion:** zum Beispiel iOS 18 oder Android 14"
+
+#: Troubleshooting.rst:48
+msgid "**App version:** available in the app's Info view"
+msgstr "**App-Version:** in der Info-Ansicht der App zu finden"
+
+#: Troubleshooting.rst:50
+msgid "**4. Include Screenshots or Screen Recordings (if possible)**"
+msgstr "**4. Screenshots oder Bildschirmaufnahmen beifügen (falls möglich)**"
+
+#: Troubleshooting.rst:52
+msgid "Visuals can help us understand the problem much faster."
+msgstr "Bilder können uns helfen, das Problem deutlich schneller zu verstehen."
+
+#: Troubleshooting.rst:54
+msgid "**5. Include Logs (if accessible)**"
+msgstr "**5. Protokolle beifügen (falls zugänglich)**"
+
+#: Troubleshooting.rst:56
+msgid "Some apps may have an export log function. If available, attach the logs."
+msgstr ""
+"Einige Apps bieten einen Protokollexport an. Fügen Sie die Protokolle bei, sofern diese Funktion "
+"verfügbar ist."
+
+#: Troubleshooting.rst:58
+msgid "**6. Contact Information**"
+msgstr "**6. Kontaktdaten**"
+
+#: Troubleshooting.rst:60
+msgid "Provide your contact in case we need follow-up details."
+msgstr "Geben Sie eine Kontaktmöglichkeit für Rückfragen an."
+
+#: Troubleshooting.rst:65
+msgid ""
+"Send the above information to `j.fischer@fz-juelich.de <mailto:j.fischer@fz-juelich.de>`_ (iOS), "
+"`m.turna@fz-juelich.de <mailto:m.turna@fz-juelich.de>`_ (Android), or `m.narava@fz-juelich.de "
+"<mailto:m.narava@fz-juelich.de>`_ (JDash). For general issues, you may also contact "
+"`biomarkers.inm7@gmail.com <mailto:biomarkers.inm7@gmail.com>`_."
+msgstr ""
+"Senden Sie die Angaben an `j.fischer@fz-juelich.de <mailto:j.fischer@fz-juelich.de>`_ (iOS), "
+"`m.turna@fz-juelich.de <mailto:m.turna@fz-juelich.de>`_ (Android) oder `m.narava@fz-juelich.de "
+"<mailto:m.narava@fz-juelich.de>`_ (JDash). Bei allgemeinen Fragen können Sie auch "
+"`biomarkers.inm7@gmail.com <mailto:biomarkers.inm7@gmail.com>`_ kontaktieren."
+
+#: Troubleshooting.rst:70
+msgid "Known Issues"
+msgstr "Bekannte Probleme"
+
+#: Troubleshooting.rst:71
+msgid "*This section will list known technical issues and workarounds (to be added).*"
+msgstr "*Hier werden bekannte technische Probleme und mögliche Umgehungslösungen ergänzt.*"
+

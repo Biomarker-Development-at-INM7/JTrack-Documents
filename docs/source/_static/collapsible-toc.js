@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
       list.hidden = !open;
       button.textContent = open ? "▾" : "▸";
       button.setAttribute("aria-expanded", String(open));
-      button.setAttribute("aria-label", `${open ? "Collapse" : "Expand"} ${link.textContent.trim()}`);
+      button.setAttribute("aria-label", `${open ? window.JTRACK_UI.collapse : window.JTRACK_UI.expand} ${link.textContent.trim()}`);
     };
     setOpen(false);
     const branch = { item, link, setOpen, manuallyOpen: false };
