@@ -235,13 +235,49 @@ path is **Settings → Connectivity → Pair Phone**; turn on **Show older menu
 screenshots** in the guide to see those menus. Keep the watch awake. When the
 watch shows a QR code, **do not scan it**: continue in JTrack.
 
+|pairBluetooth| |pairButton|
+
+.. |pairBluetooth| image:: image/Social/iOS/garmin/GarminPairBluetoothEN.jpg
+   :width: 240px
+   :alt: Pairing guide asking to enable Bluetooth and to pair in JTrack rather than in the iPhone settings or Garmin Connect
+
+.. |pairButton| image:: image/Social/iOS/garmin/GarminPairButtonEN.jpg
+   :width: 240px
+   :alt: Pairing guide showing the upper-right watch button to press
+
+|menuSettings| |menuConnectivity| |menuPhone| |menuPairPhone|
+
+.. |menuSettings| image:: image/Social/iOS/garmin/GarminPairMenuSettingsEN.jpg
+   :width: 180px
+   :alt: Watch illustration: scroll down and tap Settings
+
+.. |menuConnectivity| image:: image/Social/iOS/garmin/GarminPairMenuConnectivityEN.jpg
+   :width: 180px
+   :alt: Watch illustration: tap Connectivity
+
+.. |menuPhone| image:: image/Social/iOS/garmin/GarminPairMenuPhoneEN.jpg
+   :width: 180px
+   :alt: Watch illustration: tap Phone
+
+.. |menuPairPhone| image:: image/Social/iOS/garmin/GarminPairMenuPairPhoneEN.jpg
+   :width: 180px
+   :alt: Watch illustration: tap Pair Phone, with the QR code note and the older menus switch
+
 For the **CIRQA Smart Band**, connect the band to its charging cable and plug
 the cable into USB power. A flashing purple light means the band is ready to
 pair. If it does not flash, press the button three times quickly. If the band
 was paired with a phone before, first remove that Bluetooth pairing in the
 phone's settings.
 
-.. Screenshot needed (EN + DE): illustrated watch steps (button, menu, QR note) and CIRQA steps (charging, purple light).
+|cirqaCharge| |cirqaLight|
+
+.. |cirqaCharge| image:: image/Social/iOS/garmin/GarminPairCirqaChargeEN.jpg
+   :width: 240px
+   :alt: Pairing guide: connect CIRQA to its charging cable and USB power
+
+.. |cirqaLight| image:: image/Social/iOS/garmin/GarminPairCirqaLightEN.jpg
+   :width: 280px
+   :alt: Pairing guide: a flashing purple light means CIRQA is ready to pair
 
 In the device search, wait for the intended device to appear; an empty search
 screen is not a successful pairing. If a study limits the number or type of
@@ -249,43 +285,15 @@ paired devices, unpair an existing device or choose another permitted type.
 After data collection has ended, **Data collection complete** appears and new
 devices can no longer be paired for that enrollment.
 
-.. raw:: html
+|pairSearch| |cirqaSearch|
 
-   <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
+.. |pairSearch| image:: image/Social/iOS/garmin/GarminPairSearchEN.jpg
+   :width: 240px
+   :alt: Device search for a vívoactive 6 while no device has been found yet, with Start Scan
 
-      <div style="text-align:center;">
-         <img src="_static/GarminPair1.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Step 1</strong></div>
-      </div>
-
-      <div style="text-align:center;">
-         <img src="_static/GarminPair2.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Step 2</strong></div>
-      </div>
-    </div>
-
-.. raw:: html
-
-   <div style="display:flex; gap:30px; justify-content:center; align-items:flex-start; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
-      <!-- Step 3 main image -->
-      <div style="text-align:center;">
-         <img src="_static/GarminPair3.png"
-              style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;">
-            <strong>Step 3</strong>
-         </div>
-      </div>
-
-      <!-- Slider sequence -->
-      <div style="display:flex; flex-direction:column; gap:12px;">
-         <img src="_static/GarminPair4.png"
-              style="width:180px; border-radius:12px;">
-         <img src="_static/GarminPair5.png"
-              style="width:180px; border-radius:12px;">
-         <img src="_static/GarminPair6.png"
-              style="width:180px; border-radius:12px;">
-      </div>
-   </div>
+.. |cirqaSearch| image:: image/Social/iOS/garmin/GarminPairCirqaSearchEN.jpg
+   :width: 240px
+   :alt: Device search for CIRQA while no device has been found yet, with Start Scan
 
 .. raw:: html
 
@@ -438,7 +446,15 @@ must be nearby and charged. The check is offered only for devices with a
 heart-rate sensor. During pairing, **Skip check** continues without it. Live
 streaming stops when the check closes, to save battery.
 
-.. Screenshot needed (EN + DE): Check fit with the wearing tips, and the Worn correctly result.
+|fitMeasuring| |fitPassed|
+
+.. |fitMeasuring| image:: image/Social/iOS/garmin/GarminCheckFitMeasuringEN.jpg
+   :width: 260px
+   :alt: Check fit while measuring, with the wearing tips
+
+.. |fitPassed| image:: image/Social/iOS/garmin/GarminCheckFitPassedEN.jpg
+   :width: 260px
+   :alt: Check fit result Worn correctly with the Done button
 
 .. _garmin-device-card:
 

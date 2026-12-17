@@ -89,6 +89,16 @@ DIRECTIVES = {
     'image/Social/iOS/garmin/GarminCheckLiveSensorsEN.jpg': 'Social/iOS/garmin/GarminCheckLiveSensorsDE.jpg',
     'image/Social/iOS/garmin/GarminDataSyncsEN.jpg': 'Social/iOS/garmin/GarminDataSyncsDE.jpg',
     'image/Social/iOS/garmin/GarminAdminSleepEN.jpg': 'Social/iOS/garmin/SocialAdminGarminDebugSleep.jpg',
+    **{
+        f'image/Social/iOS/garmin/{name}EN.jpg': f'Social/iOS/garmin/{name}DE.jpg'
+        for name in (
+            'GarminCheckFitMeasuring', 'GarminCheckFitPassed',
+            'GarminPairBluetooth', 'GarminPairButton', 'GarminPairMenuSettings',
+            'GarminPairMenuConnectivity', 'GarminPairMenuPhone', 'GarminPairMenuPairPhone',
+            'GarminPairSearch', 'GarminPairCirqaBluetooth', 'GarminPairCirqaCharge',
+            'GarminPairCirqaLight', 'GarminPairCirqaSearch',
+        )
+    },
 }
 # Raw HTML images must be copied explicitly; Sphinx does not collect their src.
 RAW = {
