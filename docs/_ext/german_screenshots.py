@@ -93,6 +93,7 @@ DIRECTIVES = {
         f'image/Social/iOS/garmin/{name}EN.jpg': f'Social/iOS/garmin/{name}DE.jpg'
         for name in (
             'GarminCheckFitMeasuring', 'GarminCheckFitPassed',
+            'GarminCheckLiveCountdown', 'GarminDataUnsent',
             'GarminPairBluetooth', 'GarminPairButton', 'GarminPairMenuSettings',
             'GarminPairMenuConnectivity', 'GarminPairMenuPhone', 'GarminPairMenuPairPhone',
             'GarminPairSearch', 'GarminPairCirqaBluetooth', 'GarminPairCirqaCharge',

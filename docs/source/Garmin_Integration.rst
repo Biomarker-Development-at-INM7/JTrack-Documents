@@ -815,12 +815,10 @@ into four sections:
    :width: 260px
    :alt: Live sensors section with received values and sensors still receiving data
 
-.. only:: language_en
-
-   .. image:: image/Social/iOS/garmin/GarminCheckLiveCountdownEN.jpg
-      :width: 300px
-      :align: center
-      :alt: Live test countdown with Cancel check and the passed Device section
+.. image:: image/Social/iOS/garmin/GarminCheckLiveCountdownEN.jpg
+   :width: 300px
+   :align: center
+   :alt: Live test countdown with Cancel check and the passed Device section
 
 .. _garmin-data-dashboard:
 
@@ -848,12 +846,10 @@ earlier syncs do not appear.
    :align: center
    :alt: Garmin data with the sync chart of the last 7 days and the list of syncs with trigger and result
 
-.. only:: language_de
-
-   .. image:: image/DE/Social/iOS/garmin/GarminDataUnsentDE.jpg
-      :width: 300px
-      :align: center
-      :alt: Unsent data on this phone with one chart per sensor
+.. image:: image/Social/iOS/garmin/GarminDataUnsentEN.jpg
+   :width: 300px
+   :align: center
+   :alt: Unsent data on this phone with one chart per sensor
 
 Overwrite Watch Configuration
 -------------------------------------------

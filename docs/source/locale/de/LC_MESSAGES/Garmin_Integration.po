@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: JTrack 2.31 (11/26)\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 17:04+0100\n"
+"POT-Creation-Date: 2026-12-17 17:19+0100\n"
 "PO-Revision-Date: 2026-12-03 12:15+0000\n"
 "Last-Translator: JTrack documentation\n"
 "Language: de\n"
@@ -1781,21 +1781,21 @@ msgstr ""
 msgid "Live sensors section with received values and sensors still receiving data"
 msgstr "Abschnitt „Live-Sensoren“ mit empfangenen Werten und Sensoren, die noch Daten empfangen"
 
-#: Garmin_Integration.rst:820
+#: Garmin_Integration.rst:818
 msgid "Live test countdown with Cancel check and the passed Device section"
 msgstr "Countdown des Live-Tests mit „Prüfung abbrechen“ und dem bestandenen Abschnitt „Gerät“"
 
-#: Garmin_Integration.rst:828
+#: Garmin_Integration.rst:826
 msgid "Garmin Data and Sync Log"
 msgstr "Garmin-Daten und Synchronisierungsprotokoll"
 
-#: Garmin_Integration.rst:830
+#: Garmin_Integration.rst:828
 msgid "**Garmin data** shows what happened during recent syncs and what is still waiting on the phone."
 msgstr ""
 "**Garmin-Daten** zeigt, was bei den letzten Synchronisierungen geschah und was noch auf dem "
 "Telefon wartet."
 
-#: Garmin_Integration.rst:833
+#: Garmin_Integration.rst:831
 msgid ""
 "**Syncs (last 7 days):** a chart of syncs, coloured by what started them: **App start**, **App "
 "opened**, **Background task**, **Watch reconnected**, **Manual**, **Pairing**, **Functionality "
@@ -1810,7 +1810,7 @@ msgstr ""
 "je Sensor mit dem abgedeckten Zeitraum und das Ergebnis zu sehen: **Vollständig**, "
 "**Unvollständig**, **Fehlgeschlagen**, **Übersprungen** oder **Abgebrochen**."
 
-#: Garmin_Integration.rst:839
+#: Garmin_Integration.rst:837
 msgid ""
 "**Unsent on this phone:** one chart per sensor of the data not yet sent to the server. Large "
 "series show only the newest data points; text values are listed but not plotted."
@@ -1819,7 +1819,7 @@ msgstr ""
 " den Server gesendet wurden. Große Reihen zeigen nur die neuesten Datenpunkte; Textwerte werden "
 "aufgeführt, aber nicht dargestellt."
 
-#: Garmin_Integration.rst:843
+#: Garmin_Integration.rst:841
 msgid ""
 "Syncs are recorded only from the app version that introduced this dashboard; earlier syncs do not"
 " appear."
@@ -1827,23 +1827,23 @@ msgstr ""
 "Synchronisierungen werden erst ab der App-Version aufgezeichnet, die diese Übersicht eingeführt "
 "hat; frühere Synchronisierungen erscheinen nicht."
 
-#: Garmin_Integration.rst:846
+#: Garmin_Integration.rst:844
 msgid "Garmin data with the sync chart of the last 7 days and the list of syncs with trigger and result"
 msgstr ""
 "Garmin-Daten mit dem Diagramm der Synchronisierungen der letzten 7 Tage und der Liste mit "
 "Auslöser und Ergebnis"
 
-#: Garmin_Integration.rst:853
+#: Garmin_Integration.rst:849
 msgid "Unsent data on this phone with one chart per sensor"
 msgstr "Noch nicht gesendete Daten auf diesem Telefon mit einem Diagramm je Sensor"
 
-#: Garmin_Integration.rst:859
+#: Garmin_Integration.rst:855
 msgid "Overwrite Watch Configuration"
 msgstr "Uhrenkonfiguration überschreiben"
 
 # | msgid "" "Administrators can overwrite the active Garmin watch configuration directly from the app
 # | via " "``Settings -> Garmin Dashboard -> Config``."
-#: Garmin_Integration.rst:861
+#: Garmin_Integration.rst:857
 msgid ""
 "Administrators can overwrite the active Garmin watch configuration directly from the app via the "
 "``Config`` tab in the Garmin administration dashboard. The device card also offers **Device "
@@ -1852,7 +1852,7 @@ msgstr ""
 "Die Administration kann die aktive Uhrenkonfiguration im Reiter ``Config`` des Garmin-"
 "Administrationsdashboards ändern. Die Gerätekarte bietet außerdem **Gerätekonfiguration**."
 
-#: Garmin_Integration.rst:864
+#: Garmin_Integration.rst:860
 msgid ""
 "This allows updated user settings (age, gender, weight, height, etc.) for improved accuracy of "
 "Garmin measurements."
@@ -1860,7 +1860,7 @@ msgstr ""
 "Dadurch können Nutzerangaben wie Alter, Geschlecht, Gewicht und Größe für genauere Garmin-"
 "Messwerte aktualisiert werden."
 
-#: Garmin_Integration.rst:866
+#: Garmin_Integration.rst:862
 msgid ""
 "<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
 "margin-bottom:20px;\">\n"
@@ -1892,15 +1892,15 @@ msgstr ""
 "\n"
 "</div>"
 
-#: Garmin_Integration.rst:884
+#: Garmin_Integration.rst:880
 msgid "It may take some time for these changes to be properly applied to the Garmin watch."
 msgstr "Es kann etwas dauern, bis diese Änderungen auf der Garmin-Uhr vollständig übernommen sind."
 
-#: Garmin_Integration.rst:892
+#: Garmin_Integration.rst:888
 msgid "Status Messages and Counters"
 msgstr "Statusmeldungen und Zähler"
 
-#: Garmin_Integration.rst:894
+#: Garmin_Integration.rst:890
 msgid ""
 "Open **Messages** on the Garmin dashboard to inspect connection errors and the last completed "
 "synchronization and data send. Read each timestamp separately: a connection error can coexist "
@@ -1914,7 +1914,7 @@ msgstr ""
 "Sensorzähler summieren **seit Beginn der Zählung**. Sie zeigen weder den aktuellen Smartphone-"
 "Speicherbestand noch die Zahl noch ausstehender Datensätze."
 
-#: Garmin_Integration.rst:902
+#: Garmin_Integration.rst:898
 msgid ""
 "Garmin messages showing connection error, completed transfers, timestamps, and cumulative sensor "
 "counters"
@@ -1922,11 +1922,11 @@ msgstr ""
 "Garmin-Meldungen mit Verbindungsfehler, abgeschlossenen Übertragungen, Zeitstempeln und "
 "kumulativen Sensorzählern"
 
-#: Garmin_Integration.rst:910
+#: Garmin_Integration.rst:906
 msgid "Stored Sleep History"
 msgstr "Gespeicherter Schlafverlauf"
 
-#: Garmin_Integration.rst:912
+#: Garmin_Integration.rst:908
 msgid ""
 "The **Sleep** tab shows locally stored sleep history, including data already sent, limited to "
 "enrollment through study end. **Refresh sleep data** reads the local database; it does not fetch "
@@ -1941,11 +1941,11 @@ msgstr ""
 "Daten bleiben leer und unvollständige Schlafphasen grau; beides beweist nicht, dass kein Schlaf "
 "stattgefunden hat."
 
-#: Garmin_Integration.rst:919
+#: Garmin_Integration.rst:915
 msgid "Garmin sleep history with week/day/eight-hour views, nightly details, and sleep stages"
 msgstr "Garmin-Schlafverlauf mit Wochen-/Tages-/Achtstundenansicht, Nachtdetails und Schlafphasen"
 
-#: Garmin_Integration.rst:924
+#: Garmin_Integration.rst:920
 msgid ""
 "Android provides **Garmin Settings** for sensor switches and sampling frequencies, **Garmin "
 "Live** for current values, and **Garmin Sleep Debug** for inspecting already synchronized sleep "
@@ -1958,7 +1958,7 @@ msgstr ""
 "hochgeladen. Sensornamen und einige Diagnose-Bedienelemente bleiben in der deutschen App "
 "englisch."
 
-#: Garmin_Integration.rst:928
+#: Garmin_Integration.rst:924
 msgid ""
 "<div style=\"display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-"
 "start;margin:20px 0\">\n"
@@ -1998,11 +1998,11 @@ msgstr ""
 "radius:12px\">\n"
 "</div>"
 
-#: Garmin_Integration.rst:939
+#: Garmin_Integration.rst:935
 msgid "Advanced SDK Status"
 msgstr "Erweiterter SDK-Status"
 
-#: Garmin_Integration.rst:941
+#: Garmin_Integration.rst:937
 msgid ""
 "The Garmin Dashboard includes advanced SDK status information for debugging and monitoring via "
 "the ``Advanced`` tab. These controls are available independently of the normal participant "
@@ -2012,31 +2012,31 @@ msgstr ""
 "Diagnose und Überwachung. Diese Funktionen sind unabhängig vom normalen Teilnahmeablauf "
 "verfügbar."
 
-#: Garmin_Integration.rst:943
+#: Garmin_Integration.rst:939
 msgid "Available information includes:"
 msgstr "Verfügbare Informationen sind:"
 
-#: Garmin_Integration.rst:945
+#: Garmin_Integration.rst:941
 msgid "SDK initialization state"
 msgstr "SDK-Initialisierungsstatus"
 
-#: Garmin_Integration.rst:946
+#: Garmin_Integration.rst:942
 msgid "Bluetooth connection state"
 msgstr "Bluetooth-Verbindungsstatus"
 
-#: Garmin_Integration.rst:947
+#: Garmin_Integration.rst:943
 msgid "Device readiness"
 msgstr "Gerätebereitschaft"
 
-#: Garmin_Integration.rst:948
+#: Garmin_Integration.rst:944
 msgid "FIT ingestion and local-data state"
 msgstr "FIT-Verarbeitung und lokaler Datenstatus"
 
-#: Garmin_Integration.rst:949
+#: Garmin_Integration.rst:945
 msgid "Effective study configuration"
 msgstr "Wirksame Studienkonfiguration"
 
-#: Garmin_Integration.rst:951
+#: Garmin_Integration.rst:947
 msgid ""
 "<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
 "margin-bottom:20px;\">\n"
@@ -2070,11 +2070,11 @@ msgstr ""
 "\n"
 "</div>"
 
-#: Garmin_Integration.rst:970
+#: Garmin_Integration.rst:966
 msgid "Console Logging for Debugging"
 msgstr "Konsolenprotokolle zur Fehleranalyse"
 
-#: Garmin_Integration.rst:972
+#: Garmin_Integration.rst:968
 msgid ""
 "Garmin SDK and JTrack processing messages can be inspected through the ``Console`` tab. Logging "
 "covers the watch-to-phone, FIT-processing, and upload stages so administrators can distinguish "
@@ -2084,7 +2084,7 @@ msgstr ""
 "Die Protokolle decken Uhr-Smartphone-Übertragung, FIT-Verarbeitung und Upload ab. So lassen sich "
 "Verbindungsprobleme von Verarbeitungs- oder Serverübertragungsproblemen unterscheiden."
 
-#: Garmin_Integration.rst:974
+#: Garmin_Integration.rst:970
 msgid ""
 "The console separates **Trigger Sync (download new FIT)**, FIT inspection and summary, **Store "
 "last FIT → CoreData**, and **Send Garmin Data (All Sensors)**. Downloading a FIT file does not "
@@ -2096,39 +2096,39 @@ msgstr ""
 "bestätigt noch keine Verarbeitung oder Übertragung. Mit **Copy Console** teilen Sie Diagnosetext "
 "auf Anfrage mit dem Studienteam."
 
-#: Garmin_Integration.rst:979
+#: Garmin_Integration.rst:975
 msgid "Logs may include:"
 msgstr "Protokolle können enthalten:"
 
-#: Garmin_Integration.rst:981
+#: Garmin_Integration.rst:977
 msgid "Pairing events"
 msgstr "Kopplungsereignisse"
 
-#: Garmin_Integration.rst:982
+#: Garmin_Integration.rst:978
 msgid "Synchronization progress"
 msgstr "Synchronisierungsfortschritt"
 
-#: Garmin_Integration.rst:983
+#: Garmin_Integration.rst:979
 msgid "Device communication"
 msgstr "Gerätekommunikation"
 
-#: Garmin_Integration.rst:984
+#: Garmin_Integration.rst:980
 msgid "Sensor configuration"
 msgstr "Sensorkonfiguration"
 
-#: Garmin_Integration.rst:985
+#: Garmin_Integration.rst:981
 msgid "Snippets of logged data"
 msgstr "Ausschnitte protokollierter Daten"
 
-#: Garmin_Integration.rst:986
+#: Garmin_Integration.rst:982
 msgid "FIT-file processing and downsampling"
 msgstr "FIT-Dateiverarbeitung und Reduktion der Abtastrate"
 
-#: Garmin_Integration.rst:987
+#: Garmin_Integration.rst:983
 msgid "Upload operations"
 msgstr "Upload-Vorgänge"
 
-#: Garmin_Integration.rst:991
+#: Garmin_Integration.rst:987
 msgid ""
 "Beware that the possible actions here are only for debugging purposes and can temporarily "
 "interfere with the participant workflow."
@@ -2136,7 +2136,7 @@ msgstr ""
 "Die hier verfügbaren Aktionen dienen ausschließlich der Diagnose und können den Teilnahmeablauf "
 "vorübergehend beeinträchtigen."
 
-#: Garmin_Integration.rst:993
+#: Garmin_Integration.rst:989
 msgid ""
 "For phone-sensor debugging and the other protected iOS tools, see :ref:`Administrator Tools "
 "<social-admin-tools>`. For general connection and reporting checks, see :doc:`Troubleshooting "
@@ -2146,7 +2146,7 @@ msgstr ""
 ":ref:`Administrationswerkzeuge <social-admin-tools>`. Allgemeine Verbindungs- und Meldeprüfungen "
 "finden Sie unter :doc:`Fehlerbehebung <Troubleshooting>`."
 
-#: Garmin_Integration.rst:995
+#: Garmin_Integration.rst:991
 msgid ""
 "<div style=\"display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; "
 "margin-bottom:20px;\">\n"
