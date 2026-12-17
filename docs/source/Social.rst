@@ -714,13 +714,19 @@ has been sent. Use **Check fit** or **Try again** on the card as described in
 three-dot button. A setup reminder can identify an incomplete component such
 as the Bluetooth beacon; dismissing the reminder does not complete that setup.
 
+.. only:: language_en
+
+   .. image:: image/Social/iOS/garmin/SocialMainGarminOKEN.jpg
+      :width: 280px
+      :alt: Main screen with a Garmin device card showing Everything OK and the Record activity button
+
 .. only:: language_de
 
    |mainReady| |mainSetup|
 
-   .. |mainReady| image:: image/DE/Social/iOS/garmin/SocialMainGarminDE.PNG
+   .. |mainReady| image:: image/DE/Social/iOS/garmin/SocialMainGarminOKDE.jpg
       :width: 280px
-      :alt: Main screen with connected Garmin watch and Record activity button
+      :alt: Main screen with a Garmin device card showing Everything OK and the Record activity button
 
    .. |mainSetup| image:: image/DE/Social/iOS/overview/SocialMainIncompleteDE.PNG
       :width: 280px

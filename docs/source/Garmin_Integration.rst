@@ -224,7 +224,10 @@ section below the study's models. Use it only when the study team has asked you
 to. After pairing, JTrack checks whether the watch supports everything the
 study collects (see :ref:`garmin-compatibility-check`).
 
-.. Screenshot needed (EN + DE): Add device list with the Other Garmin watch section.
+.. image:: image/Social/iOS/garmin/GarminAddDeviceEN.jpg
+   :width: 320px
+   :align: center
+   :alt: Add device list with the study's models and the Other Garmin watch section
 
 The guide draws each step on the watch. Press the upper-right button, then
 open **Settings → Connectivity → Phone → Pair Phone**. On older firmware, the
@@ -473,7 +476,15 @@ The button on the right depends on the connection:
 - **Not reachable:** **Try again** opens the help screen and starts reconnecting
   at once. If the device answers and data arrives, the screen closes by itself.
 
-.. Screenshot needed (EN + DE): device card with Everything OK, and with Not reachable and Try again.
+|cardOK| |cardNotReachable|
+
+.. |cardOK| image:: image/Social/iOS/garmin/SocialMainGarminOKEN.jpg
+   :width: 260px
+   :alt: Main screen with a device card showing Everything OK and the Check fit button
+
+.. |cardNotReachable| image:: image/Social/iOS/garmin/GarminCardNotReachableEN.jpg
+   :width: 400px
+   :alt: Device card showing Not reachable with the Try again button
 
 **Device not reachable** lists what to check for the device:
 
@@ -522,13 +533,13 @@ It provides an overview of:
 - Local wearable data status
 - Synchronization and upload progress
 
-Compare the **Synchronized** and **Sent** timestamps: retrieving data from the
+Compare the **Last sync** and **Last sent** timestamps: retrieving data from the
 watch and uploading it to the server are separate steps. **New data available**
 can appear even after a synchronization has completed.
 
-**No new data** describes the current pending-data state; it does not mean
-that the watch has never collected data. Use **Device configuration** to
-review the watch profile. **Sync all devices** retrieves wearable recordings;
+**Watch data up to date** describes the current pending-data state; it does not
+mean that the watch has never collected data. Use **Device Config** to review
+the watch profile. **Sync all devices** retrieves wearable recordings;
 **Send all data** uploads locally stored wearable data. These are separate
 steps from the Bluetooth connection state.
 
@@ -539,7 +550,7 @@ The dashboard also provides manual synchronization and device management functio
    <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
 
       <div style="text-align:center;">
-         <img src="_static/GarminDashboardConnected.png" style="width:280px; border-radius:12px;">
+         <img src="_static/GarminDashboardParticipantEN.jpg" style="width:280px; border-radius:12px;">
          <div style="margin-top:8px;"><strong>iOS</strong></div>
       </div>
 
@@ -742,7 +753,10 @@ In this administrator view, two icons in the navigation bar open the
 :ref:`functionality check <garmin-functionality-check>` (stethoscope) and the
 :ref:`Garmin data <garmin-data-dashboard>` dashboard (chart).
 
-.. Screenshot needed (EN + DE): administrator Garmin dashboard showing the two new navigation-bar icons.
+.. image:: image/Social/iOS/garmin/GarminAdminDashboardEN.jpg
+   :width: 300px
+   :align: center
+   :alt: Administrator Garmin dashboard with functionality check, Garmin data, and help icons in the navigation bar
 
 .. _garmin-functionality-check:
 
@@ -771,7 +785,26 @@ into four sections:
   recorded data was saved. If no new data was saved, wear the device longer and
   check again.
 
-.. Screenshot needed (EN + DE): functionality check start screen, live countdown, and result with sections.
+|checkStart| |checkSetup| |checkLive|
+
+.. |checkStart| image:: image/Social/iOS/garmin/GarminCheckStartEN.jpg
+   :width: 260px
+   :alt: Functionality check with device selection, last check result, and Start check
+
+.. |checkSetup| image:: image/Social/iOS/garmin/GarminCheckStudySetupEN.jpg
+   :width: 260px
+   :alt: Study setup section with each study sensor enabled for recording on the device
+
+.. |checkLive| image:: image/Social/iOS/garmin/GarminCheckLiveSensorsEN.jpg
+   :width: 260px
+   :alt: Live sensors section with received values and sensors still receiving data
+
+.. only:: language_en
+
+   .. image:: image/Social/iOS/garmin/GarminCheckLiveCountdownEN.jpg
+      :width: 300px
+      :align: center
+      :alt: Live test countdown with Cancel check and the passed Device section
 
 .. _garmin-data-dashboard:
 
@@ -794,7 +827,17 @@ waiting on the phone.
 Syncs are recorded only from the app version that introduced this dashboard;
 earlier syncs do not appear.
 
-.. Screenshot needed (EN + DE): Garmin data with the sync chart and an expanded entry, and the unsent-data charts.
+.. image:: image/Social/iOS/garmin/GarminDataSyncsEN.jpg
+   :width: 300px
+   :align: center
+   :alt: Garmin data with the sync chart of the last 7 days and the list of syncs with trigger and result
+
+.. only:: language_de
+
+   .. image:: image/DE/Social/iOS/garmin/GarminDataUnsentDE.jpg
+      :width: 300px
+      :align: center
+      :alt: Unsent data on this phone with one chart per sensor
 
 Overwrite Watch Configuration
 -------------------------------------------
@@ -857,12 +900,10 @@ day, and eight-hour views and tap a night for details. Nights are assigned to
 their start date. Missing data remain blank and incomplete sleep phases grey;
 neither should be treated as proof that no sleep occurred.
 
-.. only:: language_de
-
-   .. image:: image/DE/Social/iOS/garmin/SocialAdminGarminDebugSleep.jpg
-      :width: 300px
-      :align: center
-      :alt: Garmin sleep history with week/day/eight-hour views, nightly details, and sleep stages
+.. image:: image/Social/iOS/garmin/GarminAdminSleepEN.jpg
+   :width: 300px
+   :align: center
+   :alt: Garmin sleep history with week/day/eight-hour views, nightly details, and sleep stages
 
 Android provides **Garmin Settings** for sensor switches and sampling frequencies, **Garmin Live** for current values, and **Garmin Sleep Debug** for inspecting already synchronized sleep files from the last eight days. Sleep-debug results are not saved in JTrack or uploaded. Sensor names and some diagnostic controls remain in English in the German app.
 

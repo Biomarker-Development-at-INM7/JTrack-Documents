@@ -78,6 +78,17 @@ DIRECTIVES = {
     'image/Social/SocialAdminShared.jpg': 'Social/iOS/administrator/SocialAdminGeteilterModus.PNG',
     '_static/JDash_Garmin.png': 'JDash/studies/JDashWearablesDE.png',
     'image/JDash/JDashWearables.png': 'JDash/studies/JDashStudyCreateWearablesDE.png',
+
+    # iOS Garmin redesign (device card, Add device, admin tools)
+    'image/Social/iOS/garmin/SocialMainGarminOKEN.jpg': 'Social/iOS/garmin/SocialMainGarminOKDE.jpg',
+    'image/Social/iOS/garmin/GarminCardNotReachableEN.jpg': 'Social/iOS/garmin/GarminCardNotReachableDE.jpg',
+    'image/Social/iOS/garmin/GarminAddDeviceEN.jpg': 'Social/iOS/garmin/GarminAddDeviceDE.jpg',
+    'image/Social/iOS/garmin/GarminAdminDashboardEN.jpg': 'Social/iOS/garmin/GarminAdminDashboardDE.jpg',
+    'image/Social/iOS/garmin/GarminCheckStartEN.jpg': 'Social/iOS/garmin/GarminCheckStartDE.jpg',
+    'image/Social/iOS/garmin/GarminCheckStudySetupEN.jpg': 'Social/iOS/garmin/GarminCheckStudySetupDE.jpg',
+    'image/Social/iOS/garmin/GarminCheckLiveSensorsEN.jpg': 'Social/iOS/garmin/GarminCheckLiveSensorsDE.jpg',
+    'image/Social/iOS/garmin/GarminDataSyncsEN.jpg': 'Social/iOS/garmin/GarminDataSyncsDE.jpg',
+    'image/Social/iOS/garmin/GarminAdminSleepEN.jpg': 'Social/iOS/garmin/SocialAdminGarminDebugSleep.jpg',
 }
 # Raw HTML images must be copied explicitly; Sphinx does not collect their src.
 RAW = {
@@ -96,6 +107,7 @@ RAW = {
     '_static/GarminDashboardConfigAfterPairing.png': 'Social/iOS/garmin/SocialGarminConfigDE.PNG',
     '_static/GarminStart.png': 'Social/iOS/overview/SocialMenu1.jpg',
     '_static/GarminDashboardConnected.png': 'Social/iOS/garmin/SocialGarminDashboard.PNG',
+    '_static/GarminDashboardParticipantEN.jpg': 'Social/iOS/garmin/SocialGarminDashboardVivoactiveDE.jpg',
     '_static/GarminDashboardUnconnected.png': 'Social/iOS/garmin/SocialGarminEmpty.png',
     '_static/GarminDashboardConfig.png': 'Social/iOS/garmin/SocialAdminGarminDebugConfig.jpg',
     '_static/GarminDashboardAdvanced.png': 'Social/iOS/garmin/SocialAdminGarminDebugSDK.jpg',

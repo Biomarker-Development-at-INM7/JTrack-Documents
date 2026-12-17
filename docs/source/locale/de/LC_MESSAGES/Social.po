@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: JTrack 2.31 (11/26)\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 13:33+0100\n"
+"POT-Creation-Date: 2026-12-17 14:31+0100\n"
 "PO-Revision-Date: 2026-12-03 12:15+0000\n"
 "Last-Translator: JTrack documentation\n"
 "Language: de\n"
@@ -168,7 +168,7 @@ msgstr ""
 msgid "The app records the recognized state and when it changed."
 msgstr "Die App erfasst den erkannten Zustand und den Zeitpunkt seiner Änderung."
 
-#: Social.rst:75 Social.rst:1570
+#: Social.rst:75 Social.rst:1576
 msgid "Accelerometer"
 msgstr "Beschleunigungssensor"
 
@@ -192,7 +192,7 @@ msgstr ""
 "Die Apps verwenden die am besten geeignete verfügbare Hintergrund-API, damit eine laufende "
 "Aufgabe beim kurzen Wechsel zu einer anderen App fortgesetzt werden kann."
 
-#: Social.rst:82 Social.rst:1576
+#: Social.rst:82 Social.rst:1582
 msgid "Gyroscope"
 msgstr "Gyroskop"
 
@@ -208,7 +208,7 @@ msgstr ""
 "Rohe Gyroskopaufnahmen sind auf konfigurierte **Active-Labeling**-Aufgaben beschränkt und werden "
 "nicht passiv erfasst."
 
-#: Social.rst:88 Social.rst:1600
+#: Social.rst:88 Social.rst:1606
 msgid "Pedometer"
 msgstr "Schrittzähler"
 
@@ -265,7 +265,7 @@ msgstr ""
 "<social-permissions-android>` oder :ref:`iOS-Hinweisen <social-permissions-ios>`. Die gemeinsame "
 "Referenz :ref:`App-Berechtigungen <application-permissions>` erklärt die Zwecke."
 
-#: Social.rst:119 Social.rst:398 Social.rst:944
+#: Social.rst:119 Social.rst:398 Social.rst:950
 msgid "Active Labeling"
 msgstr "Active Labeling"
 
@@ -405,7 +405,7 @@ msgstr ""
 "Fehlerbehebung <social-troubleshooting-android>`. Das Studienteam kann den Dateneingang im :ref"
 ":`JDash-Compliance-Monitoring <jdash-compliance-monitoring>` prüfen."
 
-#: Social.rst:211 Social.rst:788
+#: Social.rst:211 Social.rst:794
 msgid "Permissions"
 msgstr "Berechtigungen"
 
@@ -957,7 +957,7 @@ msgstr "pic1"
 msgid "pic2"
 msgstr "pic2"
 
-#: Social.rst:572 Social.rst:1182
+#: Social.rst:572 Social.rst:1188
 msgid "Administrator Tools"
 msgstr "Administrationswerkzeuge"
 
@@ -1071,7 +1071,7 @@ msgstr ""
 "radius:12px\">\n"
 "</div>"
 
-#: Social.rst:612 Social.rst:1434
+#: Social.rst:612 Social.rst:1440
 msgid "Troubleshooting"
 msgstr "Fehlerbehebung"
 
@@ -1239,19 +1239,20 @@ msgstr ""
 "den drei Punkten. **Einrichtung prüfen** kann auf einen noch nicht eingerichteten Bestandteil wie"
 " den Bluetooth-Beacon hinweisen; das Ausblenden der Erinnerung schließt die Einrichtung nicht ab."
 
-#: Social.rst:719
+# | msgid "Main screen with connected Garmin watch and Record activity button"
+#: Social.rst:719 Social.rst:727
+msgid "Main screen with a Garmin device card showing Everything OK and the Record activity button"
+msgstr "Hauptbildschirm mit Garmin-Gerätekarte „Alles in Ordnung“ und „Aktivität aufzeichnen“"
+
+#: Social.rst:725
 msgid "|mainReady| |mainSetup|"
 msgstr "|mainReady| |mainSetup|"
 
-#: Social.rst:721
-msgid "Main screen with connected Garmin watch and Record activity button"
-msgstr "Hauptbildschirm mit verbundener Garmin-Uhr und Aktivität aufzeichnen"
-
-#: Social.rst:725
+#: Social.rst:731
 msgid "Main screen with incomplete Bluetooth beacon setup and reminder choices"
 msgstr "Hauptbildschirm mit unvollständiger Bluetooth-Beacon-Einrichtung und Erinnerungsoptionen"
 
-#: Social.rst:729
+#: Social.rst:735
 msgid ""
 "Open the main menu to check the **Subject ID**, enrollment date, current study day, and remaining"
 " days. **App language** changes the app language independently of this documentation. **Info** "
@@ -1264,7 +1265,7 @@ msgstr ""
 "aktivierten Sensoren. Tippen Sie für Erläuterungen auf einen Sensor. Technische Wearable-Namen "
 "wie ``HEART_RATE`` können englisch bleiben."
 
-#: Social.rst:737
+#: Social.rst:743
 msgid ""
 "iOS study menu with participant ID, enrollment date, study progress, Garmin, and active sensor "
 "data"
@@ -1272,27 +1273,27 @@ msgstr ""
 "iOS-Studienmenü mit Teilnehmer-ID, Beitrittsdatum, Studienfortschritt, Garmin und aktiven "
 "Sensordaten"
 
-#: Social.rst:744
+#: Social.rst:750
 msgid "|infoGeneral| |infoSensors| |infoWearables|"
 msgstr "|infoGeneral| |infoSensors| |infoWearables|"
 
-#: Social.rst:746
+#: Social.rst:752
 msgid "Info view with app version and study-specific recording information"
 msgstr "Infoansicht mit App-Version und studienspezifischen Aufzeichnungshinweisen"
 
-#: Social.rst:750
+#: Social.rst:756
 msgid "Enabled smartphone sensors with links to their explanations"
 msgstr "Aktivierte Smartphone-Sensoren mit Verweisen zu ihren Erläuterungen"
 
-#: Social.rst:754
+#: Social.rst:760
 msgid "Enabled wearable sensors shown by their technical names"
 msgstr "Aktivierte Wearable-Sensoren mit technischen Bezeichnungen"
 
-#: Social.rst:759
+#: Social.rst:765
 msgid "Bluetooth Beacon (When Configured)"
 msgstr "Bluetooth-Beacon (falls konfiguriert)"
 
-#: Social.rst:761
+#: Social.rst:767
 msgid ""
 "If the study uses a **Bluetooth beacon**, open its entry in the main menu. Select the model "
 "supplied by the study team, place the beacon next to the phone, and tap **Search beacon**. Select"
@@ -1305,7 +1306,7 @@ msgstr ""
 "Geräte in der Nähe können angezeigt werden. Lassen Sie den Beacon gemäß den Anweisungen des "
 "Studienteams zu Hause und Bluetooth eingeschaltet."
 
-#: Social.rst:767
+#: Social.rst:773
 msgid ""
 "If the beacon is not found, use the on-screen help. For the illustrated Accent Systems iBKS105, "
 "the app suggests removing and reinserting the battery before searching again. Follow the "
@@ -1318,7 +1319,7 @@ msgstr ""
 "**Später erinnern** und **Nicht mehr erinnern** steuern Erinnerungen; keine der Optionen "
 "bestätigt eine erfolgreiche Einrichtung oder einen aktuellen Empfang."
 
-#: Social.rst:773
+#: Social.rst:779
 msgid ""
 "The app records the beacon connection state approximately every **15 minutes** when iOS permits "
 "execution. Missed observations remain gaps. A saved pairing or a **Waiting for Bluetooth beacon**"
@@ -1330,13 +1331,13 @@ msgstr ""
 "**Warten auf Bluetooth-Beacon** allein belegt keinen aktuellen Empfang; prüfen Sie den Zeitpunkt "
 "**Zuletzt gesehen**, sofern er angezeigt wird."
 
-#: Social.rst:780
+#: Social.rst:786
 msgid ""
 "Bluetooth beacon setup with model selection, Search beacon, troubleshooting help, and reminder "
 "control"
 msgstr "Bluetooth-Beacon-Einrichtung mit Modellauswahl, Beacon suchen, Hilfestellung und Erinnerungsoption"
 
-#: Social.rst:790
+#: Social.rst:796
 msgid ""
 "Allow the permissions requested for the sensors enabled in your :ref:`study configuration <jdash-"
 "studies>`. Follow only the prompts relevant to your study. The :ref:`Application Permissions "
@@ -1346,11 +1347,11 @@ msgstr ""
 "Sensoren. Folgen Sie nur relevanten Abfragen. :ref:`App-Berechtigungen <application-permissions>`"
 " erklärt die Zwecke."
 
-#: Social.rst:798
+#: Social.rst:804
 msgid "Permission Check"
 msgstr "Berechtigungsprüfung"
 
-#: Social.rst:800
+#: Social.rst:806
 msgid ""
 "Open the main menu and choose **Check Permissions** to review the permissions expected for your "
 "study. If a required permission is missing, follow the app's instructions to open iOS Settings "
@@ -1362,11 +1363,11 @@ msgstr ""
 "prüfen Sie erneut. Dies prüft die Autorisierung; tatsächliche Datenverfügbarkeit prüfen Sie im "
 ":ref:`Debugger <social-debugging-ios>`."
 
-#: Social.rst:806
+#: Social.rst:812
 msgid "Checking for expected Permissions and pointing to iOS Settings if anything is missing"
 msgstr "Prüfung erwarteter Berechtigungen mit Verweis auf iOS-Einstellungen bei fehlendem Zugriff"
 
-#: Social.rst:811
+#: Social.rst:817
 msgid ""
 "The result distinguishes granted permissions from those **not yet requested**. For example, **All"
 " permissions granted** can appear alongside **Not yet requested: Microphone**. This does not mean"
@@ -1379,18 +1380,18 @@ msgstr ""
 "Bewerten Sie das Ergebnis anhand der angeforderten Studiensensoren, nicht als Freigabe jedes "
 "möglichen Sensors."
 
-#: Social.rst:817
+#: Social.rst:823
 msgid "Permission Check result showing All permissions granted and Microphone not yet requested"
 msgstr "Berechtigungsprüfung mit Alle Berechtigungen erteilt und Fertig"
 
-#: Social.rst:824
+#: Social.rst:830
 msgid "Activity and Bluetooth"
 msgstr "Aktivität und Bluetooth"
 
 # | msgid "" "Allow the requested motion/activity access for activity measurements. If your study uses
 # a
 # | " "wearable, allow Bluetooth access so the phone can communicate with it."
-#: Social.rst:826
+#: Social.rst:832
 msgid ""
 "Allow the requested motion/activity access for activity measurements. If your study uses a "
 "wearable or Bluetooth beacon, allow Bluetooth access so the phone can communicate with the "
@@ -1401,24 +1402,24 @@ msgstr ""
 "Bluetooth, damit das Telefon mit dem konfigurierten Gerät kommunizieren kann. Diese Berechtigung "
 "ist von der SensorKit-Autorisierung für Forschungsdaten getrennt."
 
-#: Social.rst:831
+#: Social.rst:837
 msgid "|act|  |bt|"
 msgstr "|act|  |bt|"
 
-#: Social.rst:833
+#: Social.rst:839
 msgid "iOS motion and fitness permission prompt for JTrack Social"
 msgstr "iOS-Bewegungs- und Fitnessabfrage für JTrack Social"
 
-#: Social.rst:837
+#: Social.rst:843
 msgid "iOS Bluetooth permission prompt for connecting to wearable devices"
 msgstr "iOS-Bluetooth-Abfrage zur Wearable-Verbindung"
 
 # | msgid "Bluetooth Beacon (When Configured)"
-#: Social.rst:843
+#: Social.rst:849
 msgid "Location Access (When Configured)"
 msgstr "Standortzugriff (wenn konfiguriert)"
 
-#: Social.rst:845
+#: Social.rst:851
 msgid ""
 "If location recording is enabled for the study, choose **Allow While Using App** in the first "
 "location prompt. For collection outside the foreground, follow the later prompt to change access "
@@ -1431,7 +1432,7 @@ msgstr ""
 "Berechtigungsprüfung in der App. Ein Zugriff nur während der App-Nutzung erlaubt keinen "
 "Standortzugriff im Hintergrund."
 
-#: Social.rst:851
+#: Social.rst:857
 msgid ""
 "The prompt explains that location is stored relative to an origin and that longitude is randomly "
 "shifted on the device. Interpret movement relative to that origin rather than treating shifted "
@@ -1441,23 +1442,23 @@ msgstr ""
 "Längengrad auf dem Gerät zufällig verschoben wird. Interpretieren Sie Bewegungen relativ zu "
 "diesem Ursprung und behandeln Sie verschobene Koordinaten nicht als reale Kartenpositionen."
 
-#: Social.rst:857
+#: Social.rst:863
 msgid "|locationInitial| |locationBackground|"
 msgstr "|locationInitial| |locationBackground|"
 
-#: Social.rst:859
+#: Social.rst:865
 msgid "Initial location permission request with Allow While Using App"
 msgstr "Erste Standortabfrage mit Beim Verwenden der App erlauben"
 
-#: Social.rst:863
+#: Social.rst:869
 msgid "Follow-up location request offering a change to Always Allow"
 msgstr "Nachfolgende Standortabfrage mit In „Immer erlauben“ ändern"
 
-#: Social.rst:869
+#: Social.rst:875
 msgid "SensorKit Authorization"
 msgstr "SensorKit-Autorisierung"
 
-#: Social.rst:873
+#: Social.rst:879
 msgid ""
 "**For study investigators:** publications using SensorKit data should acknowledge Apple "
 "SensorKit. See :ref:`Acknowledging SensorKit in Publications <sensorkit-publications>` for "
@@ -1467,11 +1468,11 @@ msgstr ""
 "erwähnen. Formulierungsvorschläge und Vertragsprüfung siehe :ref:`SensorKit in Publikationen "
 "erwähnen <sensorkit-publications>`."
 
-#: Social.rst:877
+#: Social.rst:883
 msgid "If the study requests SensorKit access, complete the research-data request:"
 msgstr "Falls die Studie SensorKit anfordert, führen Sie die Forschungsdatenanfrage durch:"
 
-#: Social.rst:879
+#: Social.rst:885
 msgid ""
 "Read **Research Sensor & Usage Data Request**, including the research purpose, and tap **Review "
 "Request**."
@@ -1479,14 +1480,14 @@ msgstr ""
 "Lesen Sie **Research Sensor & Usage Data Request** einschließlich Forschungszweck und tippen Sie "
 "auf **Review Request**."
 
-#: Social.rst:882
+#: Social.rst:888
 msgid "Research Sensor and Usage Data Request with the Review Request button"
 msgstr "Forschungsdatenanfrage mit Review Request"
 
 # | msgid "" "Review the requested data category and its explanation. The example shows **Motion**.
 # Tap
 # | **Allow" " Collection & Sharing** to authorize it for the study."
-#: Social.rst:887
+#: Social.rst:893
 msgid ""
 "Review each requested data category and its explanation. Tap **Allow Collection & Sharing** to "
 "authorize the category for the study."
@@ -1495,11 +1496,11 @@ msgstr ""
 "Teilen erlauben**, um die Kategorie für die Studie zu autorisieren."
 
 # | msgid "Motion research-data explanation with Allow Collection and Sharing"
-#: Social.rst:890
+#: Social.rst:896
 msgid "Research-data category authorization with Allow Collection and Sharing"
 msgstr "Autorisierung einer Forschungsdatenkategorie mit Erfassen & Teilen erlauben"
 
-#: Social.rst:895
+#: Social.rst:901
 msgid ""
 "On **Authorisation Review**, check the categories listed as authorized, then tap **Done**. The "
 "German example lists device usage, phone usage, and wrist detection; the categories shown depend "
@@ -1510,11 +1511,11 @@ msgstr ""
 "Handgelenk; die angezeigten Kategorien hängen von der Studie ab."
 
 # | msgid "Authorisation Review showing Motion access granted and the Done button"
-#: Social.rst:899
+#: Social.rst:905
 msgid "Authorisation Review listing granted research-data categories and the Done button"
 msgstr "Autorisierungsüberprüfung mit erlaubten Forschungsdatenkategorien und Fertig"
 
-#: Social.rst:906
+#: Social.rst:912
 msgid ""
 "The requested categories and wording depend on the study and iOS version. Follow the prompts on "
 "your device. If you cancel or deny a permission, tell the study team so they can help check the "
@@ -1524,7 +1525,7 @@ msgstr ""
 "Abbruch oder Ablehnung informieren Sie das Studienteam zur Einrichtungsprüfung. Android-"
 "Nutzungszugriff und Akkuoptimierung gelten nicht für iOS."
 
-#: Social.rst:914
+#: Social.rst:920
 msgid "Status Reports via Mobile Data"
 msgstr "Statusberichte über mobile Daten"
 
@@ -1541,7 +1542,7 @@ msgstr "Statusberichte über mobile Daten"
 # | to " "Wi-Fi, you can choose **Enable** in the mobile-data prompt so these reports can still be
 # sent.
 # | " "Choose **Cancel** to leave reports waiting for Wi-Fi."
-#: Social.rst:916
+#: Social.rst:922
 msgid ""
 "JTrack Social sends :ref:`technical status reports <social-weekly-status-report>` to help the "
 "study team check enabled sensors, permissions, and pending data. If the phone rarely connects to "
@@ -1558,7 +1559,7 @@ msgstr ""
 # | msgid "Mobile Data consent prompt for weekly technical status reports, separate from measurement
 # | uploads"
 # | msgid "Mobile Data consent prompt for technical status reports, separate from measurement uploads"
-#: Social.rst:923
+#: Social.rst:929
 msgid "Mobile-data choice for technical status reports, separate from measurement uploads"
 msgstr "Auswahl mobiler Daten für technische Statusberichte, getrennt von Messdaten-Uploads"
 
@@ -1568,7 +1569,7 @@ msgstr "Auswahl mobiler Daten für technische Statusberichte, getrennt von Messd
 # choice
 # | does **not**" " authorize measurement uploads over mobile data. You can review the choice under
 # | **Administration" " → General → Weekly status via mobile data**."
-#: Social.rst:928
+#: Social.rst:934
 msgid ""
 "The current app describes status reports as **less than 1 MB per report**, with regular reports "
 "every **three days**. Older versions of the prompt may still refer to the previous weekly "
@@ -1589,13 +1590,13 @@ msgstr ""
 
 # | msgid "" "For the report contents and sending schedule, see :ref:`Weekly technical status report
 # | <social-" "weekly-status-report>`."
-#: Social.rst:938
+#: Social.rst:944
 msgid ""
 "For the report contents and sending schedule, see :ref:`Technical Status Report <social-weekly-"
 "status-report>`."
 msgstr "Inhalt und Sendeplan siehe :ref:`Technischer Statusbericht <social-weekly-status-report>`."
 
-#: Social.rst:946
+#: Social.rst:952
 msgid ""
 "On iOS, Active Labeling is available from the main view when enabled in the :ref:`study "
 "configuration <active-tracking>`. The shared :ref:`Active Labeling overview <social-active-"
@@ -1605,81 +1606,81 @@ msgstr ""
 ":ref:`Studienkonfiguration <active-tracking>` aktiviert. Die gemeinsame :ref:`Active-Labeling-"
 "Übersicht <social-active-labeling>` beschreibt Daten und Upload."
 
-#: Social.rst:952
+#: Social.rst:958
 msgid "Participant Flow"
 msgstr "Teilnahmeablauf"
 
-#: Social.rst:954
+#: Social.rst:960
 msgid "Participants can:"
 msgstr "Teilnehmende können:"
 
-#: Social.rst:956
+#: Social.rst:962
 msgid "Select a predefined task using autocomplete or enter one manually."
 msgstr "Eine vordefinierte Aufgabe per Autovervollständigung wählen oder manuell eingeben."
 
-#: Social.rst:957
+#: Social.rst:963
 msgid "Review the task instructions."
 msgstr "Anweisungen lesen."
 
-#: Social.rst:958
+#: Social.rst:964
 msgid "Adjust the duration if needed."
 msgstr "Bei Bedarf die Dauer anpassen."
 
-#: Social.rst:959
+#: Social.rst:965
 msgid "Start the task."
 msgstr "Die Aufgabe starten."
 
-#: Social.rst:960
+#: Social.rst:966
 msgid "Wait through the short countdown before data recording begins."
 msgstr "Den kurzen Countdown vor Aufnahmebeginn abwarten."
 
-#: Social.rst:961
+#: Social.rst:967
 msgid "Perform the task while the selected sensors run in the background."
 msgstr "Die Aufgabe ausführen, während die gewählten Sensoren im Hintergrund laufen."
 
-#: Social.rst:962
+#: Social.rst:968
 msgid "Let the task stop automatically or stop it manually."
 msgstr "Die Aufgabe automatisch oder manuell beenden."
 
-#: Social.rst:967
+#: Social.rst:973
 msgid "|iosTask|  |iosPrep|"
 msgstr "|iosTask|  |iosPrep|"
 
 # | msgid "iOS"
-#: Social.rst:969
+#: Social.rst:975
 msgid "iosTask"
 msgstr "iosTask"
 
 # | msgid "iOS"
-#: Social.rst:972
+#: Social.rst:978
 msgid "iosPrep"
 msgstr "iosPrep"
 
-#: Social.rst:975
+#: Social.rst:981
 msgid "The app logs:"
 msgstr "Die App protokolliert:"
 
-#: Social.rst:977
+#: Social.rst:983
 msgid "Task name"
 msgstr "Aufgabenname"
 
-#: Social.rst:978
+#: Social.rst:984
 msgid "Timestamp"
 msgstr "Zeitstempel"
 
-#: Social.rst:979
+#: Social.rst:985
 msgid "Duration"
 msgstr "Dauer"
 
-#: Social.rst:980
+#: Social.rst:986
 msgid "Sensor data during the session"
 msgstr "Sensordaten der Sitzung"
 
-#: Social.rst:985
+#: Social.rst:991
 msgid "Data collection and transfer on iOS"
 msgstr "Datenerfassung und Übertragung unter iOS"
 
-#: Social.rst:987
+#: Social.rst:993
 msgid ""
 "JTrack Social distinguishes between collecting measurements, storing them on the phone, and "
 "sending them to the study server. Data can therefore be present on the phone even when no recent "
@@ -1690,11 +1691,11 @@ msgstr ""
 " bereits auf dem Smartphone liegen, obwohl kein aktueller Upload sichtbar ist. Die Erfassung "
 "hängt von Konfiguration, Berechtigungen, Datenquelle und iOS-Ausführungszeit ab."
 
-#: Social.rst:994
+#: Social.rst:1000
 msgid "Passive collection and automatic uploads"
 msgstr "Passive Erfassung und automatische Uploads"
 
-#: Social.rst:996
+#: Social.rst:1002
 msgid ""
 "Passive sensors collect or retrieve data without starting an active-labeling session. Only "
 "sensors enabled for the study are used. Depending on the sensor, data arrive through callbacks or"
@@ -1707,11 +1708,11 @@ msgstr ""
 "Wearable-Synchronisierung ist getrennt: Der Abruf von Garmin zum Smartphone lädt noch nichts zum "
 "Server hoch."
 
-#: Social.rst:1002
+#: Social.rst:1008
 msgid "The upload policy distinguishes between high-frequency measurements and other passive data:"
 msgstr "Die Upload-Regeln unterscheiden hochfrequente und andere passive Daten:"
 
-#: Social.rst:1005
+#: Social.rst:1011
 msgid ""
 "High-frequency streams configured in Hz use batches of up to **2,500 data points**. A final batch"
 " can contain fewer points when pending data are drained, for example during an explicit upload."
@@ -1719,7 +1720,7 @@ msgstr ""
 "In Hz konfigurierte hochfrequente Ströme verwenden Pakete bis **2.500 Datenpunkte**. Das letzte "
 "Paket kann beim vollständigen Versand, etwa durch manuellen Upload, kleiner sein."
 
-#: Social.rst:1008
+#: Social.rst:1014
 msgid ""
 "Other passive streams become eligible for automatic upload when **1,000 data points** are "
 "pending, or when no successful upload for that stream has occurred on the current local calendar "
@@ -1731,7 +1732,7 @@ msgstr ""
 "was zuerst eintritt. Anfragen enthalten bis **1.000 Datenpunkte**, zuletzt gegebenenfalls "
 "weniger."
 
-#: Social.rst:1013
+#: Social.rst:1019
 msgid ""
 "A stream with no previous successful upload can send a smaller initial batch. Empty streams do "
 "not generate measurement uploads."
@@ -1739,7 +1740,7 @@ msgstr ""
 "Ohne vorherigen erfolgreichen Upload kann ein kleineres erstes Paket gesendet werden. Leere "
 "Ströme erzeugen keine Messdaten-Uploads."
 
-#: Social.rst:1016
+#: Social.rst:1022
 msgid ""
 "The daily check is an upload-scheduling rule, not a requirement that each file contains exactly "
 "one day's measurements. A backlog may span several measurement days and require multiple "
@@ -1750,7 +1751,7 @@ msgstr ""
 "Rückstände können mehrere Tage und Anfragen umfassen. Die Berechtigung zum Versand wird je Sensor"
 "-/Wearable-Strom geprüft; kleine Ströme sollen nicht auf andere warten müssen."
 
-#: Social.rst:1024
+#: Social.rst:1030
 msgid ""
 "Automatic uploads are attempted when the app has an execution opportunity and an allowed network "
 "connection. iOS controls background execution, so JTrack cannot guarantee an upload every day or "
@@ -1762,7 +1763,7 @@ msgstr ""
 " Netzwerk, unerreichbarer Server oder zu wenig Laufzeit können den Versand verschieben. Daten "
 "bleiben für spätere Versuche erhalten."
 
-#: Social.rst:1030
+#: Social.rst:1036
 msgid ""
 "Manual synchronization can send pending data without waiting for the normal automatic-upload "
 "threshold. Upload batch sizes describe the number of stored records, not the sampling frequency, "
@@ -1773,11 +1774,11 @@ msgstr ""
 "Datensatzanzahlen, keine Abtastfrequenzen, Dateigrößen oder Aufnahmedauern. Audio wird als "
 "Aufnahmedatei und nicht als numerisches Sensorpaket behandelt."
 
-#: Social.rst:1037
+#: Social.rst:1043
 msgid "Active labeling and delayed SensorKit data"
 msgstr "Active Labeling und verzögerte SensorKit-Daten"
 
-#: Social.rst:1039
+#: Social.rst:1045
 msgid ""
 "Active labeling associates measurements with a defined task, time interval, study, and subject. "
 "Only the active sensors configured for that study are used. Direct recordings can already be "
@@ -1787,7 +1788,7 @@ msgstr ""
 "konfigurierte aktive Sensoren werden verwendet. Direkte Aufnahmen können lokal vorliegen, bevor "
 "ergänzende SensorKit-Daten verfügbar sind."
 
-#: Social.rst:1044
+#: Social.rst:1050
 msgid ""
 "For enabled accelerometer and gyroscope streams, SensorKit can supplement the direct recordings. "
 "The Active Sensor Data view provides the session-specific fetch workflow, normally **48 to 167 "
@@ -1800,11 +1801,11 @@ msgstr ""
 "nach Aufgabenende**. Dies ist das Abruffenster der App, keine Garantie für aufgezeichnete oder "
 "zurückgelieferte Daten. Abruf und Serverversand sind getrennte Vorgänge."
 
-#: Social.rst:1051
+#: Social.rst:1057
 msgid "The session controls have distinct purposes:"
 msgstr "Sitzungsfunktionen haben unterschiedliche Zwecke:"
 
-#: Social.rst:1053
+#: Social.rst:1059
 msgid ""
 "**Load SensorKit data** retrieves available supplementary data for the session. Repeated fetches "
 "merge new samples without intentionally duplicating samples already retained or acknowledged as "
@@ -1814,7 +1815,7 @@ msgstr ""
 "ohne bereits behaltene oder als gesendet bestätigte Werte absichtlich zu duplizieren. Eine "
 "Wartezeit kann erneuten Abruf vorübergehend sperren."
 
-#: Social.rst:1057
+#: Social.rst:1063
 msgid ""
 "**Send and delete** uploads the session's pending data and removes the successfully transferred "
 "local measurement data. A loading indicator remains visible while this operation is running. A "
@@ -1824,7 +1825,7 @@ msgstr ""
 "lokale Messwerte. Währenddessen bleibt eine Ladeanzeige sichtbar. Ein fehlgeschlagener Vorgang "
 "darf nicht als abgeschlossene Übertragung gelten."
 
-#: Social.rst:1061
+#: Social.rst:1067
 msgid ""
 "**Wrap data collection** moves the session to the finished section. It does not itself send or "
 "delete measurements. Reopening is time-limited; in Shared Phone Mode it also requires that the "
@@ -1834,7 +1835,7 @@ msgstr ""
 "selbst keine Messwerte. Wiederöffnen ist zeitlich begrenzt und erfordert im gemeinsamen Modus, "
 "dass die Person nicht ausgetreten ist."
 
-#: Social.rst:1065
+#: Social.rst:1071
 msgid ""
 "In ordinary single-subject operation, enabled upload paths can transfer pending recordings "
 "automatically. Shared Phone Mode deliberately differs: active recordings are retained for local "
@@ -1848,7 +1849,7 @@ msgstr ""
 "ausstehenden Daten über das Dashboard. Uploads werden auch bei mehreren Personen nach Person und "
 "Sensor getrennt vorbereitet."
 
-#: Social.rst:1072
+#: Social.rst:1078
 msgid ""
 "In Shared Phone Mode, local quality-control plots can display direct and SensorKit measurements "
 "together. These plots support review but do not certify complete data coverage. Participant-"
@@ -1858,7 +1859,7 @@ msgstr ""
 "unterstützen die Prüfung, bestätigen aber keine Vollständigkeit. In der Teilnehmeransicht werden "
 "sie nicht als Verhaltensrückmeldung gezeigt."
 
-#: Social.rst:1078
+#: Social.rst:1084
 msgid "Network access and local retention"
 msgstr "Netzwerkzugriff und lokale Aufbewahrung"
 
@@ -1867,7 +1868,7 @@ msgstr "Netzwerkzugriff und lokale Aufbewahrung"
 # | data " "for regular data sending and for leaving a study with its final upload. Permission to send
 # | weekly" " status reports over mobile data does **not** authorize measurement uploads over mobile
 # | data."
-#: Social.rst:1080
+#: Social.rst:1086
 msgid ""
 "Measurement uploads normally require **Wi-Fi**. Administrators can separately allow mobile data "
 "for regular data sending and for leaving a study with its final upload. Permission to send "
@@ -1878,7 +1879,7 @@ msgstr ""
 " regulären Versand und Studienaustritt mit letztem Upload erlauben. Die Freigabe technischer "
 "Statusberichte per Mobilfunk erlaubt **keine** Messdaten-Uploads."
 
-#: Social.rst:1085
+#: Social.rst:1091
 msgid ""
 "Records are removed from the pending upload queue only after a successful server response. If "
 "sending fails, unacknowledged data remain pending. A lost server response can still cause a retry"
@@ -1888,7 +1889,7 @@ msgstr ""
 "Fehlern bleiben unbestätigte Daten ausstehend. Eine verlorene Antwort kann zur Wiederholung einer"
 " bereits empfangenen Anfrage führen; eine exakt einmalige Zustellung ist nicht garantiert."
 
-#: Social.rst:1090
+#: Social.rst:1096
 msgid ""
 "Some data have additional local-history requirements. Garmin sleep and homeBeacon history are "
 "retained locally for administrative review, with sent state used to exclude acknowledged records "
@@ -1903,11 +1904,11 @@ msgstr ""
 "Abruf bei Personenwechseln. Aufbewahrung und Bereinigung hängen somit von Datentyp und Ablauf ab;"
 " nicht jeder Upload löscht alle lokalen Daten."
 
-#: Social.rst:1101
+#: Social.rst:1107
 msgid "Study End and Final SensorKit Retrieval"
 msgstr "Studienende und abschließender SensorKit-Abruf"
 
-#: Social.rst:1103
+#: Social.rst:1109
 msgid ""
 "When the configured study duration ends, new recordings stop. The main screen can show "
 "**Recording finished — waiting for final SensorKit data** while delayed SensorKit batches become "
@@ -1922,12 +1923,12 @@ msgstr ""
 "unterscheidet sich vom 48–167-Stunden-Abruffenster aktiver Sitzungen und bestätigt allein keinen "
 "vollständigen Servereingang."
 
-#: Social.rst:1112
+#: Social.rst:1118
 msgid "Recording finished screen waiting for final SensorKit data with a connected Garmin card"
 msgstr "Aufzeichnungsende mit Warten auf finale SensorKit-Daten und verbundener Garmin-Uhr"
 
 # | msgid "Weekly technical status report"
-#: Social.rst:1120
+#: Social.rst:1126
 msgid "Technical Status Report"
 msgstr "Technischer Statusbericht"
 
@@ -1936,7 +1937,7 @@ msgstr "Technischer Statusbericht"
 # | when seven days " "have elapsed since the previous successful report. A changed push-notification
 # | token or an " "explicit status update can trigger an earlier report. A failed report does not
 # | advance its " "successful-send timestamp."
-#: Social.rst:1122
+#: Social.rst:1128
 msgid ""
 "In addition to measurements, the app sends a technical status report using the ``update_user`` "
 "endpoint. A report becomes due when no successful report has been sent yet or when three days "
@@ -1952,19 +1953,19 @@ msgstr ""
 
 # | msgid "Mobile Data consent prompt for weekly technical status reports, separate from measurement
 # | uploads"
-#: Social.rst:1129
+#: Social.rst:1135
 msgid "Mobile Data consent prompt for technical status reports, separate from measurement uploads"
 msgstr "Mobilfunkeinstellung für technische Statusberichte, getrennt von Messdaten-Uploads"
 
-#: Social.rst:1134
+#: Social.rst:1140
 msgid "The report includes:"
 msgstr "Der Bericht enthält:"
 
-#: Social.rst:1136
+#: Social.rst:1142
 msgid "``sensorStates``: the effective sensor configuration reported by the app."
 msgstr "``sensorStates``: Die von der App gemeldete wirksame Sensorkonfiguration."
 
-#: Social.rst:1137
+#: Social.rst:1143
 msgid ""
 "``pendingData``: pending-data counts for the relevant enabled sensors and wearable streams. These"
 " describe unsent data, not all historical data retained on the phone. An unavailable count must "
@@ -1974,7 +1975,7 @@ msgstr ""
 "ungesendete, nicht alle lokal behaltenen historischen Daten. Nicht verfügbare Anzahlen dürfen "
 "nicht als null interpretiert werden."
 
-#: Social.rst:1140
+#: Social.rst:1146
 msgid ""
 "``permissionStates``: ``permissionGranted``, ``permissionUnknown``, and ``permissionsCheckedAt`` "
 "(Unix milliseconds). These are read-only permission checks; creating a report does not request "
@@ -1984,7 +1985,7 @@ msgstr ""
 "(Unix-Millisekunden). Die Prüfungen sind nur lesend; die Berichtserstellung fordert keine neuen "
 "Systemberechtigungen an."
 
-#: Social.rst:1143
+#: Social.rst:1149
 msgid ""
 "``connectedWifi``: whether the phone was using Wi-Fi when the report was created. This is not a "
 "server-reachability test or a network-usage history."
@@ -1992,7 +1993,7 @@ msgstr ""
 "``connectedWifi``: Ob das Smartphone bei Berichtserstellung WLAN verwendete. Dies ist weder ein "
 "Server-Erreichbarkeitstest noch eine Netzwerkhistorie."
 
-#: Social.rst:1145
+#: Social.rst:1151
 msgid ""
 "Study, subject and device identifiers, app version, device model, shared-admin status, and the "
 "notification token when available."
@@ -2000,7 +2001,7 @@ msgstr ""
 "Studien-, Teilnehmer- und Gerätekennungen, App-Version, Gerätemodell, gemeinsamer Adminstatus und"
 " gegebenenfalls Mitteilungstoken."
 
-#: Social.rst:1150
+#: Social.rst:1156
 msgid ""
 "The report contains no sensor measurements or audio recordings. However, it contains identifiers "
 "and is linked to study participation: it is **not anonymous**. It is intended to support study "
@@ -2010,7 +2011,7 @@ msgstr ""
 "der Teilnahme verknüpft: Er ist **nicht anonym**. Er dient Studienbetrieb und technischem "
 "Support."
 
-#: Social.rst:1154
+#: Social.rst:1160
 msgid ""
 "An enabled sensor is not necessarily authorized or delivering data. Likewise, absence from "
 "``permissionGranted`` does not by itself establish that a person explicitly denied permission. "
@@ -2030,7 +2031,7 @@ msgstr ""
 # | " "for Wi-Fi. Granting it permits only the technical report to use mobile data; it does not enable
 # "
 # | "sensor uploads."
-#: Social.rst:1160
+#: Social.rst:1166
 msgid ""
 "The mobile-data question for status reports is presented only after enrollment and after the "
 "app's sensor-permission sequence has finished. Already-enrolled users who have not made this "
@@ -2043,7 +2044,7 @@ msgstr ""
 "erhalten. Ohne Zustimmung warten Berichte auf WLAN. Die Freigabe gilt nur für technische "
 "Berichte, nicht für Sensor-Uploads."
 
-#: Social.rst:1166
+#: Social.rst:1172
 msgid ""
 "The current settings screen states that each status report uses **less than 1 MB** and that "
 "regular reports are sent **every three days**. Older screenshots may still show the previous "
@@ -2054,7 +2055,7 @@ msgstr ""
 "Berichte **alle drei Tage**. Ältere Screenshots können noch den früheren Wochenrhythmus zeigen. "
 "Die Schätzung betrifft Statusberichte, nicht Messdaten-Uploads oder den gesamten Netzwerkverkehr."
 
-#: Social.rst:1171
+#: Social.rst:1177
 msgid ""
 "Shared Phone Mode sends status reports separately for enrolled profiles, including the shared "
 "administrator. Configuration and pending-data counts are associated with the respective subject; "
@@ -2068,7 +2069,7 @@ msgstr ""
 "Empfangsbestätigung. Endet die Hintergrundzeit vorzeitig, bleiben übrige Berichte für spätere "
 "Gelegenheiten fällig."
 
-#: Social.rst:1184
+#: Social.rst:1190
 msgid ""
 "Open **Administration** from the iOS app menu to access the protected tools used by study staff. "
 "Use them to check device settings, investigate missing recordings, and report the phone's sensor "
@@ -2078,7 +2079,7 @@ msgstr ""
 "Geräteeinstellungen, untersuchen Sie fehlende Aufnahmen und melden Sie den Sensorzustand an den "
 "Server."
 
-#: Social.rst:1190
+#: Social.rst:1196
 msgid ""
 "The administrator access code is provided to study investigators on request. Contact :ref:`our "
 "team <contact-us>` to request it."
@@ -2086,15 +2087,15 @@ msgstr ""
 "Studienverantwortliche erhalten den Administratorcode auf Anfrage. Fordern Sie ihn bei "
 ":ref:`unserem Team <contact-us>` an."
 
-#: Social.rst:1193
+#: Social.rst:1199
 msgid "iOS Admin Tools menu with General, Debugging, and Send sensor states"
 msgstr "iOS-Admin-Tools mit Allgemein, Debugger, Garmin Debug und Sensorstatus senden"
 
-#: Social.rst:1198
+#: Social.rst:1204
 msgid "**Help & documentation:** open the documentation from the Admin Tools menu."
 msgstr "**Help & documentation:** Öffnet die Dokumentation aus dem Administrationsmenü."
 
-#: Social.rst:1199
+#: Social.rst:1205
 msgid ""
 "**General:** inspect the enrolled user and device, recording frequency, upload settings, and "
 "enabled sensor services."
@@ -2102,7 +2103,7 @@ msgstr ""
 "**General:** Prüft angemeldete Person und Gerät, Aufnahmefrequenz, Upload-Einstellungen und "
 "aktivierte Sensordienste."
 
-#: Social.rst:1201
+#: Social.rst:1207
 msgid ""
 "**Debugging:** inspect live hardware readings or available historical sensor data and plots. "
 "Historical checks can cover the last 72 hours; the app reports when a sensor or its data is "
@@ -2111,7 +2112,7 @@ msgstr ""
 "**Debugging:** Prüft aktuelle Hardwaremesswerte oder historische Sensordaten und Diagramme. "
 "Historische Prüfungen können 72 Stunden umfassen; fehlende Sensoren oder Daten werden angezeigt."
 
-#: Social.rst:1204
+#: Social.rst:1210
 msgid ""
 "**Send sensor states:** report the effective local sensor enabled/disabled flags to the server. "
 "This normally uses Wi-Fi; an administrator can approve a one-time cellular exception."
@@ -2119,7 +2120,7 @@ msgstr ""
 "**Send sensor states:** Meldet wirksame lokale Sensor-Aktivierungsflags an den Server. "
 "Normalerweise über WLAN; die Administration kann einmaligen Mobilfunk erlauben."
 
-#: Social.rst:1207
+#: Social.rst:1213
 msgid ""
 "**Garmin (optional):** when Garmin is configured for the study, use its dashboard for pairing, "
 "synchronization, local data, upload status, and diagnostic logs. See :doc:`Garmin Integration "
@@ -2129,7 +2130,7 @@ msgstr ""
 "Kopplung, Synchronisierung, lokalen Daten, Uploadstatus und Protokollen. Siehe :doc:`Garmin-"
 "Integration <Garmin_Integration>`."
 
-#: Social.rst:1213
+#: Social.rst:1219
 msgid ""
 "The older English screenshot omits Garmin because its example study does not configure Garmin "
 "sensors. The new German screenshot shows **Garmin Debug** for a study with Garmin enabled. This "
@@ -2139,11 +2140,11 @@ msgstr ""
 "Sensoren verwendet. Der neue deutsche Screenshot zeigt **Garmin Debug** für eine entsprechend "
 "konfigurierte Studie. Der Eintrag ist studienabhängig."
 
-#: Social.rst:1220
+#: Social.rst:1226
 msgid "General Settings"
 msgstr "Allgemeine Einstellungen"
 
-#: Social.rst:1222
+#: Social.rst:1228
 msgid ""
 "Use **UserID** and **DeviceID** to check which enrollment and phone you are investigating. "
 "Compare the **Recording frequency** with the :ref:`study's Active Tracking configuration <active-"
@@ -2153,7 +2154,7 @@ msgstr ""
 "Vergleichen Sie **Aufnahmefrequenz** mit der :ref:`Active-Tracking-Konfiguration <active-"
 "tracking>`. Die gezeigten 50 Hz sind ein Beispiel, keine allgemeine Empfehlung."
 
-#: Social.rst:1227
+#: Social.rst:1233
 msgid ""
 "**Advanced Notifications** helps you observe when the app saves and sends data. See the :ref:`on-"
 "device troubleshooting phases <social-troubleshooting-ios>` for how to use it during an "
@@ -2162,13 +2163,13 @@ msgstr ""
 "**Erweiterte Benachrichtigungen** zeigt Speicher- und Sendezeitpunkte. Zur Verwendung bei "
 "Untersuchungen siehe :ref:`Phasen der Fehlerbehebung auf dem Gerät <social-troubleshooting-ios>`."
 
-#: Social.rst:1231
+#: Social.rst:1237
 msgid "Under **Mobile Data**, the controls have separate purposes:"
 msgstr "Unter **Mobile Daten** sind die Zwecke getrennt:"
 
 # | msgid "" "**Weekly status via mobile data:** permits only :ref:`technical status reports
 # | <social-weekly-" "status-report>` to use cellular data. It does not enable measurement uploads."
-#: Social.rst:1233
+#: Social.rst:1239
 msgid ""
 "**Status reports via mobile data** (previously **Weekly status via mobile data**): permits only "
 ":ref:`technical status reports <social-weekly-status-report>` to use cellular data. It does not "
@@ -2178,11 +2179,11 @@ msgstr ""
 ":ref:`technische Statusberichte <social-weekly-status-report>` per Mobilfunk, keine Messdaten-"
 "Uploads."
 
-#: Social.rst:1236
+#: Social.rst:1242
 msgid "**Data sending:** permits routine measurement uploads over cellular data."
 msgstr "**Data sending:** Erlaubt regelmäßige Messdaten-Uploads per Mobilfunk."
 
-#: Social.rst:1237
+#: Social.rst:1243
 msgid "**Leave + final Send:** permits cellular use when leaving the study, including final uploads."
 msgstr "**Leave + final Send:** Erlaubt Mobilfunk beim Studienaustritt einschließlich letzter Uploads."
 
@@ -2190,7 +2191,7 @@ msgstr "**Leave + final Send:** Erlaubt Mobilfunk beim Studienaustritt einschlie
 # Wi-Fi-only.
 # | The " "screenshot illustrates weekly status reporting enabled while the two measurement-upload "
 # | "permissions remain off."
-#: Social.rst:1240
+#: Social.rst:1246
 msgid ""
 "These permissions are off by default until enabled; firmware downloads remain Wi-Fi-only. The "
 "screenshots illustrate mobile-data status reporting enabled while the two measurement-upload "
@@ -2200,7 +2201,7 @@ msgstr ""
 " zeigen erlaubten Mobilfunk für Statusberichte, während beide Messdatenfreigaben ausgeschaltet "
 "sind."
 
-#: Social.rst:1244
+#: Social.rst:1250
 msgid ""
 "General settings showing user and device IDs, recording frequency, Advanced Notifications, and "
 "separate mobile-data toggles"
@@ -2208,7 +2209,7 @@ msgstr ""
 "Allgemeine Einstellungen mit Benutzerkennung, Gerätekennung, Aufnahmefrequenz und erweiterten "
 "Benachrichtigungen"
 
-#: Social.rst:1252
+#: Social.rst:1258
 msgid "Mobile-data settings with separate status-report, measurement-upload, and study-leave permissions"
 msgstr "Mobilfunkeinstellungen mit getrennten Freigaben für Statusberichte, Messdaten und Studienaustritt"
 
@@ -2218,7 +2219,7 @@ msgstr "Mobilfunkeinstellungen mit getrennten Freigaben für Statusberichte, Mes
 # | settings" " should be checked against the intended :ref:`study configuration <jdash-studies>`;
 # | enabling a " "service does not replace the required :ref:`iOS permissions
 # | <social-permissions-ios>`."
-#: Social.rst:1257
+#: Social.rst:1263
 msgid ""
 "**Available services** shows the local sensor toggles, while **Active Labeling** groups sensors "
 "used during timed tasks. The screenshots illustrate different study configurations; do not copy "
@@ -2234,7 +2235,7 @@ msgstr ""
 
 # | msgid "" "General sensor settings with passive service toggles and Active Labeling sensors,
 # | including " "enabled accelerometer and gyroscope"
-#: Social.rst:1263
+#: Social.rst:1269
 msgid ""
 "General sensor settings with passive service toggles and Active Labeling sensors, with study-"
 "dependent switch states"
@@ -2242,11 +2243,11 @@ msgstr ""
 "Sensoreinstellungen mit passiven Diensten und aktiven Aufgabensensoren; Schalterzustände hängen "
 "von der Studie ab"
 
-#: Social.rst:1271
+#: Social.rst:1277
 msgid "Debugging"
 msgstr "Fehleranalyse"
 
-#: Social.rst:1273
+#: Social.rst:1279
 msgid ""
 "Open **Administration → Debugging** and select a sensor to inspect its current readings and "
 "available historical data from the past **72 hours**. Use the plots to distinguish a sensor that "
@@ -2260,7 +2261,7 @@ msgstr ""
 "Vergleichen Sie :ref:`Studienkonfiguration <jdash-studies>` und :ref:`Berechtigungen <social-"
 "permission-check-ios>`."
 
-#: Social.rst:1281
+#: Social.rst:1287
 msgid ""
 "The activity example plots changes from the previous 72 hours. Its confidence values **33**, "
 "**66**, and **100** are categories (low, medium, high), not probabilities. The displayed count is"
@@ -2270,23 +2271,23 @@ msgstr ""
 "und **100** sind Kategorien (niedrig, mittel, hoch), keine Wahrscheinlichkeiten. Die gezeigte "
 "Anzahl ist ein Beispiel und kein Studienziel."
 
-#: Social.rst:1287
+#: Social.rst:1293
 msgid "|debugSensors| |debugActivity|"
 msgstr "|debugSensors| |debugActivity|"
 
-#: Social.rst:1289
+#: Social.rst:1295
 msgid "Sensor debugger selection menu"
 msgstr "Sensorauswahl im Sensor-Debugger"
 
-#: Social.rst:1293
+#: Social.rst:1299
 msgid "Activity history over 72 hours with categorical confidence levels"
 msgstr "Aktivitätsverlauf über 72 Stunden mit kategorialen Konfidenzwerten"
 
-#: Social.rst:1300
+#: Social.rst:1306
 msgid "Forensic Logging"
 msgstr "Forensische Protokollierung"
 
-#: Social.rst:1302
+#: Social.rst:1308
 msgid ""
 "Under **Administration → General → Advanced**, enable **Forensic logging** and relaunch the app "
 "to capture a complete startup. In the same **Advanced** section, **Prepare complete log export** "
@@ -2300,7 +2301,7 @@ msgstr ""
 "**Diagnoseprotokoll kopieren** kopiert den Text. Zum Sammeln eines Tages siehe "
 ":ref:`Fehlerbehebungsablauf <social-troubleshooting-ios>`."
 
-#: Social.rst:1310
+#: Social.rst:1316
 msgid ""
 "Logs remain local and are not uploaded automatically. Disabling logging stops new entries but "
 "retains existing logs. Developer Mode is not required."
@@ -2308,7 +2309,7 @@ msgstr ""
 "Protokolle bleiben lokal und werden nicht automatisch hochgeladen. Deaktivieren stoppt neue "
 "Einträge, behält aber vorhandene. Entwicklermodus ist nicht erforderlich."
 
-#: Social.rst:1313
+#: Social.rst:1319
 msgid ""
 "Advanced settings with Forensic logging, Copy forensic log, Diagnostic notifications, and Prepare"
 " complete log export"
@@ -2316,7 +2317,7 @@ msgstr ""
 "Erweiterte Einstellungen mit Forensic logging, Copy forensic log, Diagnostic notifications und "
 "Prepare complete log export"
 
-#: Social.rst:1318
+#: Social.rst:1324
 msgid ""
 "Newer versions also offer **Test background connection**, which sends a random session ID to the "
 "server. This is separate from preparing a local log export. Use it only for a coordinated "
@@ -2328,7 +2329,7 @@ msgstr ""
 "technischen Untersuchung. **Diagnoseprotokolle löschen** entfernt lokale Protokolle; bereiten Sie"
 " benötigte Protokolle vor dem Löschen für das Team vor."
 
-#: Social.rst:1325
+#: Social.rst:1331
 msgid ""
 "Administration and debugging controls are intended for trained study staff. Changing sensor or "
 "recording settings can affect participant data collection; keep them consistent with the study "
@@ -2337,11 +2338,11 @@ msgstr ""
 "Administrations- und Diagnosefunktionen sind für geschultes Studienpersonal gedacht. Geänderte "
 "Sensor-/Aufnahmeeinstellungen beeinflussen die Erhebung und müssen zum Protokoll passen."
 
-#: Social.rst:1332
+#: Social.rst:1338
 msgid "Shared Phone Mode"
 msgstr "Gemeinsamer Smartphone-Modus"
 
-#: Social.rst:1334
+#: Social.rst:1340
 msgid ""
 "For active-labeling-only workflows where several participants use one iPhone, enable **Shared "
 "Phone Mode** under **General**. Synchronize before enabling or disabling this mode. Unsent "
@@ -2353,7 +2354,7 @@ msgstr ""
 "Ungesendete Aufnahmen behalten beim Wechsel ihre ursprüngliche Zuordnung; die ursprüngliche "
 "Person bleibt Administrationsprofil."
 
-#: Social.rst:1339
+#: Social.rst:1345
 msgid ""
 "Shared Phone Mode toggle with instructions about synchronization and retaining the original "
 "administration profile"
@@ -2361,11 +2362,11 @@ msgstr ""
 "Shared-Phone-Mode-Schalter mit Hinweisen zu Synchronisierung und ursprünglichem "
 "Administrationsprofil"
 
-#: Social.rst:1344
+#: Social.rst:1350
 msgid "**Check and switch the active participant**"
 msgstr "**Aktive Person prüfen und wechseln**"
 
-#: Social.rst:1346
+#: Social.rst:1352
 msgid ""
 "Check **Logged in as** on the main screen before recording a task. This identifies the "
 "participant currently selected on the shared phone."
@@ -2373,11 +2374,11 @@ msgstr ""
 "Prüfen Sie vor der Aufnahme einer Aufgabe auf der Hauptseite **Angemeldet als**. Dort steht, "
 "welche Person auf dem gemeinsam genutzten Telefon aktuell ausgewählt ist."
 
-#: Social.rst:1349
+#: Social.rst:1355
 msgid "Main screen showing Record activity and the current participant under Logged in as"
 msgstr "Hauptansicht mit Record activity und aktueller Person unter Logged in as"
 
-#: Social.rst:1354
+#: Social.rst:1360
 msgid ""
 "Open the app menu and choose **Shared Phone Dashboard** to manage the phone's participants. "
 "**Active sensor data** opens the recorded-session view described below. **Manual "
@@ -2387,13 +2388,13 @@ msgstr ""
 "Sensordaten** öffnet die unten beschriebene Sitzungsansicht. **Manuelle Synchronisierung** ist "
 "ebenfalls in diesem Menü verfügbar."
 
-#: Social.rst:1358
+#: Social.rst:1364
 msgid ""
 "App menu with Manual Synchronization, Shared Phone Dashboard, Active sensor data, and "
 "Administration"
 msgstr "Menü mit Manual Synchronization, Shared Phone Dashboard, Active sensor data und Administration"
 
-#: Social.rst:1363
+#: Social.rst:1369
 msgid ""
 "The dashboard identifies the **Administration profile** and the **Active subject**, with session "
 "counts, pending synchronizations, unsent data points, and the remaining study duration where "
@@ -2406,17 +2407,17 @@ msgstr ""
 "der Aufnahme erneut **Angemeldet als**. Über **Label vergeben** erstellen Sie Aufgaben für diese "
 "Person."
 
-#: Social.rst:1369
+#: Social.rst:1375
 msgid ""
 "Shared Phone Dashboard with administration and active-subject cards, pending-session information,"
 " Create Label, and Switch to controls"
 msgstr "Gemeinsames Dashboard mit Admin-/Teilnehmerkarten, offenen Sitzungen, Create Label und Switch to"
 
-#: Social.rst:1383
+#: Social.rst:1389
 msgid "Active Sensor Data and Quality Control"
 msgstr "Aktive Sensordaten und Qualitätskontrolle"
 
-#: Social.rst:1385
+#: Social.rst:1391
 msgid ""
 "Use **Active sensor data** from the app menu to review sessions by participant, task, and "
 "recording time. SensorKit supplements direct recordings and, as shown in this view, can be "
@@ -2427,7 +2428,7 @@ msgstr ""
 "Ergänzende SensorKit-Daten können wie angezeigt **48–167 Stunden nach Aufgabenende** abgerufen "
 "werden. Prüfen Sie Countdown oder **Fetch before** der Sitzung."
 
-#: Social.rst:1390
+#: Social.rst:1396
 msgid ""
 "**Waiting:** the SensorKit fetch window has not opened yet. The disabled fetch control shows the "
 "remaining wait; direct recordings can still be inspected with **Quality Control**."
@@ -2436,7 +2437,7 @@ msgstr ""
 "Abruffunktion zeigt die verbleibende Wartezeit. Direkte Aufnahmen können bereits über "
 "**Qualitätskontrolle** geprüft werden."
 
-#: Social.rst:1393
+#: Social.rst:1399
 msgid ""
 "**Ready to fetch:** use **Load SensorKit data** while the session is within its fetch window, "
 "then inspect the available data."
@@ -2444,21 +2445,21 @@ msgstr ""
 "**Ready to fetch:** Verwenden Sie im Abruffenster **Load SensorKit data** und prüfen Sie die "
 "verfügbaren Daten."
 
-#: Social.rst:1396
+#: Social.rst:1402
 msgid "|Shared1|  |Shared2|"
 msgstr "|Shared1|  |Shared2|"
 
-#: Social.rst:1398
+#: Social.rst:1404
 msgid "Active sensor data sessions in Waiting state with countdowns until SensorKit data can be fetched"
 msgstr "Aktive Sitzungen im Waiting-Zustand mit SensorKit-Abrufcountdowns"
 
-#: Social.rst:1402
+#: Social.rst:1408
 msgid ""
 "Session ready to fetch SensorKit data with a fetch deadline, Quality Control, and session-"
 "management actions"
 msgstr "Abrufbereite Sitzung mit Frist, Quality Control und Verwaltungsaktionen"
 
-#: Social.rst:1406
+#: Social.rst:1412
 msgid ""
 "Choose **Quality Control** to inspect sample counts, the split between Core Motion and SensorKit "
 "samples, the largest recording gaps, and sensor plots. Use these details to investigate recording"
@@ -2472,7 +2473,7 @@ msgstr ""
 "Abrufstatus zu betrachten und bedeuten nicht, dass die direkte Core-Motion-Aufnahme "
 "fehlgeschlagen ist."
 
-#: Social.rst:1413
+#: Social.rst:1419
 msgid ""
 "Session Quality Control showing accelerometer and gyroscope sample counts, Core Motion and "
 "SensorKit totals, recording gaps, and plots"
@@ -2480,11 +2481,11 @@ msgstr ""
 "Sitzungs-QC mit Beschleunigungs-/Gyroskopanzahlen, Core-Motion-/SensorKit-Summen, Lücken und "
 "Diagrammen"
 
-#: Social.rst:1418
+#: Social.rst:1424
 msgid "**Session actions**"
 msgstr "**Sitzungsaktionen**"
 
-#: Social.rst:1420
+#: Social.rst:1426
 msgid ""
 "**Send and delete session data** combines sending the session data with deleting it locally. Use "
 "it when the session is ready for transfer."
@@ -2492,13 +2493,13 @@ msgstr ""
 "**Sitzungsdaten senden und löschen** verbindet den Versand der Sitzungsdaten mit ihrer lokalen "
 "Löschung. Verwenden Sie dies, wenn die Sitzung zur Übertragung bereit ist."
 
-#: Social.rst:1422
+#: Social.rst:1428
 msgid "**Wrap data collection** ends collection for that session without sending or deleting its data."
 msgstr ""
 "**Datenerfassung abschließen** beendet die Erfassung für diese Sitzung, ohne ihre Daten zu senden"
 " oder zu löschen."
 
-#: Social.rst:1424
+#: Social.rst:1430
 msgid ""
 "**Delete session** is a deletion action, not a synchronization step; use it only when the session"
 " should be discarded under the study protocol."
@@ -2506,7 +2507,7 @@ msgstr ""
 "**Sitzung löschen** ist eine Löschaktion, kein Synchronisierungsschritt. Verwenden Sie sie nur, "
 "wenn die Sitzung gemäß Studienprotokoll verworfen werden soll."
 
-#: Social.rst:1427
+#: Social.rst:1433
 msgid ""
 "For server-side follow-up, check :ref:`JDash Compliance Monitoring <jdash-compliance-"
 "monitoring>`. Local session plots and server receipt provide complementary checks."
@@ -2514,7 +2515,7 @@ msgstr ""
 "Zur serverseitigen Prüfung siehe :ref:`JDash-Compliance-Monitoring <jdash-compliance-"
 "monitoring>`. Lokale Diagramme und Servereingang ergänzen einander."
 
-#: Social.rst:1436
+#: Social.rst:1442
 msgid ""
 "For incomplete enrollment, first check the QR code or manually entered Subject ID, internet "
 "connection, and camera permission if scanning. For missing sensor data or uncertain background "
@@ -2526,11 +2527,11 @@ msgstr ""
 "die folgenden Prüfungen der Reihe nach durch. Geschützte Werkzeuge sind für Studienpersonal "
 "vorgesehen."
 
-#: Social.rst:1443
+#: Social.rst:1449
 msgid "1. Check Permissions"
 msgstr "1. Berechtigungen prüfen"
 
-#: Social.rst:1445
+#: Social.rst:1451
 msgid ""
 "Open **Check Permissions** in the main menu and resolve any missing study permissions. Recheck "
 "after returning from iOS Settings. See :ref:`Permission Check <social-permission-check-ios>` for "
@@ -2540,11 +2541,11 @@ msgstr ""
 " Prüfen Sie nach Rückkehr aus den iOS-Einstellungen erneut. Menübild und Anleitung siehe "
 ":ref:`Berechtigungsprüfung <social-permission-check-ios>`."
 
-#: Social.rst:1451
+#: Social.rst:1457
 msgid "2. Inspect Current and Historical Data"
 msgstr "2. Aktuelle und historische Daten prüfen"
 
-#: Social.rst:1453
+#: Social.rst:1459
 msgid ""
 "Use **Administration → Debugging** to check whether each expected sensor is collecting data now "
 "and whether it has recorded data during the previous **72 hours**. Inspect both live readings and"
@@ -2555,11 +2556,11 @@ msgstr ""
 " letzten **72 Stunden** erfasst hat. Prüfen Sie Live-Werte und Verlauf; eine Berechtigung allein "
 "bestätigt keine Aufnahmen. Siehe :ref:`Fehleranalyse <social-debugging-ios>`."
 
-#: Social.rst:1460
+#: Social.rst:1466
 msgid "3. Observe Save and Send Notifications"
 msgstr "3. Speicher- und Sendemitteilungen beobachten"
 
-#: Social.rst:1462
+#: Social.rst:1468
 msgid ""
 "Enable **Advanced Notifications** in :ref:`General settings <social-general-settings-ios>` to get"
 " a feel for when data is saved and sent during normal phone use. Note the times when expected "
@@ -2571,7 +2572,7 @@ msgstr ""
 "Notieren Sie fehlende erwartete Aktivität und vergleichen Sie Debugger und :ref:`JDash-"
 "Dateneingang <jdash-compliance-monitoring>`."
 
-#: Social.rst:1468
+#: Social.rst:1474
 msgid ""
 "Disable the extra notifications after the investigation. Notifications can influence phone use "
 "and the experiment, so repeat checks with them disabled when comparing behavior."
@@ -2579,15 +2580,15 @@ msgstr ""
 "Deaktivieren Sie zusätzliche Mitteilungen danach. Sie können Nutzung und Experiment beeinflussen;"
 " wiederholen Sie Vergleichsprüfungen ohne sie."
 
-#: Social.rst:1473
+#: Social.rst:1479
 msgid "4. Record a Day of Forensic Logs and Export"
 msgstr "4. Einen Tag forensisch protokollieren und exportieren"
 
-#: Social.rst:1475
+#: Social.rst:1481
 msgid "If the preceding checks do not explain the problem:"
 msgstr "Falls die bisherigen Prüfungen das Problem nicht erklären:"
 
-#: Social.rst:1477
+#: Social.rst:1483
 msgid ""
 "Enable :ref:`Forensic logging <social-forensic-logging-ios>` under **Administration → General → "
 "Advanced**, then relaunch the app."
@@ -2595,7 +2596,7 @@ msgstr ""
 "Aktivieren Sie :ref:`Diagnoseprotokollierung <social-forensic-logging-ios>` unter "
 "**Administration → Allgemein → Erweitert** und starten Sie die App neu."
 
-#: Social.rst:1479
+#: Social.rst:1485
 msgid ""
 "Leave logging enabled for about **one day** while using the phone normally. Note the times of any"
 " missing recordings or failed sends."
@@ -2603,7 +2604,7 @@ msgstr ""
 "Lassen Sie die Protokollierung bei normaler Nutzung etwa **einen Tag** aktiv. Notieren Sie "
 "fehlende Aufnahmen oder Sendefehler mit Uhrzeit."
 
-#: Social.rst:1481
+#: Social.rst:1487
 msgid ""
 "Return to **Administration → General → Advanced** and tap **Prepare complete log export**. Export"
 " the prepared log and send it to :ref:`our team <contact-us>` with the study ID, device/app "
@@ -2615,15 +2616,15 @@ msgstr ""
 "<contact-us>` mit Studienkennung, Geräte-/App-Versionen, Zeiten und Symptomen. Weitere Angaben "
 "nennt die :doc:`Anleitung für Supportanfragen <Troubleshooting>`."
 
-#: Social.rst:1487
+#: Social.rst:1493
 msgid "Disable forensic logging when the investigation is complete."
 msgstr "Deaktivieren Sie die Protokollierung nach Abschluss."
 
-#: Social.rst:1489
+#: Social.rst:1495
 msgid "Forensics screen with local logging controls and Prepare complete log export"
 msgstr "Forensikansicht mit lokalen Funktionen und Prepare complete log export"
 
-#: Social.rst:1494
+#: Social.rst:1500
 msgid ""
 "The export is prepared locally; it is not sent to the team automatically. The separate "
 "**Diagnostic notifications** toggle shown on this screen can also affect the experiment. Repeat "
@@ -2633,7 +2634,7 @@ msgstr ""
 "das Experiment ebenfalls beeinflussen. Wiederholen Sie Beobachtungen ohne Mitteilungen, um den "
 "normalen Hintergrundbetrieb zu bewerten."
 
-#: Social.rst:1499
+#: Social.rst:1505
 msgid ""
 "For background settings, see :ref:`Compliance Optimization for JTrack Social <compliance-"
 "social>`. If an Active Labeling task will not start, also ask the study team to check that it is "
@@ -2644,15 +2645,15 @@ msgstr ""
 " Startet Active Labeling nicht, lassen Sie Aktivierung in der :ref:`Studienkonfiguration <active-"
 "tracking>` und Aufgaben-Download prüfen."
 
-#: Social.rst:1506
+#: Social.rst:1512
 msgid "Technical Notes"
 msgstr "Technische Hinweise"
 
-#: Social.rst:1509
+#: Social.rst:1515
 msgid "Platform Implementation"
 msgstr "Plattformimplementierung"
 
-#: Social.rst:1511
+#: Social.rst:1517
 msgid ""
 "The Android and iOS apps use the same study enrollment, sensor configuration, active-labeling, "
 "local-storage, and server-upload concepts. Platform APIs differ, but the participant workflow and"
@@ -2662,11 +2663,11 @@ msgstr ""
 " Speicherung und Upload. Die APIs unterscheiden sich; Ablauf und JTrack-Datenmodell werden "
 "möglichst vergleichbar gehalten."
 
-#: Social.rst:1513
+#: Social.rst:1519
 msgid "On iOS, JTrack Social currently:"
 msgstr "Unter iOS führt JTrack Social derzeit Folgendes aus:"
 
-#: Social.rst:1515
+#: Social.rst:1521
 msgid ""
 "records only the phone sensors enabled by the downloaded :ref:`study configuration <jdash-"
 "studies>`;"
@@ -2674,15 +2675,15 @@ msgstr ""
 "Erfasst nur durch die geladene :ref:`Studienkonfiguration <jdash-studies>` aktivierte Smartphone-"
 "Sensoren;"
 
-#: Social.rst:1516
+#: Social.rst:1522
 msgid "uses Core Motion for activity, pedometer, and active-labeling motion data;"
 msgstr "verwendet Core Motion für Aktivität, Schrittzähler und Active-Labeling-Bewegung;"
 
-#: Social.rst:1517
+#: Social.rst:1523
 msgid "uses SensorKit for supported historical data such as app usage and lock/unlock information;"
 msgstr "verwendet SensorKit für unterstützte historische Daten wie App-Nutzung und Sperren/Entsperren;"
 
-#: Social.rst:1518
+#: Social.rst:1524
 msgid ""
 "supports location, Apple Health, audio during configured active-labeling tasks, and Garmin "
 "wearables when enabled;"
@@ -2690,11 +2691,11 @@ msgstr ""
 "unterstützt Standort, Apple Health, Audio bei konfigurierten Aufgaben und aktivierte Garmin-"
 "Wearables;"
 
-#: Social.rst:1519
+#: Social.rst:1525
 msgid "stores data locally until it can be uploaded securely; and"
 msgstr "speichert bis zum sicheren Upload lokal; und"
 
-#: Social.rst:1520
+#: Social.rst:1526
 msgid ""
 "stops new recording when the configured :ref:`study duration <jdash-studies>` ends, while "
 "allowing delayed SensorKit batches to be retrieved for up to 48 hours."
@@ -2702,7 +2703,7 @@ msgstr ""
 "beendet neue Aufnahmen nach der konfigurierten :ref:`Studiendauer <jdash-studies>`, erlaubt aber "
 "bis zu 48 Stunden verzögerten SensorKit-Abruf."
 
-#: Social.rst:1522
+#: Social.rst:1528
 msgid ""
 "As on Android, not every module is available or enabled in every study. iOS permissions and "
 "background scheduling are controlled by the operating system and may therefore differ slightly "
@@ -2711,27 +2712,27 @@ msgstr ""
 "Wie unter Android ist nicht jedes Modul in jeder Studie verfügbar oder aktiv. iOS steuert "
 "Berechtigungen und Hintergrundplanung, wodurch leichte Unterschiede entstehen können."
 
-#: Social.rst:1525
+#: Social.rst:1531
 msgid "Active Labeling Records"
 msgstr "Active-Labeling-Datensätze"
 
-#: Social.rst:1527
+#: Social.rst:1533
 msgid "Each Active Labeling session results in:"
 msgstr "Jede Sitzung erzeugt:"
 
-#: Social.rst:1529
+#: Social.rst:1535
 msgid "A ``labeling event`` with ``taskname``, ``startTimestamp``, ``endTimestamp``, and ``duration``"
 msgstr "Ein ``labeling event`` mit ``taskname``, ``startTimestamp``, ``endTimestamp`` und ``duration``"
 
-#: Social.rst:1530
+#: Social.rst:1536
 msgid "Sensor data, such as accelerometer and gyroscope samples, tagged with the task name"
 msgstr "Mit Aufgabenname markierte Sensordaten wie Beschleunigungs- und Gyroskopwerte"
 
-#: Social.rst:1531
+#: Social.rst:1537
 msgid "An optional audio file that can be zipped and uploaded"
 msgstr "Eine optionale komprimierbare und hochladbare Audiodatei"
 
-#: Social.rst:1532
+#: Social.rst:1538
 msgid ""
 "A corresponding database entry such as ``ActiveLabelingSensor``, ``ActiveLabelingSession``, or "
 "``ActiveLabelingTasks``"
@@ -2739,7 +2740,7 @@ msgstr ""
 "Einen zugehörigen Datenbankeintrag wie ``ActiveLabelingSensor``, ``ActiveLabelingSession`` oder "
 "``ActiveLabelingTasks``"
 
-#: Social.rst:1535
+#: Social.rst:1541
 msgid ""
 "The task name is included as a label in every recorded sensor sample. This supports supervised "
 "learning and later analysis."
@@ -2747,41 +2748,41 @@ msgstr ""
 "Jeder Messwert enthält den Aufgabennamen als Label. Dies unterstützt überwachtes Lernen und "
 "spätere Analysen."
 
-#: Social.rst:1538
+#: Social.rst:1544
 msgid "Upload Conditions"
 msgstr "Upload-Bedingungen"
 
-#: Social.rst:1541
+#: Social.rst:1547
 msgid "After the task finishes:"
 msgstr "Nach Aufgabenende:"
 
-#: Social.rst:1543
+#: Social.rst:1549
 msgid "Sensor data is saved locally."
 msgstr "Werden Sensordaten lokal gespeichert."
 
-#: Social.rst:1544
+#: Social.rst:1550
 msgid "If the device is online and the server is reachable, the data is uploaded to the study backend."
 msgstr "Werden Daten bei Verbindung und erreichbarem Server an das Studienbackend hochgeladen."
 
-#: Social.rst:1545
+#: Social.rst:1551
 msgid "If audio recording is enabled, the audio file is zipped and transmitted as part of the upload."
 msgstr "Wird bei aktivierter Audioaufnahme die Audiodatei komprimiert und mit übertragen."
 
-#: Social.rst:1546
+#: Social.rst:1552
 msgid "After successful upload, local files are deleted to save space."
 msgstr "Werden lokale Dateien nach erfolgreichem Upload aus Platzgründen gelöscht."
 
-#: Social.rst:1549
+#: Social.rst:1555
 msgid "Data is only uploaded if ``JTrack_serverOnline`` and ``JTrack_connected`` are both ``true``."
 msgstr ""
 "Daten werden nur hochgeladen, wenn ``JTrack_serverOnline`` und ``JTrack_connected`` beide "
 "``true`` sind."
 
-#: Social.rst:1554
+#: Social.rst:1560
 msgid "Sensor Data in Comparison between Android & iOS"
 msgstr "Sensordatenvergleich zwischen Android und iOS"
 
-#: Social.rst:1556
+#: Social.rst:1562
 msgid ""
 "The overview above explains the sensor modules in plain language. The comparison below is "
 "intended for more technical readers who need platform-specific units, resolutions, and "
@@ -2790,139 +2791,139 @@ msgstr ""
 "Die Übersicht oben erklärt die Module allgemeinverständlich. Der folgende Vergleich richtet sich "
 "an technisch Interessierte mit Bedarf an Einheiten, Auflösungen und Implementierungsdetails."
 
-#: Social.rst:1558
+#: Social.rst:1564
 msgid "Example server records and export concepts are documented under :doc:`Data Storage <developers>`."
 msgstr "Serverdatensatzbeispiele und Exportkonzepte finden Sie unter :doc:`Datenspeicherung <developers>`."
 
-#: Social.rst:1560
+#: Social.rst:1566
 msgid "Platform comparison"
 msgstr "Plattformvergleich"
 
-#: Social.rst:1564
+#: Social.rst:1570
 msgid "Sensor"
 msgstr "Sensor"
 
-#: Social.rst:1565
+#: Social.rst:1571
 msgid "Unit (iOS)"
 msgstr "Einheit (iOS)"
 
-#: Social.rst:1566
+#: Social.rst:1572
 msgid "Unit (Android)"
 msgstr "Einheit (Android)"
 
-#: Social.rst:1567
+#: Social.rst:1573
 msgid "Resolution (iOS)"
 msgstr "Auflösung (iOS)"
 
-#: Social.rst:1568
+#: Social.rst:1574
 msgid "Resolution (Android)"
 msgstr "Auflösung (Android)"
 
-#: Social.rst:1569
+#: Social.rst:1575
 msgid "Notes"
 msgstr "Hinweise"
 
-#: Social.rst:1571 Social.rst:1572
+#: Social.rst:1577 Social.rst:1578
 msgid "``x, y, z`` in m/s²"
 msgstr "``x, y, z`` in m/s²"
 
-#: Social.rst:1573 Social.rst:1574 Social.rst:1579 Social.rst:1580
+#: Social.rst:1579 Social.rst:1580 Social.rst:1585 Social.rst:1586
 msgid "Up to 100 Hz"
 msgstr "Bis zu 100 Hz"
 
-#: Social.rst:1575
+#: Social.rst:1581
 msgid "Active Labeling only; high sampling rates increase battery use and data volume."
 msgstr "Nur Active Labeling; hohe Abtastraten erhöhen Akkuverbrauch und Datenvolumen."
 
-#: Social.rst:1577 Social.rst:1578
+#: Social.rst:1583 Social.rst:1584
 msgid "``x, y, z`` rotation rate"
 msgstr "Drehrate ``x, y, z``"
 
-#: Social.rst:1581
+#: Social.rst:1587
 msgid "Active Labeling only; records rotation and orientation changes."
 msgstr "Nur Active Labeling; erfasst Drehung und Orientierungsänderungen."
 
-#: Social.rst:1582
+#: Social.rst:1588
 msgid "Activity recognition"
 msgstr "Aktivitätserkennung"
 
-#: Social.rst:1583 Social.rst:1584
+#: Social.rst:1589 Social.rst:1590
 msgid "Numeric activity code"
 msgstr "Numerischer Aktivitätscode"
 
-#: Social.rst:1585
+#: Social.rst:1591
 msgid "On state changes, with iOS-side filtering"
 msgstr "Bei Zustandsänderungen mit iOS-seitiger Filterung"
 
-#: Social.rst:1586
+#: Social.rst:1592
 msgid "On state changes, as provided by Android"
 msgstr "Bei Zustandsänderungen gemäß Android"
 
-#: Social.rst:1587
+#: Social.rst:1593
 msgid "Platform support for individual activity states differs."
 msgstr "Einzelne Aktivitätszustände werden unterschiedlich unterstützt."
 
-#: Social.rst:1588
+#: Social.rst:1594
 msgid "Application usage"
 msgstr "App-Nutzung"
 
-#: Social.rst:1589
+#: Social.rst:1595
 msgid "Foreground duration in seconds"
 msgstr "Vordergrunddauer in Sekunden"
 
-#: Social.rst:1590
+#: Social.rst:1596
 msgid "Foreground duration in milliseconds"
 msgstr "Vordergrunddauer in Millisekunden"
 
-#: Social.rst:1591 Social.rst:1597
+#: Social.rst:1597 Social.rst:1603
 msgid "SensorKit intervals, typically 15 minutes"
 msgstr "SensorKit-Intervalle, typischerweise 15 Minuten"
 
-#: Social.rst:1592
+#: Social.rst:1598
 msgid "Dynamic intervals beginning at midnight"
 msgstr "Dynamische Intervalle ab Mitternacht"
 
-#: Social.rst:1593
+#: Social.rst:1599
 msgid "iOS may provide categories for third-party apps; Android provides app names and categories."
 msgstr "iOS kann Kategorien für Drittanbieter-Apps liefern; Android liefert App-Namen und Kategorien."
 
-#: Social.rst:1594
+#: Social.rst:1600
 msgid "Lock/unlock"
 msgstr "Sperren/Entsperren"
 
-#: Social.rst:1595
+#: Social.rst:1601
 msgid "Counts and time in each state"
 msgstr "Anzahlen und Zeit pro Zustand"
 
-#: Social.rst:1596
+#: Social.rst:1602
 msgid "Individual lock or unlock events"
 msgstr "Einzelne Sperr- oder Entsperrereignisse"
 
-#: Social.rst:1598
+#: Social.rst:1604
 msgid "Live events"
 msgstr "Live-Ereignisse"
 
-#: Social.rst:1599
+#: Social.rst:1605
 msgid "The resulting records differ because the operating systems expose different APIs."
 msgstr "Die Datensätze unterscheiden sich aufgrund verschiedener Betriebssystem-APIs."
 
-#: Social.rst:1601 Social.rst:1602
+#: Social.rst:1607 Social.rst:1608
 msgid "Steps per interval"
 msgstr "Schritte pro Intervall"
 
-#: Social.rst:1603 Social.rst:1604
+#: Social.rst:1609 Social.rst:1610
 msgid "Dynamic"
 msgstr "Dynamisch"
 
-#: Social.rst:1605
+#: Social.rst:1611
 msgid "Historical availability depends on the operating system and permission state."
 msgstr "Historische Verfügbarkeit hängt von Betriebssystem und Berechtigungsstatus ab."
 
-#: Social.rst:1608
+#: Social.rst:1614
 msgid "Garmin Pairing & Sync"
 msgstr "Garmin-Kopplung und Synchronisierung"
 
-#: Social.rst:1610
+#: Social.rst:1616
 msgid ""
 "If your :ref:`study uses a Garmin wearable <jdash-studies>`, pairing and syncing are handled "
 "directly inside **JTrack Social**. For participants, the main steps are:"
@@ -2930,27 +2931,27 @@ msgstr ""
 "Verwendet Ihre :ref:`Studie ein Garmin-Wearable <jdash-studies>`, erfolgen Kopplung und "
 "Synchronisierung direkt in **JTrack Social**. Die wichtigsten Schritte:"
 
-#: Social.rst:1613
+#: Social.rst:1619
 msgid "Charge the Garmin device and turn it on."
 msgstr "Laden Sie das Garmin-Gerät und schalten Sie es ein."
 
-#: Social.rst:1614
+#: Social.rst:1620
 msgid "Enable **Bluetooth** on your phone."
 msgstr "Aktivieren Sie **Bluetooth** am Smartphone."
 
-#: Social.rst:1615
+#: Social.rst:1621
 msgid "Open the Garmin pairing flow inside **JTrack Social** and follow the on-screen prompts."
 msgstr "Öffnen Sie die Garmin-Kopplung in **JTrack Social** und folgen Sie den Hinweisen."
 
-#: Social.rst:1616
+#: Social.rst:1622
 msgid "Wait for the first sync to finish before starting normal study participation."
 msgstr "Warten Sie die erste Synchronisierung ab, bevor Sie regulär teilnehmen."
 
-#: Social.rst:1617
+#: Social.rst:1623
 msgid "Keep the watch worn, charged, and within Bluetooth range of the phone."
 msgstr "Tragen Sie die Uhr, halten Sie sie geladen und in Bluetooth-Reichweite."
 
-#: Social.rst:1620
+#: Social.rst:1626
 msgid ""
 "If syncing seems delayed, first check that Bluetooth is enabled, the watch battery is not low, "
 "and JTrack Social is allowed to run in the background on the phone."
@@ -2958,11 +2959,11 @@ msgstr ""
 "Prüfen Sie bei verzögerter Synchronisierung zuerst Bluetooth, Uhrenakku und erlaubten "
 "Hintergrundbetrieb von JTrack Social."
 
-#: Social.rst:1623
+#: Social.rst:1629
 msgid "Detailed Garmin Guide"
 msgstr "Ausführliche Garmin-Anleitung"
 
-#: Social.rst:1625
+#: Social.rst:1631
 msgid ""
 "For full Garmin setup, pairing, dashboard configuration, syncing, and troubleshooting steps, see "
 ":doc:`Garmin Integration <Garmin_Integration>`."
