@@ -707,8 +707,10 @@ Study Menu and Information
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The main screen shows **Record activity** when Active Labeling is enabled.
-If a Garmin watch is configured, its card shows the device, connection state,
-last-send time, and whether new data is available. Open the menu using the
+If a Garmin device is paired, its card shows one status, such as **Everything
+OK** or **Not reachable**, when data last came from the device, and whether it
+has been sent. Use **Check fit** or **Try again** on the card as described in
+:ref:`Device Status on the Main Screen <garmin-device-card>`. Open the menu using the
 three-dot button. A setup reminder can identify an incomplete component such
 as the Bluetooth beacon; dismissing the reminder does not complete that setup.
 

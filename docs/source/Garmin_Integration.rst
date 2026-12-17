@@ -215,13 +215,36 @@ After successful enrollment into a Garmin-enabled study, participants can pair t
 The popup will guide the user through the process.
 
 On iOS, open **Garmin** from the main menu and choose **Pair device** or **+**.
-Keep the watch nearby, enable Bluetooth, and pair through JTrack rather than the
-iPhone Bluetooth settings or Garmin Connect. Follow the watch's pairing menus:
-**Settings → Connectivity → Phone → Pair Phone** on newer firmware, or
-**Settings → Connectivity → Pair Phone** on older firmware. Keep the watch awake
-and **do not scan the QR code displayed on the watch**. The guide can show older
-menu screenshots when needed. In the device search, wait for the intended watch
-to appear; an empty search screen is not a successful pairing.
+Under **Add device**, select the model your study uses. Keep the device nearby,
+enable Bluetooth, and pair through JTrack rather than the iPhone Bluetooth
+settings or Garmin Connect.
+
+If the study allows other models, **Other Garmin watch** appears in its own
+section below the study's models. Use it only when the study team has asked you
+to. After pairing, JTrack checks whether the watch supports everything the
+study collects (see :ref:`garmin-compatibility-check`).
+
+.. Screenshot needed (EN + DE): Add device list with the Other Garmin watch section.
+
+The guide draws each step on the watch. Press the upper-right button, then
+open **Settings → Connectivity → Phone → Pair Phone**. On older firmware, the
+path is **Settings → Connectivity → Pair Phone**; turn on **Show older menu
+screenshots** in the guide to see those menus. Keep the watch awake. When the
+watch shows a QR code, **do not scan it**: continue in JTrack.
+
+For the **CIRQA Smart Band**, connect the band to its charging cable and plug
+the cable into USB power. A flashing purple light means the band is ready to
+pair. If it does not flash, press the button three times quickly. If the band
+was paired with a phone before, first remove that Bluetooth pairing in the
+phone's settings.
+
+.. Screenshot needed (EN + DE): illustrated watch steps (button, menu, QR note) and CIRQA steps (charging, purple light).
+
+In the device search, wait for the intended device to appear; an empty search
+screen is not a successful pairing. If a study limits the number or type of
+paired devices, unpair an existing device or choose another permitted type.
+After data collection has ended, **Data collection complete** appears and new
+devices can no longer be paired for that enrollment.
 
 .. raw:: html
 
@@ -314,6 +337,32 @@ In the device list, select the **+** beside the study watch and wait while
 **Connecting** is shown. If it is not listed, use **Start scan** and the
 on-screen pairing-mode help before trying again.
 
+.. _garmin-compatibility-check:
+
+Study Compatibility Check (iOS)
+-------------------------------------------
+
+When a participant pairs a watch through **Other Garmin watch**, JTrack checks
+the watch against every sensor the study collects. If the watch supports all of
+them, setup continues without a prompt. Otherwise **Study compatibility** lists
+each missing capability with its reason, for example that the model does not
+support it or that it is not included in the Garmin licence. If the capabilities
+cannot be read, the screen says that compatibility could not be checked.
+
+- **Continue anyway** keeps the watch. JTrack accepts this model on this phone
+  and turns on recording for it. The acceptance is cleared when the participant
+  leaves the study.
+- **Remove device** unpairs the watch so a supported model can be paired.
+
+Check with the study team before continuing with a watch that lacks study
+sensors; the missing data will not be collected.
+
+.. Screenshot needed (EN + DE): Study compatibility screen with missing capabilities.
+
+.. Maintainers: the Other Garmin watch entry appears when the study's Garmin
+   wearable entry sets "other_models": true (missing means false), or when the
+   study lists no specific models.
+
 |
 
 Configure the Watch
@@ -358,6 +407,88 @@ On Android, the profile uses **age** rather than a birth date. Review height, we
       </div>
 
 These profile values are passed to the watch so Garmin's internal algorithms can operate correctly. JTrack does not use them as research measurements or upload them as participant sensor records.
+
+.. _garmin-check-fit:
+
+Check Fit (iOS)
+-------------------------------------------
+
+**Check fit** confirms that the optical heart-rate sensor has a stable reading,
+which means the device is worn properly. On iOS, it starts once after a new
+pairing, when the device profile is saved or postponed with **Later**. It is also
+available at any time from the device card on the main screen while the device
+is connected.
+
+Put the device on and keep the arm still. The check reads live heart-rate data
+for up to one minute and continues automatically while the participant adjusts
+the device. The screen lists how to wear it:
+
+- Snug but comfortable, so it does not slide.
+- About one finger's width above the wrist bone.
+- The sensor on the back touches the skin.
+- Keep the arm still while checking.
+
+**Worn correctly** means the sensor has good skin contact. If the fit cannot be
+confirmed within a minute, adjust the device and choose **Try again**; contact
+the study team if this keeps happening. **Device not connected** means the device
+must be nearby and charged. The check is offered only for devices with a
+heart-rate sensor. During pairing, **Skip check** continues without it. Live
+streaming stops when the check closes, to save battery.
+
+.. Screenshot needed (EN + DE): Check fit with the wearing tips, and the Worn correctly result.
+
+.. _garmin-device-card:
+
+Device Status on the Main Screen (iOS)
+-------------------------------------------
+
+Each paired device has a card on the main screen. The first line shows one
+status:
+
+.. list-table::
+   :header-rows: 1
+   :widths: 30 70
+
+   * - Status
+     - Meaning
+   * - **Everything OK**
+     - The device is connected and new data arrived from it within the last
+       24 hours.
+   * - **Waiting for first data**
+     - The device is connected, but no data has been received from it yet.
+   * - **No new data**
+     - The device is connected, but no new data has arrived for more than
+       24 hours. A **Help** button appears below the text.
+   * - **Not reachable**
+     - The phone cannot connect to the device.
+
+While the device is connected, a short line below its name shows when data last
+came from the device and whether it has been **sent** or is still **sending**,
+for example *Data 12 min ago · sent*. Right after waiting data has been uploaded,
+the line briefly shows **Data sent**.
+
+The button on the right depends on the connection:
+
+- **Connected:** **Check fit** opens the :ref:`fit check <garmin-check-fit>`.
+- **Not reachable:** **Try again** opens the help screen and starts reconnecting
+  at once. If the device answers and data arrives, the screen closes by itself.
+
+.. Screenshot needed (EN + DE): device card with Everything OK, and with Not reachable and Try again.
+
+**Device not reachable** lists what to check for the device:
+
+- Bluetooth is on. The app shows this live; if Bluetooth is off, turn it on in
+  the iPhone settings.
+- The device is within a few metres of the iPhone.
+- A watch is awake: press any button on the watch. A CIRQA band is charged:
+  briefly connect it to the charging cable.
+
+If the Garmin Connect app is installed on the iPhone, the screen also warns that
+it can take over the connection, so JTrack receives no data. Close Garmin Connect
+or ask the study team what to do. **Try again** reports whether the device was
+reached and data received. If it still does not work, contact the study team.
+
+.. Screenshot needed (EN + DE): Device not reachable checklist; ideally also the Garmin Connect warning.
 
 |
 
@@ -449,6 +580,12 @@ Before unpairing, use the available synchronization controls to retrieve and upl
 .. warning::
 
    Unpairing a device stops future wearable data collection for the study.
+
+On iOS, the unpair confirmation warns when the device still has unsent data.
+Data already saved on the phone is kept for upload, but data still on the
+device may not be collected after unpairing. If unpairing fails, try again.
+
+.. Screenshot needed (EN + DE): unpair confirmation with the unsent-data warning.
 
 .. raw:: html
 
@@ -600,6 +737,64 @@ On iOS, open **Administration → Garmin Debug** for the protected diagnostics.
 Some **Advanced** and **Console** controls remain in English even when the app
 language is German; use their displayed labels. These tools are for study staff,
 not routine participant actions.
+
+In this administrator view, two icons in the navigation bar open the
+:ref:`functionality check <garmin-functionality-check>` (stethoscope) and the
+:ref:`Garmin data <garmin-data-dashboard>` dashboard (chart).
+
+.. Screenshot needed (EN + DE): administrator Garmin dashboard showing the two new navigation-bar icons.
+
+.. _garmin-functionality-check:
+
+Functionality Check
+-------------------------------------------
+
+The **Functionality check** tests one paired device from end to end. It takes
+about two to three minutes and is safe during a running study. The participant,
+or the staff member testing the device, wears it, moves the arm, and walks about
+20 steps during the live test. Choose **Start check**; **Cancel check** stops it,
+and **Run again** repeats it. The screen shows when the last check ran.
+
+The result shows the number of passed items, warnings, and failures, grouped
+into four sections:
+
+- **Device:** connection, battery level, and firmware. A low battery or a
+  pending firmware update is a warning; during a firmware update, run the check
+  afterwards.
+- **Study setup:** whether each study sensor is supported by the model, included
+  in the Garmin licence, and enabled for recording on the device. Without a study
+  configuration, the check covers everything the device supports.
+- **Live sensors:** whether live values arrive during a countdown, for example
+  heart rate with a stable lock, movement, and counted steps. Some sensors need
+  more time or stillness before they report a valid value.
+- **Recording and sync:** whether a sync from the device succeeds and new
+  recorded data was saved. If no new data was saved, wear the device longer and
+  check again.
+
+.. Screenshot needed (EN + DE): functionality check start screen, live countdown, and result with sections.
+
+.. _garmin-data-dashboard:
+
+Garmin Data and Sync Log
+-------------------------------------------
+
+**Garmin data** shows what happened during recent syncs and what is still
+waiting on the phone.
+
+- **Syncs (last 7 days):** a chart of syncs, coloured by what started them:
+  **App start**, **App opened**, **Background task**, **Watch reconnected**,
+  **Manual**, **Pairing**, **Functionality check**, or **Leaving study**. Expand
+  an entry in the list below the chart to see how long the sync took, the data
+  points per sensor with the time span they cover, and the result: **Complete**,
+  **Incomplete**, **Failed**, **Skipped**, or **Interrupted**.
+- **Unsent on this phone:** one chart per sensor of the data not yet sent to the
+  server. Large series show only the newest data points; text values are listed
+  but not plotted.
+
+Syncs are recorded only from the app version that introduced this dashboard;
+earlier syncs do not appear.
+
+.. Screenshot needed (EN + DE): Garmin data with the sync chart and an expanded entry, and the unsent-data charts.
 
 Overwrite Watch Configuration
 -------------------------------------------
