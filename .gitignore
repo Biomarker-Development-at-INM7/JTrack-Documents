@@ -6,3 +6,6 @@ docs/.DS_Store
 # Compiled translation catalogs and Python caches
 docs/source/locale/**/*.mo
 __pycache__/
+
+# Sphinx build output (Read the Docs builds its own)
+docs/build/

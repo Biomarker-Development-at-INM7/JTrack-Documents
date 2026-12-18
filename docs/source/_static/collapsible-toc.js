@@ -1,5 +1,8 @@
 // Keep long page contents compact while retaining ordinary heading links.
 document.addEventListener("DOMContentLoaded", () => {
+  // Fall back to English labels if the generated UI strings did not load,
+  // so a missing data file cannot stop the sidebar from collapsing.
+  const ui = Object.assign({ collapse: "Collapse", expand: "Expand" }, window.JTRACK_UI || {});
   const branches = [];
   document.querySelectorAll(".toc-tree li").forEach((item, index) => {
     const children = Array.from(item.children);
@@ -24,7 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
       list.hidden = !open;
       button.textContent = open ? "▾" : "▸";
       button.setAttribute("aria-expanded", String(open));
-      button.setAttribute("aria-label", `${open ? window.JTRACK_UI.collapse : window.JTRACK_UI.expand} ${link.textContent.trim()}`);
+      button.setAttribute("aria-label", `${open ? ui.collapse : ui.expand} ${link.textContent.trim()}`);
     };
     setOpen(false);
     const branch = { item, link, setOpen, manuallyOpen: false };

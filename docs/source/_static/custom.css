@@ -196,3 +196,127 @@ ul.search li p.context {
 .language-switcher a { flex: 1; text-align: center; padding: 0.4rem; border: 1px solid var(--color-sidebar-link-text); border-radius: 0.35rem; }
 .language-switcher a[aria-current="true"] { font-weight: 700; background: var(--color-background-secondary); box-shadow: inset 0 -3px var(--color-brand-primary); }
 .language-switcher a:hover, .language-switcher a:focus-visible { background: var(--color-background-secondary); outline: 2px solid var(--color-brand-primary); outline-offset: 2px; }
+
+/* Screenshot layouts (see the .. container:: screens / screen-text blocks).
+   On large screens images sit side by side; on phones they stack. */
+.screens {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.screens > a.image-reference,
+.screens > img,
+.screens > figure {
+    flex: 0 1 auto;
+    max-width: 100%;
+    margin: 0;
+}
+
+.screens img,
+.screen-text img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.screens figure {
+    text-align: center;
+}
+
+.screens figcaption {
+    margin-top: 0.5rem;
+    font-weight: 700;
+}
+
+.screen-text {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.75rem;
+    margin: 1.5rem 0;
+}
+
+.screen-text > a.image-reference,
+.screen-text > img {
+    flex: 0 0 auto;
+    max-width: 45%;
+}
+
+.screen-text > .screen-text-body {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.screen-text > .screen-text-body > :first-child {
+    margin-top: 0;
+}
+
+@media (max-width: 40em) {
+    .screen-text {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .screen-text > a.image-reference,
+    .screen-text > img {
+        max-width: 100%;
+    }
+
+    /* Text first, then its screenshot, as on the rest of the page. */
+    .screen-text > .screen-text-body {
+        order: -1;
+        width: 100%;
+    }
+}
+
+/* Screenshot cards: several screenshots side by side, each with its own text
+   below (.. container:: screen-cards, one nested .. container:: card each). */
+.screen-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.screen-cards > .card {
+    flex: 1 1 14rem;
+    max-width: 22rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.screen-cards > .card > a.image-reference,
+.screen-cards > .card > img {
+    margin-bottom: 0.75rem;
+}
+
+.screen-cards img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.screen-cards > .card > :not(a):not(img) {
+    align-self: stretch;
+    margin-top: 0;
+}
+
+.screen-cards > .card ul {
+    padding-left: 1.2rem;
+}
+
+/* Four step cards: two per row on wide screens instead of three plus one. */
+.screen-cards.four > .card {
+    flex-basis: 16rem;
+    max-width: 20rem;
+}
+
+.screen-cards > .card ol {
+    padding-left: 1.6rem;
+}

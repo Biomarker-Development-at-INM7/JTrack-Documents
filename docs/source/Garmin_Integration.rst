@@ -201,8 +201,6 @@ Example configuration:
 
 The wearable configuration is downloaded after enrollment and stored on the phone. Each configured entry can specify the wearable, signal name, sampling rate, and unit. JTrack Social exposes the effective wearable configuration in its information and administration views.
 
-|
-
 Configure on the Phone (JTrack Social)
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
@@ -214,125 +212,8 @@ Pairing after Enrollment
 After successful enrollment into a Garmin-enabled study, participants can pair their Garmin smartwatch directly inside the JTrack Social app by either responding to the popup or going to the Garmin Dashboard and clicking ``Pair``.
 The popup will guide the user through the process.
 
-On iOS, open **Garmin** from the main menu and choose **Pair device** or **+**.
-Under **Add device**, select the model your study uses. Keep the device nearby,
-enable Bluetooth, and pair through JTrack rather than the iPhone Bluetooth
-settings or Garmin Connect.
-
-If the study allows other models, **Other Garmin watch** appears in its own
-section below the study's models. Use it only when the study team has asked you
-to. After pairing, JTrack checks whether the watch supports everything the
-study collects (see :ref:`garmin-compatibility-check`).
-
-.. image:: image/Social/iOS/garmin/GarminAddDeviceEN.jpg
-   :width: 320px
-   :align: center
-   :alt: Add device list with the study's models and the Other Garmin watch section
-
-The guide draws each step on the watch. Press the upper-right button, then
-open **Settings → Connectivity → Phone → Pair Phone**. On older firmware, the
-path is **Settings → Connectivity → Pair Phone**; turn on **Show older menu
-screenshots** in the guide to see those menus. Keep the watch awake. When the
-watch shows a QR code, **do not scan it**: continue in JTrack.
-
-|pairBluetooth| |pairButton|
-
-.. |pairBluetooth| image:: image/Social/iOS/garmin/GarminPairBluetoothEN.jpg
-   :width: 240px
-   :alt: Pairing guide asking to enable Bluetooth and to pair in JTrack rather than in the iPhone settings or Garmin Connect
-
-.. |pairButton| image:: image/Social/iOS/garmin/GarminPairButtonEN.jpg
-   :width: 240px
-   :alt: Pairing guide showing the upper-right watch button to press
-
-|menuSettings| |menuConnectivity| |menuPhone| |menuPairPhone|
-
-.. |menuSettings| image:: image/Social/iOS/garmin/GarminPairMenuSettingsEN.jpg
-   :width: 180px
-   :alt: Watch illustration: scroll down and tap Settings
-
-.. |menuConnectivity| image:: image/Social/iOS/garmin/GarminPairMenuConnectivityEN.jpg
-   :width: 180px
-   :alt: Watch illustration: tap Connectivity
-
-.. |menuPhone| image:: image/Social/iOS/garmin/GarminPairMenuPhoneEN.jpg
-   :width: 180px
-   :alt: Watch illustration: tap Phone
-
-.. |menuPairPhone| image:: image/Social/iOS/garmin/GarminPairMenuPairPhoneEN.jpg
-   :width: 180px
-   :alt: Watch illustration: tap Pair Phone, with the QR code note and the older menus switch
-
-For the **CIRQA Smart Band**, connect the band to its charging cable and plug
-the cable into USB power. A flashing purple light means the band is ready to
-pair. If it does not flash, press the button three times quickly. If the band
-was paired with a phone before, first remove that Bluetooth pairing in the
-phone's settings.
-
-|cirqaCharge| |cirqaLight|
-
-.. |cirqaCharge| image:: image/Social/iOS/garmin/GarminPairCirqaChargeEN.jpg
-   :width: 240px
-   :alt: Pairing guide: connect CIRQA to its charging cable and USB power
-
-.. |cirqaLight| image:: image/Social/iOS/garmin/GarminPairCirqaLightEN.jpg
-   :width: 280px
-   :alt: Pairing guide: a flashing purple light means CIRQA is ready to pair
-
-In the device search, wait for the intended device to appear; an empty search
-screen is not a successful pairing. If a study limits the number or type of
-paired devices, unpair an existing device or choose another permitted type.
-After data collection has ended, **Data collection complete** appears and new
-devices can no longer be paired for that enrollment.
-
-|pairSearch| |cirqaSearch|
-
-.. |pairSearch| image:: image/Social/iOS/garmin/GarminPairSearchEN.jpg
-   :width: 240px
-   :alt: Device search for a vívoactive 6 while no device has been found yet, with Start Scan
-
-.. |cirqaSearch| image:: image/Social/iOS/garmin/GarminPairCirqaSearchEN.jpg
-   :width: 240px
-   :alt: Device search for CIRQA while no device has been found yet, with Start Scan
-
-.. raw:: html
-
-   <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
-
-      <div style="text-align:center;">
-         <img src="_static/GarminPairingSelect.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Step 4</strong></div>
-      </div>
-
-      <div style="text-align:center;">
-         <img src="_static/GarminPairingProcess.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Pairing process</strong></div>
-      </div>
-    </div>
-
-
-.. only:: language_de
-
-   .. image:: image/DE/Social/iOS/garmin/SocialGarminEmpty.png
-      :width: 300px
-      :align: center
-      :alt: Garmin screen with no paired devices and the Pair device control
-
-On Android, open **Garmin** from the main menu, scan for nearby watches, select the intended device, and choose **Connect selected watch**. Confirm that the pairing codes match. If Android requests a companion-device association, confirm the intended watch and then check its status. Companion registration is separate from sensor settings and does not guarantee uninterrupted background collection.
-
-.. only:: language_de
-
-   .. raw:: html
-
-      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminEmptyDE.jpg" alt="SocialAndroidGarminEmptyDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminSelectDE.jpg" alt="SocialAndroidGarminSelectDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminPairDE.jpg" alt="SocialAndroidGarminPairDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminPairCompanionDE.jpg" alt="SocialAndroidGarminPairCompanionDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminCompanionDE.jpg" alt="SocialAndroidGarminCompanionDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminPairedDE.jpg" alt="SocialAndroidGarminPairedDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-      </div>
-
+The steps differ by platform: see :ref:`Android <garmin-android-pair>` and
+:ref:`iOS <garmin-ios-pair>`.
 
 After pairing, JTrack Social configures the Garmin device according to the study settings defined in JDash.
 
@@ -344,13 +225,350 @@ This includes:
 
 The configuration process may take several seconds.
 
+Configure the Watch
+-------------------------------------------
+
+When starting a Garmin watch for the first time information about the user is being asked by the watch (age, gender, weight, height, etc.).
+This is required by Garmin for internal Watch algorithms to function properly.
+Occasionally, e.g. if a watch has not been set-up by a participant, an additional configuration of user settings on the watch is needed.
+Therefore a configuration dialogue appears that asks for relevant information after a successful pairing. These get passed straight to the watch.
+
+These profile values are passed to the watch so Garmin's internal algorithms can operate correctly. JTrack does not use them as research measurements or upload them as participant sensor records.
+
+Unpairing
+-------------------------------------------
+
+Participants can pair or unpair Garmin devices directly inside the Garmin Dashboard.
+Pairing works in the same way as explained in :ref:`garmin-pair`.
+
+Unpairing disables future JTrack collection from that watch and removes the app-side device association and watch-side study configuration.
+
+Before unpairing, use the available synchronization controls to retrieve and upload pending records. Unpairing removes:
+
+- Device association
+- Active synchronization
+- Watch-side study configuration
+
+.. warning::
+
+   Unpairing a device stops future wearable data collection for the study.
+
+Sync to Phone
+-------------------------------------------
+
+Wearable data is first synchronized locally from the Garmin watch to the participant phone and then ingested from FIT into Core Data.
+
+Synchronization can occur:
+
+- Automatically in the background
+- Whenever the app becomes active
+- Manually using ``Sync to Phone``
+
+The synchronization process downloads new recordings, processes both custom-logging and wellness FIT files, downsamples configured signals, and inserts the resulting records in batches. iOS may limit background execution time; JTrack therefore also retries this work in the foreground.
+
+Send to Server
+-------------------------------------------
+
+After synchronization and local FIT ingestion, Garmin records are sent sequentially by sensor to the study server.
+
+Uploads occur automatically when all of these conditions are met:
+
+- Wi-Fi is connected
+- Internet access is available
+- The server is reachable
+- Background processing is permitted
+
+Wearable transfer is Wi-Fi-only. Participants and administrators may also trigger synchronization and upload from the Garmin Dashboard. General manual phone-data synchronization does not duplicate Garmin transfer because the wearable dashboard owns this workflow.
+
+.. important::
+
+   When the study duration has ended, JTrack stops starting new Garmin collection and does not fetch additional wearable data during the 48-hour final SensorKit waiting period. The final verified study-leave workflow handles data that was already stored locally.
+
+Firmware Update
+-------------------------------------------
+
+The Garmin Dashboard can detect and perform firmware updates made available through Garmin device services.
+
+Participants may be prompted to update the watch firmware. Study staff should schedule updates so they do not interrupt an active measurement or synchronization.
+
+.. note::
+
+   Firmware updates are handled through Garmin device services and may require several minutes.
+
+|
+
+.. _garmin-android:
+
+Android
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+.. _garmin-android-pair:
+
+Pair the Watch
+-------------------------------------------
+
+On Android, open **Garmin** from the main menu, scan for nearby watches, select the intended device, and choose **Connect selected watch**. Confirm that the pairing codes match. If Android requests a companion-device association, confirm the intended watch and then check its status. Companion registration is separate from sensor settings and does not guarantee uninterrupted background collection.
+
+.. only:: language_de
+
+   .. container:: screens
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminEmptyDE.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminSelectDE.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminPairDE.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminPairCompanionDE.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminCompanionDE.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminPairedDE.jpg
+         :width: 280px
+
+Configure the Watch
+-------------------------------------------
+
+On Android, the profile uses **age** rather than a birth date. Review height, weight, sex, dominant hand, date and time formats, and units, then choose **Save to Garmin watch** and wait for synchronization.
+
+.. container:: screens
+
+   .. image:: _static/AndroidGarminConfig.jpg
+      :width: 280px
+
+   .. only:: language_de
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminCOnfig2DE.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminConfigApplyDE.jpg
+         :width: 280px
+
+Garmin Dashboard
+-------------------------------------------
+
+The Garmin Dashboard is accessible from the main menu:
+
+.. container:: screens
+
+   .. image:: _static/AndroidGarminStart.jpg
+      :width: 280px
+
+   .. image:: _static/AndroidGarminOverview.png
+      :width: 280px
+
+On Android, the main-screen Garmin card distinguishes an ongoing watch synchronization from a completed connection state. Check the last synchronization time separately from the server upload.
+
+.. only:: language_de
+
+   .. container:: screens
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidMainGarminSyncDE.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidMainGarminDoneDE.jpg
+         :width: 280px
+
+Remove the Watch
+-------------------------------------------
+
+On Android, **Remove watch** removes the watch from JTrack, disables Garmin logging, and removes this app's companion association. The watch may remain paired in Android or Garmin system settings.
+
+.. only:: language_de
+
+   .. container:: screens
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminUnpairDE.jpg
+         :width: 280px
+
+Firmware Update
+-------------------------------------------
+
+On Android, the firmware prompt lists available updates. **Queue update** schedules the download; the next Garmin synchronization needs internet access to complete correctly.
+
+.. only:: language_de
+
+   .. container:: screens
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidGarminFirmwareDE.jpg
+         :width: 280px
+
+Administrator Tools
+-------------------------------------------
+
+Garmin Settings, Live and Sleep Debug
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Android provides **Garmin Settings** for sensor switches and sampling frequencies, **Garmin Live** for current values, and **Garmin Sleep Debug** for inspecting already synchronized sleep files from the last eight days. Sleep-debug results are not saved in JTrack or uploaded. Sensor names and some diagnostic controls remain in English in the German app.
+
+.. only:: language_de
+
+   .. container:: screens
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings1.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings2.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings3.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidAdminGarminLiveDE.jpg
+         :width: 280px
+
+      .. image:: image/DE/Social/Android/garmin/SocialAndroidAdminGarminSleepDE.jpg
+         :width: 280px
+
+Advanced and Console
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The **Advanced** and **Console** tabs show the SDK status and the processing log,
+as described for iOS in :ref:`garmin-advanced` and :ref:`garmin-console`.
+
+.. container:: screens
+
+   .. image:: _static/AndroidGarminAdvanced.jpg
+      :width: 280px
+
+   .. image:: _static/AndroidGarminConsole.jpg
+      :width: 280px
+
+|
+
+.. _garmin-ios:
+
+iOS
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+.. _garmin-ios-pair:
+
+Pair a Device
+-------------------------------------------
+
+.. container:: screen-text
+
+   .. image:: image/Social/iOS/garmin/GarminAddDeviceEN.jpg
+      :width: 320px
+      :alt: Add device list with the study's models and the Other Garmin watch section
+
+   .. container:: screen-text-body
+
+      On iOS, open **Garmin** from the main menu and choose **Pair device** or **+**.
+      Under **Add device**, select the model your study uses. Keep the device nearby,
+      enable Bluetooth, and pair through JTrack rather than the iPhone Bluetooth
+      settings or Garmin Connect.
+
+      If the study allows other models, **Other Garmin watch** appears in its own
+      section below the study's models. Use it only when the study team has asked you
+      to. After pairing, JTrack checks whether the watch supports everything the
+      study collects (see :ref:`garmin-compatibility-check`).
+
+.. _garmin-ios-pair-vivoactive:
+
+Pair a vívoactive 6
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The guide draws each step on the watch. Press the upper-right button, then
+open **Settings → Connectivity → Phone → Pair Phone**. On older firmware, the
+path is **Settings → Connectivity → Pair Phone**; turn on **Show older menu
+screenshots** in the guide to see those menus. Keep the watch awake. When the
+watch shows a QR code, **do not scan it**: continue in JTrack.
+
+.. container:: screens
+
+   .. image:: image/Social/iOS/garmin/GarminPairBluetoothEN.jpg
+      :width: 240px
+      :alt: Pairing guide asking to enable Bluetooth and to pair in JTrack rather than in the iPhone settings or Garmin Connect
+
+   .. image:: image/Social/iOS/garmin/GarminPairButtonEN.jpg
+      :width: 240px
+      :alt: Pairing guide showing the upper-right watch button to press
+
+.. container:: screens
+
+   .. image:: image/Social/iOS/garmin/GarminPairMenuSettingsEN.jpg
+      :width: 180px
+      :alt: Watch illustration: scroll down and tap Settings
+
+   .. image:: image/Social/iOS/garmin/GarminPairMenuConnectivityEN.jpg
+      :width: 180px
+      :alt: Watch illustration: tap Connectivity
+
+   .. image:: image/Social/iOS/garmin/GarminPairMenuPhoneEN.jpg
+      :width: 180px
+      :alt: Watch illustration: tap Phone
+
+   .. image:: image/Social/iOS/garmin/GarminPairMenuPairPhoneEN.jpg
+      :width: 180px
+      :alt: Watch illustration: tap Pair Phone, with the QR code note and the older menus switch
+
+.. container:: screens
+
+   .. image:: image/Social/iOS/garmin/GarminPairSearchEN.jpg
+      :width: 240px
+      :alt: Device search for a vívoactive 6 while no device has been found yet, with Start Scan
+
+.. _garmin-ios-pair-cirqa:
+
+Pair a CIRQA Smart Band
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. container:: screen-cards
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminPairCirqaChargeEN.jpg
+         :width: 240px
+         :alt: Pairing guide: connect CIRQA to its charging cable and USB power
+
+      For the **CIRQA Smart Band**, connect the band to its charging cable and plug
+      the cable into USB power.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminPairCirqaLightEN.jpg
+         :width: 280px
+         :alt: Pairing guide: a flashing purple light means CIRQA is ready to pair
+
+      A flashing purple light means the band is ready to pair. If it does not
+      flash, press the button three times quickly. If the band was paired with a
+      phone before, first remove that Bluetooth pairing in the phone's settings.
+
+.. container:: screens
+
+   .. image:: image/Social/iOS/garmin/GarminPairCirqaSearchEN.jpg
+      :width: 240px
+      :alt: Device search for CIRQA while no device has been found yet, with Start Scan
+
+Search and Connect
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In the device search, wait for the intended device to appear; an empty search
+screen is not a successful pairing. If a study limits the number or type of
+paired devices, unpair an existing device or choose another permitted type.
+After data collection has ended, **Data collection complete** appears and new
+devices can no longer be paired for that enrollment.
+
+.. only:: language_de
+
+   .. image:: image/DE/Social/iOS/garmin/SocialGarminEmpty.png
+      :width: 300px
+      :align: center
+      :alt: Garmin screen with no paired devices and the Pair device control
+
 In the device list, select the **+** beside the study watch and wait while
 **Connecting** is shown. If it is not listed, use **Start scan** and the
 on-screen pairing-mode help before trying again.
 
 .. _garmin-compatibility-check:
 
-Study Compatibility Check (iOS)
+Study Compatibility Check
 -------------------------------------------
 
 When a participant pairs a watch through **Other Garmin watch**, JTrack checks
@@ -374,54 +592,25 @@ sensors; the missing data will not be collected.
    wearable entry sets "other_models": true (missing means false), or when the
    study lists no specific models.
 
-|
-
 Configure the Watch
 -------------------------------------------
 
-When starting a Garmin watch for the first time information about the user is being asked by the watch (age, gender, weight, height, etc.).
-This is required by Garmin for internal Watch algorithms to function properly.
-Occasionally, e.g. if a watch has not been set-up by a participant, an additional configuration of user settings on the watch is needed.
-Therefore a configuration dialogue appears that asks for relevant information after a successful pairing. These get passed straight to the watch.
+.. container:: screen-text
 
-.. raw:: html
+   .. image:: _static/GarminDashboardConfigAfterPairing.png
+      :width: 280px
 
-   <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
+   .. container:: screen-text-body
 
-      <div style="text-align:center;">
-         <img src="_static/GarminDashboardConfigAfterPairing.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>iOS</strong></div>
-      </div>
+      .. note::
 
-      <div style="text-align:center;">
-         <img src="_static/AndroidGarminConfig.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Android</strong></div>
-      </div>
-
-   </div>
-
-.. note::
-
-   Enter the requested birth year, height, weight, and biological sex, and review
-   the date format, time format, and units. On iOS, use **Save to device** to apply
-   the profile. The example values in the screenshot are not recommended settings.
-
-On Android, the profile uses **age** rather than a birth date. Review height, weight, sex, dominant hand, date and time formats, and units, then choose **Save to Garmin watch** and wait for synchronization.
-
-.. only:: language_de
-
-   .. raw:: html
-
-      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminCOnfig2DE.jpg" alt="SocialAndroidGarminCOnfig2DE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminConfigApplyDE.jpg" alt="SocialAndroidGarminConfigApplyDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-      </div>
-
-These profile values are passed to the watch so Garmin's internal algorithms can operate correctly. JTrack does not use them as research measurements or upload them as participant sensor records.
+         Enter the requested birth year, height, weight, and biological sex, and review
+         the date format, time format, and units. On iOS, use **Save to device** to apply
+         the profile. The example values in the screenshot are not recommended settings.
 
 .. _garmin-check-fit:
 
-Check Fit (iOS)
+Check Fit
 -------------------------------------------
 
 **Check fit** confirms that the optical heart-rate sensor has a stable reading,
@@ -430,35 +619,41 @@ pairing, when the device profile is saved or postponed with **Later**. It is als
 available at any time from the device card on the main screen while the device
 is connected.
 
-Put the device on and keep the arm still. The check reads live heart-rate data
-for up to one minute and continues automatically while the participant adjusts
-the device. The screen lists how to wear it:
+.. container:: screen-cards
 
-- Snug but comfortable, so it does not slide.
-- About one finger's width above the wrist bone.
-- The sensor on the back touches the skin.
-- Keep the arm still while checking.
+   .. container:: card
 
-**Worn correctly** means the sensor has good skin contact. If the fit cannot be
-confirmed within a minute, adjust the device and choose **Try again**; contact
-the study team if this keeps happening. **Device not connected** means the device
-must be nearby and charged. The check is offered only for devices with a
-heart-rate sensor. During pairing, **Skip check** continues without it. Live
-streaming stops when the check closes, to save battery.
+      .. image:: image/Social/iOS/garmin/GarminCheckFitMeasuringEN.jpg
+         :width: 260px
+         :alt: Check fit while measuring, with the wearing tips
 
-|fitMeasuring| |fitPassed|
+      Put the device on and keep the arm still. The check reads live heart-rate data
+      for up to one minute and continues automatically while the participant adjusts
+      the device. The screen lists how to wear it:
 
-.. |fitMeasuring| image:: image/Social/iOS/garmin/GarminCheckFitMeasuringEN.jpg
-   :width: 260px
-   :alt: Check fit while measuring, with the wearing tips
+      - Snug but comfortable, so it does not slide.
+      - About one finger's width above the wrist bone.
+      - The sensor on the back touches the skin.
+      - Keep the arm still while checking.
 
-.. |fitPassed| image:: image/Social/iOS/garmin/GarminCheckFitPassedEN.jpg
-   :width: 260px
-   :alt: Check fit result Worn correctly with the Done button
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminCheckFitPassedEN.jpg
+         :width: 260px
+         :alt: Check fit result Worn correctly with the Done button
+
+      **Worn correctly** means the sensor has good skin contact. If the fit cannot be
+      confirmed within a minute, adjust the device and choose **Try again**; contact
+      the study team if this keeps happening.
+
+**Device not connected** means the device must be nearby and charged. The check
+is offered only for devices with a heart-rate sensor. During pairing, **Skip
+check** continues without it. Live streaming stops when the check closes, to
+save battery.
 
 .. _garmin-device-card:
 
-Device Status on the Main Screen (iOS)
+Device Status on the Main Screen
 -------------------------------------------
 
 Each paired device has a card on the main screen. The first line shows one
@@ -481,6 +676,16 @@ status:
    * - **Not reachable**
      - The phone cannot connect to the device.
 
+If the study team has turned on **Watch often away from this phone**, a
+disconnected device shows **Not nearby** or **Bring near phone soon** instead,
+and **No new data** appears only after 3 days (see :ref:`garmin-often-apart`).
+
+Next to the device name, a small battery symbol shows the last battery level, for
+example *82 %*. It is grey normally, orange at 30 % or below, and red at 15 % or
+below. While the device is not connected, the last known level is shown dimmed.
+The level is read after each sync; a device that has never been read shows no
+battery symbol. Garmin does not report whether the device is charging.
+
 While the device is connected, a short line below its name shows when data last
 came from the device and whether it has been **sent** or is still **sending**,
 for example *Data 12 min ago · sent*. Right after waiting data has been uploaded,
@@ -488,66 +693,124 @@ the line briefly shows **Data sent**.
 
 The button on the right depends on the connection:
 
-- **Connected:** **Check fit** opens the :ref:`fit check <garmin-check-fit>`.
-- **Not reachable:** **Try again** opens the help screen and starts reconnecting
-  at once. If the device answers and data arrives, the screen closes by itself.
+.. container:: screen-cards
 
-|cardOK| |cardNotReachable|
+   .. container:: card
 
-.. |cardOK| image:: image/Social/iOS/garmin/SocialMainGarminOKEN.jpg
-   :width: 260px
-   :alt: Main screen with a device card showing Everything OK and the Check fit button
+      .. image:: image/Social/iOS/garmin/GarminCardOKEN.jpg
+         :width: 400px
+         :alt: Device card showing Everything OK, the battery level, and the Check fit button
 
-.. |cardNotReachable| image:: image/Social/iOS/garmin/GarminCardNotReachableEN.jpg
+      **Connected:** **Check fit** opens the :ref:`fit check <garmin-check-fit>`.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminCardNotReachableEN.jpg
+         :width: 400px
+         :alt: Device card showing Not reachable with the Try again button
+
+      **Not reachable:** **Try again** opens the help screen and starts reconnecting
+      at once. If the device answers and data arrives, the screen closes by itself.
+
+On small iPhones or with large text sizes, the card uses a smaller device image.
+With the largest accessibility text sizes, it shows no image, and the button
+spans the full width below the text.
+
+.. container:: screen-cards
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminNotReachableHelpEN.jpg
+         :width: 280px
+         :alt: Device not reachable help screen with the checks, the Garmin Connect warning, and Try again while reconnecting
+
+      **Device not reachable** lists what to check for the device:
+
+      - Bluetooth is on. The app shows this live; if Bluetooth is off, turn it on in
+        the iPhone settings.
+      - The device is within a few metres of the iPhone.
+      - A watch is awake: press any button on the watch. A CIRQA band is charged:
+        briefly connect it to the charging cable.
+
+      If the Garmin Connect app is installed on the iPhone, the screen also warns
+      that it can take over the connection, so JTrack receives no data. Close
+      Garmin Connect or ask the study team what to do.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminNotReachableSuccessEN.jpg
+         :width: 280px
+         :alt: Device not reachable help screen after Try again, reporting Connected. Data received.
+
+      **Try again** reports whether the device was reached and data received. If
+      it still does not work, contact the study team.
+
+.. _garmin-often-apart:
+
+Watch Often Away from This Phone
+-------------------------------------------
+
+Some participants are often away from the phone that collects their data, for
+example when a household shares one phone. Study staff can then turn on
+**Watch often away from this phone** under **Administration → General →
+Garmin**. The setting applies to all paired Garmin devices on this phone,
+takes effect immediately, and is reset when the participant leaves the study.
+
+With the setting on:
+
+- A disconnected device shows a grey **Not nearby** status instead of the red
+  **Not reachable**. The line with the time of the last data stays visible, and
+  **Try again** is shown in grey. Data is transferred the next time the device
+  is near the phone.
+- After 5 days without a transfer, the card shows an orange **Bring near phone
+  soon**, so the device's storage does not fill up. **Try again** is then shown
+  in blue again.
+- **No new data** appears only after 3 days without new data, instead of
+  24 hours.
+- Wear reminders address the household instead of the wearer.
+
+The 5-day limit is a safety margin. How long a device can store data depends on
+the model and on the sensors the study records; beat-to-beat intervals fill it
+fastest.
+
+.. image:: image/Social/iOS/garmin/GarminAdminOftenApartEN.jpg
    :width: 400px
-   :alt: Device card showing Not reachable with the Try again button
+   :align: center
+   :alt: Garmin section of the general administration settings with the Watch often away from this phone switch and its explanation
 
-**Device not reachable** lists what to check for the device:
+.. Screenshot needed (EN + DE): device card with Not nearby and with Bring near phone soon.
 
-- Bluetooth is on. The app shows this live; if Bluetooth is off, turn it on in
-  the iPhone settings.
-- The device is within a few metres of the iPhone.
-- A watch is awake: press any button on the watch. A CIRQA band is charged:
-  briefly connect it to the charging cable.
-
-If the Garmin Connect app is installed on the iPhone, the screen also warns that
-it can take over the connection, so JTrack receives no data. Close Garmin Connect
-or ask the study team what to do. **Try again** reports whether the device was
-reached and data received. If it still does not work, contact the study team.
-
-.. Screenshot needed (EN + DE): Device not reachable checklist; ideally also the Garmin Connect warning.
-
-|
+**Wear reminders:** if a paired device has been off the wrist for at least
+30 minutes, JTrack sends a notification asking to put it back on. It repeats at
+most every 3 hours and not between 22:00 and 07:00. With **Watch often away from
+this phone** on, the notification asks to make sure the person taking part in
+the study puts the device back on.
 
 Garmin Dashboard
 -------------------------------------------
 
-The Garmin Dashboard is accessible from the main menu:
+.. container:: screen-cards
 
-.. raw:: html
+   .. container:: card
 
-   <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
+      .. image:: _static/SocialMenuEN.jpg
+         :width: 280px
 
-      <div style="text-align:center;">
-         <img src="_static/GarminStart.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>iOS</strong></div>
-      </div>
+      Open the Garmin Dashboard from **Garmin** in the main menu.
 
-      <div style="text-align:center;">
-         <img src="_static/AndroidGarminStart.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Android</strong></div>
-      </div>
+   .. container:: card
 
-   </div>
+      .. image:: _static/GarminDashboardParticipantEN.jpg
+         :width: 280px
 
-It provides an overview of:
+      It provides an overview of:
 
-- Paired devices
-- Battery level
-- Connection state
-- Last synchronization
-- Local wearable data status
-- Synchronization and upload progress
+      - Paired devices
+      - Battery level
+      - Connection state
+      - Last synchronization
+      - Local wearable data status
+      - Synchronization and upload progress
 
 Compare the **Last sync** and **Last sent** timestamps: retrieving data from the
 watch and uploading it to the server are separate steps. **New data available**
@@ -561,140 +824,60 @@ steps from the Bluetooth connection state.
 
 The dashboard also provides manual synchronization and device management functionality.
 
-.. raw:: html
-
-   <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
-
-      <div style="text-align:center;">
-         <img src="_static/GarminDashboardParticipantEN.jpg" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>iOS</strong></div>
-      </div>
-
-      <div style="text-align:center;">
-         <img src="_static/AndroidGarminOverview.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Android</strong></div>
-      </div>
-
-   </div>
-
-|
-
-On Android, the main-screen Garmin card distinguishes an ongoing watch synchronization from a completed connection state. Check the last synchronization time separately from the server upload.
-
-.. only:: language_de
-
-   .. raw:: html
-
-      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidMainGarminSyncDE.jpg" alt="SocialAndroidMainGarminSyncDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidMainGarminDoneDE.jpg" alt="SocialAndroidMainGarminDoneDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-      </div>
-
-Pair / Unpair Devices
+Unpair a Device
 -------------------------------------------
 
-Participants can pair or unpair Garmin devices directly inside the Garmin Dashboard.
-Pairing works in the same way as explained in :ref:`garmin-pair`.
+.. container:: screen-cards
 
-Unpairing disables future JTrack collection from that watch and removes the app-side device association and watch-side study configuration.
+   .. container:: card
 
-Before unpairing, use the available synchronization controls to retrieve and upload pending records. Unpairing removes:
+      .. image:: _static/GarminUnpairEN.jpg
+         :width: 280px
 
-- Device association
-- Active synchronization
-- Watch-side study configuration
+      On iOS, the unpair confirmation warns when the device still has unsent data.
+      Data already saved on the phone is kept for upload, but data still on the
+      device may not be collected after unpairing. If unpairing fails, try again.
 
-.. warning::
+   .. container:: card
 
-   Unpairing a device stops future wearable data collection for the study.
+      .. image:: _static/GarminDashboardUnconnected.png
+         :width: 280px
 
-On iOS, the unpair confirmation warns when the device still has unsent data.
-Data already saved on the phone is kept for upload, but data still on the
-device may not be collected after unpairing. If unpairing fails, try again.
-
-.. Screenshot needed (EN + DE): unpair confirmation with the unsent-data warning.
-
-.. raw:: html
-
-   <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
-
-      <div style="text-align:center;">
-         <img src="_static/GarminUnpair.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Unpair</strong></div>
-      </div>
-
-      <div style="text-align:center;">
-         <img src="_static/GarminDashboardUnconnected.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Status after unpair</strong></div>
-      </div>
-
-   </div>
+      Status after unpair
 
 .. note::
    The app cannot override iOS Bluetooth settings. To remove the system-level Bluetooth association, open ``Settings -> Bluetooth`` on the iPhone and remove the Garmin watch manually.
 
-|
-
-On Android, **Remove watch** removes the watch from JTrack, disables Garmin logging, and removes this app's companion association. The watch may remain paired in Android or Garmin system settings.
-
-.. only:: language_de
-
-   .. raw:: html
-
-      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminUnpairDE.jpg" alt="SocialAndroidGarminUnpairDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-      </div>
-
-Sync to Phone
+Sync Pop-ups
 -------------------------------------------
 
-Wearable data is first synchronized locally from the Garmin watch to the participant phone and then ingested from FIT into Core Data.
+.. container:: screen-cards
 
-Synchronization can occur:
+   .. container:: card
 
-- Automatically in the background
-- Whenever the app becomes active
-- Manually using ``Sync to Phone``
+      .. only:: language_de
 
-The synchronization process downloads new recordings, processes both custom-logging and wellness FIT files, downsamples configured signals, and inserts the resulting records in batches. iOS may limit background execution time; JTrack therefore also retries this work in the foreground.
+         .. image:: image/DE/Social/iOS/overview/SocialMainSyncDE.jpg
+            :width: 300px
+            :alt: Synchronization popup showing progress and an explanation of firmware or larger Garmin transfers
 
+      .. only:: language_en
 
-On iOS, the synchronization popup shows percentage progress and explains that
-firmware transfers or larger Garmin recordings may take a few minutes. Keep
-the watch nearby and let the operation finish before checking the timestamps.
+         .. image:: _static/GarminSave.png
+            :width: 280px
 
-.. only:: language_de
+      On iOS, the synchronization popup shows percentage progress and explains that
+      firmware transfers or larger Garmin recordings may take a few minutes. Keep
+      the watch nearby and let the operation finish before checking the timestamps.
 
-   .. image:: image/DE/Social/iOS/overview/SocialMainSyncDE.PNG
-      :width: 350px
-      :align: center
-      :alt: Synchronization popup showing progress and an explanation of firmware or larger Garmin transfers
+   .. container:: card
 
-.. only:: language_en
+      .. image:: image/Social/iOS/garmin/GarminStartupCheckEN.jpg
+         :width: 280px
+         :alt: Main screen with the Checking pop-up for the paired device and the note that firmware or larger Garmin transfers may take a few minutes
 
-   .. image:: _static/GarminSave.png
-      :width: 350
-      :align: center
-
-|
-
-Send to Server
--------------------------------------------
-
-After synchronization and local FIT ingestion, Garmin records are sent sequentially by sensor to the study server.
-
-Uploads occur automatically when all of these conditions are met:
-
-- Wi-Fi is connected
-- Internet access is available
-- The server is reachable
-- Background processing is permitted
-
-Wearable transfer is Wi-Fi-only. Participants and administrators may also trigger synchronization and upload from the Garmin Dashboard. General manual phone-data synchronization does not duplicate Garmin transfer because the wearable dashboard owns this workflow.
-
-.. important::
-
-   When the study duration has ended, JTrack stops starting new Garmin collection and does not fetch additional wearable data during the 48-hour final SensorKit waiting period. The final verified study-leave workflow handles data that was already stored locally.
+      When the app starts, it first shows **Checking** with the device name and the
+      same note while it reconnects to the paired device.
 
 .. only:: language_en
 
@@ -702,14 +885,8 @@ Wearable transfer is Wi-Fi-only. Participants and administrators may also trigge
       :width: 350
       :align: center
 
-|
-
 Firmware Update
 -------------------------------------------
-
-The Garmin Dashboard can detect and perform firmware updates made available through Garmin device services.
-
-Participants may be prompted to update the watch firmware. Study staff should schedule updates so they do not interrupt an active measurement or synchronization.
 
 The iOS **Garmin Update available** prompt offers **Perform now** or
 **Remind me later** and asks you to keep the watch nearby with more than
@@ -725,11 +902,6 @@ firmware after completion rather than inferring success from a progress bar.
       :align: center
       :alt: Garmin firmware update prompt with battery guidance, Perform now, and Remind me later
 
-
-.. note::
-
-   Firmware updates are handled through Garmin device services and may require several minutes.
-
 .. image:: _static/GarminFirmwareUpdate.png
    :width: 350
    :align: center
@@ -741,151 +913,145 @@ firmware after completion rather than inferring success from a progress bar.
       :align: center
       :alt: Paired Garmin dashboard displaying firmware version, battery level, and synchronization and sent timestamps
 
-
-On Android, the firmware prompt lists available updates. **Queue update** schedules the download; the next Garmin synchronization needs internet access to complete correctly.
-
-.. only:: language_de
-
-   .. raw:: html
-
-      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidGarminFirmwareDE.jpg" alt="SocialAndroidGarminFirmwareDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-      </div>
-
-
-|
-
 .. _garmin-admin-tools:
 
-Features for Study Administrators
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Administrator Tools
+-------------------------------------------
 
-On iOS, open **Administration → Garmin Debug** for the protected diagnostics.
-Some **Advanced** and **Console** controls remain in English even when the app
-language is German; use their displayed labels. These tools are for study staff,
-not routine participant actions.
+.. container:: screen-text
 
-In this administrator view, two icons in the navigation bar open the
-:ref:`functionality check <garmin-functionality-check>` (stethoscope) and the
-:ref:`Garmin data <garmin-data-dashboard>` dashboard (chart).
+   .. image:: image/Social/iOS/garmin/GarminAdminDashboardEN.jpg
+      :width: 300px
+      :alt: Administrator Garmin dashboard with functionality check, Garmin data, and help icons in the navigation bar
 
-.. image:: image/Social/iOS/garmin/GarminAdminDashboardEN.jpg
-   :width: 300px
-   :align: center
-   :alt: Administrator Garmin dashboard with functionality check, Garmin data, and help icons in the navigation bar
+   .. container:: screen-text-body
+
+      On iOS, open **Administration → Garmin Debug** for the protected diagnostics.
+      Some **Advanced** and **Console** controls remain in English even when the app
+      language is German; use their displayed labels. These tools are for study staff,
+      not routine participant actions.
+
+      In this administrator view, two icons in the navigation bar open the
+      :ref:`functionality check <garmin-functionality-check>` (stethoscope) and the
+      :ref:`Garmin data <garmin-data-dashboard>` dashboard (chart).
 
 .. _garmin-functionality-check:
 
 Functionality Check
--------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The **Functionality check** tests one paired device from end to end. It takes
-about two to three minutes and is safe during a running study. The participant,
-or the staff member testing the device, wears it, moves the arm, and walks about
-20 steps during the live test. Choose **Start check**; **Cancel check** stops it,
-and **Run again** repeats it. The screen shows when the last check ran.
+.. container:: screen-text
 
-The result shows the number of passed items, warnings, and failures, grouped
-into four sections:
+   .. image:: image/Social/iOS/garmin/GarminCheckStartEN.jpg
+      :width: 280px
+      :alt: Functionality check with device selection, last check result, and Start check
 
-- **Device:** connection, battery level, and firmware. A low battery or a
-  pending firmware update is a warning; during a firmware update, run the check
-  afterwards.
-- **Study setup:** whether each study sensor is supported by the model, included
-  in the Garmin licence, and enabled for recording on the device. Without a study
-  configuration, the check covers everything the device supports.
-- **Live sensors:** whether live values arrive during a countdown, for example
-  heart rate with a stable lock, movement, and counted steps. Some sensors need
-  more time or stillness before they report a valid value.
-- **Recording and sync:** whether a sync from the device succeeds and new
-  recorded data was saved. If no new data was saved, wear the device longer and
-  check again.
+   .. container:: screen-text-body
 
-|checkStart| |checkSetup| |checkLive|
+      The **Functionality check** tests one paired device from end to end. It takes
+      about two to three minutes and is safe during a running study. The participant,
+      or the staff member testing the device, wears it, moves the arm, and walks about
+      20 steps during the live test. Choose **Start check**; **Cancel check** stops it,
+      and **Run again** repeats it. The screen shows when the last check ran.
 
-.. |checkStart| image:: image/Social/iOS/garmin/GarminCheckStartEN.jpg
-   :width: 260px
-   :alt: Functionality check with device selection, last check result, and Start check
+      The result shows the number of passed items, warnings, and failures, grouped
+      into four sections:
 
-.. |checkSetup| image:: image/Social/iOS/garmin/GarminCheckStudySetupEN.jpg
-   :width: 260px
-   :alt: Study setup section with each study sensor enabled for recording on the device
+.. container:: screen-cards
 
-.. |checkLive| image:: image/Social/iOS/garmin/GarminCheckLiveSensorsEN.jpg
-   :width: 260px
-   :alt: Live sensors section with received values and sensors still receiving data
+   .. container:: card
 
-.. image:: image/Social/iOS/garmin/GarminCheckLiveCountdownEN.jpg
-   :width: 300px
-   :align: center
-   :alt: Live test countdown with Cancel check and the passed Device section
+      .. image:: image/Social/iOS/garmin/GarminCheckLiveCountdownEN.jpg
+         :width: 230px
+         :alt: Live test countdown with Cancel check and the passed Device section
+
+      **Device:** connection, battery level, and firmware. A low battery or a
+      pending firmware update is a warning; during a firmware update, run the check
+      afterwards.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminCheckStudySetupEN.jpg
+         :width: 230px
+         :alt: Study setup section with each study sensor enabled for recording on the device
+
+      **Study setup:** whether each study sensor is supported by the model, included
+      in the Garmin licence, and enabled for recording on the device. Without a study
+      configuration, the check covers everything the device supports.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminCheckLiveSensorsEN.jpg
+         :width: 230px
+         :alt: Live sensors section with received values and sensors still receiving data
+
+      **Live sensors:** whether live values arrive during a countdown, for example
+      heart rate with a stable lock, movement, and counted steps. Some sensors need
+      more time or stillness before they report a valid value.
+
+**Recording and sync:** whether a sync from the device succeeds and new
+recorded data was saved. If no new data was saved, wear the device longer and
+check again.
 
 .. _garmin-data-dashboard:
 
 Garmin Data and Sync Log
--------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Garmin data** shows what happened during recent syncs and what is still
 waiting on the phone.
 
-- **Syncs (last 7 days):** a chart of syncs, coloured by what started them:
-  **App start**, **App opened**, **Background task**, **Watch reconnected**,
-  **Manual**, **Pairing**, **Functionality check**, or **Leaving study**. Expand
-  an entry in the list below the chart to see how long the sync took, the data
-  points per sensor with the time span they cover, and the result: **Complete**,
-  **Incomplete**, **Failed**, **Skipped**, or **Interrupted**.
-- **Unsent on this phone:** one chart per sensor of the data not yet sent to the
-  server. Large series show only the newest data points; text values are listed
-  but not plotted.
+.. container:: screen-cards
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminDataSyncsEN.jpg
+         :width: 300px
+         :alt: Garmin data with the sync chart of the last 7 days and the list of syncs with trigger and result
+
+      **Syncs (last 7 days):** a chart of syncs, coloured by what started them:
+      **App start**, **App opened**, **Background task**, **Watch reconnected**,
+      **Manual**, **Pairing**, **Functionality check**, or **Leaving study**. Expand
+      an entry in the list below the chart to see how long the sync took, the data
+      points per sensor with the time span they cover, and the result: **Complete**,
+      **Incomplete**, **Failed**, **Skipped**, or **Interrupted**.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminDataUnsentEN.jpg
+         :width: 300px
+         :alt: Unsent data on this phone with one chart per sensor
+
+      **Unsent on this phone:** one chart per sensor of the data not yet sent to the
+      server. Large series show only the newest data points; text values are listed
+      but not plotted.
 
 Syncs are recorded only from the app version that introduced this dashboard;
 earlier syncs do not appear.
 
-.. image:: image/Social/iOS/garmin/GarminDataSyncsEN.jpg
-   :width: 300px
-   :align: center
-   :alt: Garmin data with the sync chart of the last 7 days and the list of syncs with trigger and result
-
-.. image:: image/Social/iOS/garmin/GarminDataUnsentEN.jpg
-   :width: 300px
-   :align: center
-   :alt: Unsent data on this phone with one chart per sensor
-
 Overwrite Watch Configuration
--------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Administrators can overwrite the active Garmin watch configuration directly from the app via the ``Config`` tab in the Garmin administration dashboard.
-The device card also offers **Device configuration**.
+.. container:: screen-text
 
-This allows updated user settings (age, gender, weight, height, etc.) for improved accuracy of Garmin measurements.
+   .. image:: _static/GarminAdminConfigEN.jpg
+      :width: 280px
 
-.. raw:: html
+   .. container:: screen-text-body
 
-   <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
+      Administrators can overwrite the active Garmin watch configuration directly from the app via the ``Config`` tab in the Garmin administration dashboard.
+      The device card also offers **Device configuration**.
 
-      <div style="text-align:center;">
-         <img src="_static/GarminDashboardConfig.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>iOS</strong></div>
-      </div>
-
-      <div style="text-align:center;">
-         <img src="_static/AndroidGarminConfig.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Android</strong></div>
-      </div>
-
-   </div>
+      This allows updated user settings (age, gender, weight, height, etc.) for improved accuracy of Garmin measurements.
 
 .. note::
 
     It may take some time for these changes to be properly applied to the Garmin watch.
 
-
-|
-
 .. _garmin-status-messages:
 
 Status Messages and Counters
--------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Open **Messages** on the Garmin dashboard to inspect connection errors and the
 last completed synchronization and data send. Read each timestamp separately:
@@ -893,113 +1059,84 @@ a connection error can coexist with a successful earlier transfer. Sensor
 counters accumulate **since counting began**; they do not represent the current
 number of records stored on the phone or the number still awaiting upload.
 
-.. only:: language_de
-
-   .. image:: image/DE/Social/iOS/garmin/SocialAdminGarminDebugMeldungen.jpg
-      :width: 300px
-      :align: center
-      :alt: Garmin messages showing connection error, completed transfers, timestamps, and cumulative sensor counters
+.. image:: image/Social/iOS/garmin/GarminAdminMessagesEN.jpg
+   :width: 300px
+   :align: center
+   :alt: Garmin messages showing completed transfers, timestamps, and cumulative sensor counters
 
 .. _garmin-sleep-history:
 
 Stored Sleep History
--------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The **Sleep** tab shows locally stored sleep history, including data already
-sent, limited to enrollment through study end. **Refresh sleep data** reads the
-local database; it does not fetch new data from the watch. Switch between week,
-day, and eight-hour views and tap a night for details. Nights are assigned to
-their start date. Missing data remain blank and incomplete sleep phases grey;
-neither should be treated as proof that no sleep occurred.
+.. container:: screen-text
 
-.. image:: image/Social/iOS/garmin/GarminAdminSleepEN.jpg
-   :width: 300px
-   :align: center
-   :alt: Garmin sleep history with week/day/eight-hour views, nightly details, and sleep stages
+   .. image:: image/Social/iOS/garmin/GarminAdminSleepEN.jpg
+      :width: 300px
+      :alt: Garmin sleep history with week/day/eight-hour views, nightly details, and sleep stages
 
-Android provides **Garmin Settings** for sensor switches and sampling frequencies, **Garmin Live** for current values, and **Garmin Sleep Debug** for inspecting already synchronized sleep files from the last eight days. Sleep-debug results are not saved in JTrack or uploaded. Sensor names and some diagnostic controls remain in English in the German app.
+   .. container:: screen-text-body
 
-.. only:: language_de
+      The **Sleep** tab shows locally stored sleep history, including data already
+      sent, limited to enrollment through study end. **Refresh sleep data** reads the
+      local database; it does not fetch new data from the watch. Switch between week,
+      day, and eight-hour views and tap a night for details. Nights are assigned to
+      their start date. Missing data remain blank and incomplete sleep phases grey;
+      neither should be treated as proof that no sleep occurred.
 
-   .. raw:: html
-
-      <div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:flex-start;margin:20px 0">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings1.jpg" alt="SocialAndroidAdminGarminSettings1" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings2.jpg" alt="SocialAndroidAdminGarminSettings2" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSettings3.jpg" alt="SocialAndroidAdminGarminSettings3" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidAdminGarminLiveDE.jpg" alt="SocialAndroidAdminGarminLiveDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-         <img src="_static/DE/Social/Android/garmin/SocialAndroidAdminGarminSleepDE.jpg" alt="SocialAndroidAdminGarminSleepDE" style="width:280px;max-width:100%;height:auto;border-radius:12px">
-      </div>
+.. _garmin-advanced:
 
 Advanced SDK Status
--------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The Garmin Dashboard includes advanced SDK status information for debugging and monitoring via the ``Advanced`` tab. These controls are available independently of the normal participant workflow.
+.. container:: screen-text
 
-Available information includes:
+   .. image:: _static/GarminAdminAdvancedEN.jpg
+      :width: 280px
 
-- SDK initialization state
-- Bluetooth connection state
-- Device readiness
-- FIT ingestion and local-data state
-- Effective study configuration
+   .. container:: screen-text-body
 
-.. raw:: html
+      The Garmin Dashboard includes advanced SDK status information for debugging and monitoring via the ``Advanced`` tab. These controls are available independently of the normal participant workflow.
 
-   <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
+      Available information includes:
 
-      <div style="text-align:center;">
-         <img src="_static/GarminDashboardAdvanced.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>iOS</strong></div>
-      </div>
+      - SDK initialization state
+      - Bluetooth connection state
+      - Device readiness
+      - FIT ingestion and local-data state
+      - Effective study configuration
 
-      <div style="text-align:center;">
-         <img src="_static/AndroidGarminAdvanced.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Android</strong></div>
-      </div>
-
-   </div>
-
-|
+.. _garmin-console:
 
 Console Logging for Debugging
--------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Garmin SDK and JTrack processing messages can be inspected through the ``Console`` tab. Logging covers the watch-to-phone, FIT-processing, and upload stages so administrators can distinguish connection problems from ingestion or server-transfer problems.
+.. container:: screen-text
 
-The console separates **Trigger Sync (download new FIT)**, FIT inspection and
-summary, **Store last FIT → CoreData**, and **Send Garmin Data (All Sensors)**.
-Downloading a FIT file does not establish that it was processed or uploaded.
-Use **Copy Console** to share diagnostic text when requested by the study team.
+   .. image:: _static/GarminAdminConsoleEN.jpg
+      :width: 280px
 
-Logs may include:
+   .. container:: screen-text-body
 
-- Pairing events
-- Synchronization progress
-- Device communication
-- Sensor configuration
-- Snippets of logged data
-- FIT-file processing and downsampling
-- Upload operations
+      Garmin SDK and JTrack processing messages can be inspected through the ``Console`` tab. Logging covers the watch-to-phone, FIT-processing, and upload stages so administrators can distinguish connection problems from ingestion or server-transfer problems.
+
+      The console separates **Trigger Sync (download new FIT)**, FIT inspection and
+      summary, **Store last FIT → CoreData**, and **Send Garmin Data (All Sensors)**.
+      Downloading a FIT file does not establish that it was processed or uploaded.
+      Use **Copy Console** to share diagnostic text when requested by the study team.
+
+      Logs may include:
+
+      - Pairing events
+      - Synchronization progress
+      - Device communication
+      - Sensor configuration
+      - Snippets of logged data
+      - FIT-file processing and downsampling
+      - Upload operations
 
 .. warning::
 
    Beware that the possible actions here are only for debugging purposes and can temporarily interfere with the participant workflow.
 
 For phone-sensor debugging and the other protected iOS tools, see :ref:`Administrator Tools <social-admin-tools>`. For general connection and reporting checks, see :doc:`Troubleshooting <Troubleshooting>`.
-
-.. raw:: html
-
-   <div style="display:flex; gap:30px; justify-content:center; flex-wrap:wrap; margin-top:20px; margin-bottom:20px;">
-
-      <div style="text-align:center;">
-         <img src="_static/GarminDashboardConsole1.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>iOS</strong></div>
-      </div>
-
-      <div style="text-align:center;">
-         <img src="_static/AndroidGarminConsole.png" style="width:280px; border-radius:12px;">
-         <div style="margin-top:8px;"><strong>Android</strong></div>
-      </div>
-
-   </div>

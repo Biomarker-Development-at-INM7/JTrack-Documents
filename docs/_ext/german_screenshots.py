@@ -12,11 +12,11 @@ DIRECTIVES = {
     'image/Social/SharedModeActivePlotsEN.png': 'Social/iOS/shared-mode/SocialSharedQC_DE.PNG',
 
     'image/EMA/EMA_3.png': 'EMA/Android/setup/EMAAndroidPermCameraDE.jpg',
-    'image/Social/active_label_01.png': 'Social/Android/active-labeling/SocialAndroidActiveLabelingDE.jpg',
-    'image/Social/active_label_02.png': 'Social/Android/active-labeling/SocialAndroidActiveSelectAddDE.jpg',
-    'image/Social/active_label_03.png': 'Social/Android/active-labeling/SocialAndroidActiveSelectDE.jpg',
-    'image/Social/active_label_04.png': 'Social/Android/active-labeling/SocialAndroidActiveInstrDE.jpg',
-    'image/Social/active_label_05.png': 'Social/Android/active-labeling/SocialAndroidActivePrepDE.jpg',
+    'image/Social/active_label_01.jpg': 'Social/Android/active-labeling/SocialAndroidActiveLabelingDE.jpg',
+    'image/Social/active_label_02.jpg': 'Social/Android/active-labeling/SocialAndroidActiveSelectAddDE.jpg',
+    'image/Social/active_label_03.jpg': 'Social/Android/active-labeling/SocialAndroidActiveSelectDE.jpg',
+    'image/Social/active_label_04.jpg': 'Social/Android/active-labeling/SocialAndroidActiveInstrDE.jpg',
+    'image/Social/active_label_05.jpg': 'Social/Android/active-labeling/SocialAndroidActivePrepDE.jpg',
 
     'image/Social/social_1.png': 'Social/Android/enrollment/SocialAndroidGooglePlayDE.jpg',
     'image/Social/social_2.png': 'Social/Android/enrollment/SocialAndroidLoginDE.jpg',
@@ -98,31 +98,48 @@ DIRECTIVES = {
             'GarminPairMenuConnectivity', 'GarminPairMenuPhone', 'GarminPairMenuPairPhone',
             'GarminPairSearch', 'GarminPairCirqaBluetooth', 'GarminPairCirqaCharge',
             'GarminPairCirqaLight', 'GarminPairCirqaSearch',
+            'GarminCardOK', 'GarminNotReachableHelp', 'GarminNotReachableSuccess',
+            'GarminAdminOftenApart', 'GarminStartupCheck',
         )
     },
+    'image/Social/iOS/garmin/GarminAdminMessagesEN.jpg': 'Social/iOS/garmin/SocialAdminGarminDebugMeldungen.jpg',
+    '_static/SocialMenuEN.jpg': 'Social/iOS/overview/SocialMenu1.jpg',
+
+    # iOS Social screens that used to be German-only
+    'image/Social/iOS/overview/SocialMainIncompleteEN.jpg': 'Social/iOS/overview/SocialMainIncompleteDE.PNG',
+    'image/Social/iOS/overview/SocialInfoEN.jpg': 'Social/iOS/overview/SocialInfoDE.jpg',
+    'image/Social/iOS/overview/SocialInfoSensorsEN.jpg': 'Social/iOS/overview/SocialInfoSensorsDE.jpg',
+    'image/Social/iOS/overview/SocialInfoWearablesEN.jpg': 'Social/iOS/overview/SocialInfoWearablesDE.jpg',
+    'image/Social/iOS/overview/SocialInfoScalesEN.jpg': 'Social/iOS/overview/SocialInfoScalesDE.jpg',
+    'image/Social/iOS/overview/SocialBeaconEN.jpg': 'Social/iOS/overview/SocialBeaconDE.PNG',
+    'image/Social/iOS/overview/SocialBeaconConnectedEN.jpg': 'Social/iOS/overview/SocialBeaconConnectedDE.jpg',
+    'image/Social/iOS/active-labeling/SocialActiveLabelingSelectEN.jpg': 'Social/iOS/active-labeling/SocialActiveLabelingSelect.jpg',
+    'image/Social/iOS/active-labeling/SocialActiveLabelingPrepareEN.jpg': 'Social/iOS/active-labeling/SocialActiveLabelingPrepareDE.jpg',
+    'image/Social/iOS/administrator/SocialAdminSettingsMobileDataEN.jpg': 'Social/iOS/administrator/SocialAdminSettingsMobileDaten.jpg',
+    'image/Social/iOS/administrator/SocialAdminDebugEN.jpg': 'Social/iOS/administrator/SocialAdminDebug.jpg',
+    'image/Social/iOS/administrator/SocialAdminDebugActivityEN.jpg': 'Social/iOS/administrator/SocialAdminDebugActivity.jpg',
 }
 # Raw HTML images must be copied explicitly; Sphinx does not collect their src.
 RAW = {
-    '_static/AndroidGarminConfig.png': 'Social/Android/garmin/SocialAndroidGarminConfig1DE.jpg',
-    '_static/AndroidGarminStart.png': 'Social/Android/overview/SocialAndroidMenuDE.jpg',
+    '_static/AndroidGarminConfig.jpg': 'Social/Android/garmin/SocialAndroidGarminConfig1DE.jpg',
+    '_static/AndroidGarminStart.jpg': 'Social/Android/overview/SocialAndroidMenuDE.jpg',
     '_static/AndroidGarminOverview.png': 'Social/Android/garmin/SocialAndroidAdminGarmin.jpg',
-    '_static/AndroidGarminConsole.png': 'Social/Android/garmin/SocialAndroidAdminGarminConsole.jpg',
+    '_static/AndroidGarminConsole.jpg': 'Social/Android/garmin/SocialAndroidAdminGarminConsole.jpg',
 
-    '_static/GarminPairingProcess.png': 'Social/iOS/garmin/SocialGarminPairDE.PNG',
     '_static/GarminPair2.png': 'Social/iOS/garmin/GarminPairingStart.jpg',
     '_static/GarminPair3.png': 'Social/iOS/garmin/GarminPairingGuide1.jpg',
     '_static/GarminPair4.png': 'Social/iOS/garmin/GarminPairingGuide2.jpg',
     '_static/GarminPair5.png': 'Social/iOS/garmin/GarminPairingGuide3.jpg',
     '_static/GarminPair6.png': 'Social/iOS/garmin/GarminPairingGuide4.jpg',
-    '_static/GarminPairingSelect.png': 'Social/iOS/garmin/SocialGarminSearchDE.PNG',
-    '_static/GarminDashboardConfigAfterPairing.png': 'Social/iOS/garmin/SocialGarminConfigDE.PNG',
-    '_static/GarminStart.png': 'Social/iOS/overview/SocialMenu1.jpg',
+    '_static/GarminDashboardConfigAfterPairing.png': 'Social/iOS/garmin/SocialGarminConfigDE.jpg',
+    '_static/SocialMenuEN.jpg': 'Social/iOS/overview/SocialMenu1.jpg',
+    '_static/GarminUnpairEN.jpg': 'Social/iOS/garmin/GarminUnpairDE.jpg',
     '_static/GarminDashboardConnected.png': 'Social/iOS/garmin/SocialGarminDashboard.PNG',
     '_static/GarminDashboardParticipantEN.jpg': 'Social/iOS/garmin/SocialGarminDashboardVivoactiveDE.jpg',
     '_static/GarminDashboardUnconnected.png': 'Social/iOS/garmin/SocialGarminEmpty.png',
-    '_static/GarminDashboardConfig.png': 'Social/iOS/garmin/SocialAdminGarminDebugConfig.jpg',
-    '_static/GarminDashboardAdvanced.png': 'Social/iOS/garmin/SocialAdminGarminDebugSDK.jpg',
-    '_static/GarminDashboardConsole1.png': 'Social/iOS/garmin/SocialAdminGarminDebugConsole.jpg',
+    '_static/GarminAdminConfigEN.jpg': 'Social/iOS/garmin/SocialAdminGarminDebugConfig.jpg',
+    '_static/GarminAdminAdvancedEN.jpg': 'Social/iOS/garmin/SocialAdminGarminDebugSDK.jpg',
+    '_static/GarminAdminConsoleEN.jpg': 'Social/iOS/garmin/SocialAdminGarminDebugConsole.jpg',
 }
 
 
@@ -134,7 +151,8 @@ def localize_directives(app, doctree):
     if app.config.language != 'de':
         return
     for node in doctree.findall(nodes.image):
-        filename = DIRECTIVES.get(node['uri'])
+        # RAW entries also apply once a raw gallery becomes an image directive.
+        filename = DIRECTIVES.get(node['uri']) or RAW.get(node['uri'])
         if filename:
             uri = 'image/DE/' + filename
             if not (Path(app.srcdir) / uri).is_file():
