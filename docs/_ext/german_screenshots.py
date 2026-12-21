@@ -100,6 +100,9 @@ DIRECTIVES = {
             'GarminPairCirqaLight', 'GarminPairCirqaSearch',
             'GarminCardOK', 'GarminNotReachableHelp', 'GarminNotReachableSuccess',
             'GarminAdminOftenApart', 'GarminStartupCheck',
+            'GarminAdminSummary', 'GarminSummaryMain', 'GarminSummaryToday',
+            'GarminSummaryLive', 'GarminSummaryFirstDays', 'GarminSummaryDetailWeek',
+            'GarminSummaryDetailToday', 'GarminSummaryDetailLive',
         )
     },
     'image/Social/iOS/garmin/GarminAdminMessagesEN.jpg': 'Social/iOS/garmin/SocialAdminGarminDebugMeldungen.jpg',

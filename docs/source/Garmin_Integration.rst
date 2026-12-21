@@ -670,6 +670,12 @@ status:
        24 hours.
    * - **Waiting for first data**
      - The device is connected, but no data has been received from it yet.
+   * - **Charging** / **Fully charged**
+     - The device is connected and on the charger. **Fully charged** appears
+       at 100 %.
+   * - **Not on the wrist**
+     - The device is connected, but it was not worn and not charging at the
+       last sync.
    * - **No new data**
      - The device is connected, but no new data has arrived for more than
        24 hours. A **Help** button appears below the text.
@@ -679,12 +685,26 @@ status:
 If the study team has turned on **Watch often away from this phone**, a
 disconnected device shows **Not nearby** or **Bring near phone soon** instead,
 and **No new data** appears only after 3 days (see :ref:`garmin-often-apart`).
+**Charging** and **Not on the wrist** come before **No new data**, because
+they explain why no new data arrives.
 
 Next to the device name, a small battery symbol shows the last battery level, for
 example *82 %*. It is grey normally, orange at 30 % or below, and red at 15 % or
 below. While the device is not connected, the last known level is shown dimmed.
 The level is read after each sync; a device that has never been read shows no
-battery symbol. Garmin does not report whether the device is charging.
+battery symbol.
+
+Garmin does not report charging directly, so JTrack treats a rising battery
+level as charging. While the device is connected and charging, the battery
+symbol shows a green lightning bolt. While the main screen is open, the app
+reads the battery level about once a minute, so a device put on the charger
+shows as charging within a few minutes. The charging state is shown only while
+the last battery reading is less than 10 minutes old.
+
+**Battery notifications:** JTrack sends a notification when a connected
+device's battery drops to 25 % and again at 10 %. When a device on the charger
+reaches 100 %, a notification says that it is fully charged and reminds the
+participant to put it back on.
 
 While the device is connected, a short line below its name shows when data last
 came from the device and whether it has been **sent** or is still **sending**,
@@ -781,10 +801,154 @@ fastest.
 .. Screenshot needed (EN + DE): device card with Not nearby and with Bring near phone soon.
 
 **Wear reminders:** if a paired device has been off the wrist for at least
-30 minutes, JTrack sends a notification asking to put it back on. It repeats at
+30 minutes and is not charging, JTrack sends a notification asking to put it
+back on. It repeats at
 most every 3 hours and not between 22:00 and 07:00. With **Watch often away from
 this phone** on, the notification asks to make sure the person taking part in
 the study puts the device back on.
+
+.. _garmin-summaries:
+
+Summaries
+-------------------------------------------
+
+The participant data summary gives participants a simple overview of their own
+wearable data on the main screen: sleep, steps, resting heart rate, and other
+values the study collects. It is meant for participants who would like some
+basic feedback from the device they wear for the study. This matters most for
+devices without a display, such as the **CIRQA Smart Band**, which otherwise
+show participants none of their data.
+
+The summary shows general activity and wellness information. It is not
+intended for diagnosis, treatment, or the monitoring of a health condition,
+gives no medical advice, and sends no alerts. For this reason, participants
+cannot switch it on themselves: only study staff can enable it in the
+protected administration area, and only if the study protocol allows it.
+
+.. _garmin-summaries-admin:
+
+Enable the Summary (Study Staff)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. container:: screen-text
+
+   .. image:: image/Social/iOS/garmin/GarminAdminSummaryEN.jpg
+      :width: 280px
+      :alt: Garmin section of the general administration settings with Data summary for participants switched on, the default values, and switches for optional values
+
+   .. container:: screen-text-body
+
+      Open **Administration → General** and switch on **Data summary for
+      participants** in the **Garmin** section. The summary is off by default.
+      The help icon next to the switch opens this section of the documentation.
+
+      **Shown by default** lists the values that always appear, as far as the
+      study collects them: sleep, steps, resting heart rate, Body Battery, and
+      weight. Below, switch on further values for the summary, such as heart
+      rate, stress, blood oxygen, breathing, skin temperature, or the scale's
+      body measurements. Only values that the study collects are listed.
+
+      The summary is kept on this phone only, for 14 days. It is deleted when the
+      setting is switched off or when the participant leaves the study. When the
+      setting is switched on, the summary is filled from data that is still
+      waiting to be sent.
+
+.. note::
+
+   Seeing their own data can change how participants behave, for example how
+   much they move or how long they sleep. Decide with the study protocol
+   whether the summary is appropriate, and switch it on only if the study
+   allows it.
+
+.. _garmin-summaries-participant:
+
+What Participants See
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. container:: screen-text
+
+   .. image:: image/Social/iOS/garmin/GarminSummaryMainEN.jpg
+      :width: 260px
+      :alt: Main screen with the device card and the summary card showing the last week's steps, resting heart rate, and sleep
+
+   .. container:: screen-text-body
+
+      The summary appears in the lower part of the main screen. It has three
+      tabs:
+
+      - **Last week:** the averages of the past days.
+      - **Today:** today's values compared with the participant's usual values.
+      - **Live:** current values from the connected device.
+
+      The summary fills up with each transfer from the device. **Show more**
+      opens the full view with charts.
+
+.. container:: screen-cards
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminSummaryTodayEN.jpg
+         :width: 280px
+         :alt: Today tab with steps and resting heart rate still lacking data for a comparison, and last night's sleep marked As usual
+
+      **Today** compares each value with the average of the earlier days, for
+      example **As usual**, **Higher than usual**, or **Lower than usual**. For
+      steps, it compares the count so far with the usual count by this time of
+      day. Until there is enough data, it shows **Not enough data yet to
+      compare**.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminSummaryLiveEN.jpg
+         :width: 280px
+         :alt: Live tab with current heart rate, today's steps, and Body Battery
+
+      **Live** shows current values, such as heart rate, today's steps, and Body
+      Battery, while the device is connected. Live data runs only while this tab
+      is open, to save the device's battery.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminSummaryFirstDaysEN.jpg
+         :width: 280px
+         :alt: Summary with only the Today and Live tabs during the first days
+
+      **Last week** appears once about three days of data have been collected.
+      Before that, the summary shows only **Today** and **Live**.
+
+Full View
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Show more** opens the full view for the device, with the same three tabs.
+
+.. container:: screen-cards
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminSummaryDetailWeekEN.jpg
+         :width: 240px
+         :alt: Full view, Last week tab, with charts of sleep stages, steps, and resting heart rate per day
+
+      **Last week** shows a chart for each value over the past seven days, such
+      as sleep with its stages, steps, and resting heart rate.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminSummaryDetailTodayEN.jpg
+         :width: 240px
+         :alt: Full view, Today tab, with last night's sleep stages, today's steps per hour, and today's resting heart rate
+
+      **Today** shows last night's sleep stages compared with the usual sleep
+      duration, today's steps by hour, and today's averages.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminSummaryDetailLiveEN.jpg
+         :width: 240px
+         :alt: Full view, Live tab, with a heart-rate curve, today's steps, Body Battery, and resting heart rate
+
+      **Live** shows a curve of the current heart rate together with today's
+      steps, Body Battery, and resting heart rate.
 
 Garmin Dashboard
 -------------------------------------------

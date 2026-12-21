@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: JTrack 2.31 (11/26)\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 12:53+0100\n"
+"POT-Creation-Date: 2026-12-21 01:52+0100\n"
 "PO-Revision-Date: 2026-12-03 12:15+0000\n"
 "Last-Translator: JTrack documentation\n"
 "Language: de\n"
@@ -2047,14 +2047,14 @@ msgstr "iOS-Admin-Tools mit Allgemein, Debugger, Garmin Debug und Sensorstatus s
 
 #: Social.rst:1288
 msgid "**Help & documentation:** open the documentation from the Admin Tools menu."
-msgstr "**Help & documentation:** Öffnet die Dokumentation aus dem Administrationsmenü."
+msgstr "**Hilfe & Dokumentation:** Öffnet die Dokumentation aus dem Administrationsmenü."
 
 #: Social.rst:1289
 msgid ""
 "**General:** inspect the enrolled user and device, recording frequency, upload settings, and "
 "enabled sensor services."
 msgstr ""
-"**General:** Prüft angemeldete Person und Gerät, Aufnahmefrequenz, Upload-Einstellungen und "
+"**Allgemein:** Prüft angemeldete Person und Gerät, Aufnahmefrequenz, Upload-Einstellungen und "
 "aktivierte Sensordienste."
 
 #: Social.rst:1291
@@ -2063,7 +2063,7 @@ msgid ""
 "Historical checks can cover the last 72 hours; the app reports when a sensor or its data is "
 "unavailable."
 msgstr ""
-"**Debugging:** Prüft aktuelle Hardwaremesswerte oder historische Sensordaten und Diagramme. "
+"**Debugger:** Prüft aktuelle Hardwaremesswerte oder historische Sensordaten und Diagramme. "
 "Historische Prüfungen können 72 Stunden umfassen; fehlende Sensoren oder Daten werden angezeigt."
 
 #: Social.rst:1294
@@ -2071,7 +2071,7 @@ msgid ""
 "**Send sensor states:** report the effective local sensor enabled/disabled flags to the server. "
 "This normally uses Wi-Fi; an administrator can approve a one-time cellular exception."
 msgstr ""
-"**Send sensor states:** Meldet wirksame lokale Sensor-Aktivierungsflags an den Server. "
+"**Sensorstatus senden:** Meldet wirksame lokale Sensor-Aktivierungsflags an den Server. "
 "Normalerweise über WLAN; die Administration kann einmaligen Mobilfunk erlauben."
 
 #: Social.rst:1297
