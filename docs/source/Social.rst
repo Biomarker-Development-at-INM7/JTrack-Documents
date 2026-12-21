@@ -1114,6 +1114,11 @@ records, not the sampling frequency, file size, or duration of the recording.
 Audio recordings are handled as recording files rather than batches of numeric
 sensor points.
 
+Before a manual synchronization sends a voice recording larger than 50 MB, the
+app shows **Large voice recording** with its size. Sending it can take several
+minutes and uses a lot of data. Choose **Send now** while on Wi-Fi and keep the
+app open, or choose **Later**.
+
 Active labeling and delayed SensorKit data
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -1128,6 +1133,13 @@ fetch workflow, normally **48 to 167 hours after the task ends**. This is the
 app's fetch window, not a guarantee that SensorKit has recorded or will return
 data for every session. Fetching SensorKit data and sending data to the study
 server are separate operations.
+
+When a participant leaves the study, the confirmation warns if active-labeling
+recordings from the last two days cannot be sent yet, because the phone releases
+their motion data only after about 48 hours. Leaving now loses these recordings.
+To keep them, leave the study two days later; **Leave anyway** leaves at once.
+If a large voice recording is waiting, the confirmation also notes that it is
+sent first, which can take several minutes on Wi-Fi with the app open.
 
 The session controls have distinct purposes:
 

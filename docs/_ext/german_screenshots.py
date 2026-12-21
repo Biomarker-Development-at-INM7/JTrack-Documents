@@ -103,6 +103,9 @@ DIRECTIVES = {
             'GarminAdminSummary', 'GarminSummaryMain', 'GarminSummaryToday',
             'GarminSummaryLive', 'GarminSummaryFirstDays', 'GarminSummaryDetailWeek',
             'GarminSummaryDetailToday', 'GarminSummaryDetailLive',
+            'GarminPairForget', 'GarminPairPowerOn', 'GarminPairLanguage',
+            'GarminPairPrompt', 'GarminPairWait', 'GarminPairScaleReset',
+            'GarminPairScaleFresh', 'GarminPairOtherFresh', 'GarminCardCharging',
         )
     },
     'image/Social/iOS/garmin/GarminAdminMessagesEN.jpg': 'Social/iOS/garmin/SocialAdminGarminDebugMeldungen.jpg',

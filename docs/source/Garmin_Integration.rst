@@ -469,22 +469,47 @@ Pair a Device
       to. After pairing, JTrack checks whether the watch supports everything the
       study collects (see :ref:`garmin-compatibility-check`).
 
+The pairing guide first asks whether the device is **Already set up** or
+**New or reset**. The steps that follow depend on this choice and on the model.
+The CIRQA Smart Band has only one path.
+
+Every guide starts with the same two steps:
+
+.. container:: screen-cards
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminPairBluetoothEN.jpg
+         :width: 240px
+         :alt: Pairing guide with the Already set up and New or reset choice, asking to enable Bluetooth and to pair in JTrack rather than in the iPhone settings or Garmin Connect
+
+      Bluetooth must be on. Keep the device nearby and pair it in JTrack, not in
+      the iPhone's Bluetooth settings or in Garmin Connect.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminPairForgetEN.jpg
+         :width: 240px
+         :alt: Pairing guide asking whether the device was used before with this iPhone or Garmin Connect, with the steps to forget it
+
+      If the device was used with this iPhone or Garmin Connect before, first
+      open **Settings → Bluetooth** on the iPhone, tap ⓘ next to the device, and
+      choose **Forget This Device**. If the device is set up in the Garmin Connect
+      app, remove it there as well. A device never used with this iPhone needs
+      nothing here.
+
 .. _garmin-ios-pair-vivoactive:
 
 Pair a vívoactive 6
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The guide draws each step on the watch. Press the upper-right button, then
-open **Settings → Connectivity → Phone → Pair Phone**. On older firmware, the
-path is **Settings → Connectivity → Pair Phone**; turn on **Show older menu
-screenshots** in the guide to see those menus. Keep the watch awake. When the
-watch shows a QR code, **do not scan it**: continue in JTrack.
+**Already set up:** the guide draws each step on the watch. Press the
+upper-right button, then open **Settings → Connectivity → Phone → Pair Phone**.
+On older firmware, the path is **Settings → Connectivity → Pair Phone**; turn on
+**Show older menu screenshots** in the guide to see those menus. Keep the watch
+awake. When the watch shows a QR code, **do not scan it**: continue in JTrack.
 
 .. container:: screens
-
-   .. image:: image/Social/iOS/garmin/GarminPairBluetoothEN.jpg
-      :width: 240px
-      :alt: Pairing guide asking to enable Bluetooth and to pair in JTrack rather than in the iPhone settings or Garmin Connect
 
    .. image:: image/Social/iOS/garmin/GarminPairButtonEN.jpg
       :width: 240px
@@ -507,6 +532,31 @@ watch shows a QR code, **do not scan it**: continue in JTrack.
    .. image:: image/Social/iOS/garmin/GarminPairMenuPairPhoneEN.jpg
       :width: 180px
       :alt: Watch illustration: tap Pair Phone, with the QR code note and the older menus switch
+
+**New or reset:** hold the upper-right button until the watch turns on, and
+choose your language on the watch. When the watch asks whether to pair a phone,
+tap ✓. The watch then waits for the phone and may show a QR code. Leave this
+screen open: neither the code nor a Garmin app is needed. Continue in JTrack.
+The watch may mention online features; these need Garmin's own app, which the
+study does not use, but the pairing itself is still needed for JTrack.
+
+.. container:: screens
+
+   .. image:: image/Social/iOS/garmin/GarminPairPowerOnEN.jpg
+      :width: 180px
+      :alt: Watch illustration: hold the upper-right button until the watch turns on
+
+   .. image:: image/Social/iOS/garmin/GarminPairLanguageEN.jpg
+      :width: 180px
+      :alt: Watch illustration: choose the language
+
+   .. image:: image/Social/iOS/garmin/GarminPairPromptEN.jpg
+      :width: 180px
+      :alt: Watch illustration: the watch asks whether to pair a phone; tap the check mark
+
+   .. image:: image/Social/iOS/garmin/GarminPairWaitEN.jpg
+      :width: 180px
+      :alt: Watch illustration: the watch waits for the phone and may show a QR code
 
 .. container:: screens
 
@@ -537,14 +587,59 @@ Pair a CIRQA Smart Band
          :alt: Pairing guide: a flashing purple light means CIRQA is ready to pair
 
       A flashing purple light means the band is ready to pair. If it does not
-      flash, press the button three times quickly. If the band was paired with a
-      phone before, first remove that Bluetooth pairing in the phone's settings.
+      flash, press the button three times quickly.
 
 .. container:: screens
 
    .. image:: image/Social/iOS/garmin/GarminPairCirqaSearchEN.jpg
       :width: 240px
       :alt: Device search for CIRQA while no device has been found yet, with Start Scan
+
+.. _garmin-ios-pair-index:
+
+Pair an Index S2 Scale
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. container:: screen-cards
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminPairScaleResetEN.jpg
+         :width: 240px
+         :alt: Pairing guide: wake the scale and briefly press RESET underneath, with the warning not to hold RESET
+
+      **Already set up:** wake the scale, then press **RESET** underneath once,
+      briefly, and wait until the scale shows pairing mode. Do not hold
+      **RESET**: that resets the scale to factory settings and deletes its data.
+
+   .. container:: card
+
+      .. image:: image/Social/iOS/garmin/GarminPairScaleFreshEN.jpg
+         :width: 240px
+         :alt: Pairing guide: insert the batteries; a new scale starts in pairing mode
+
+      **New or reset:** insert the batteries. A new scale starts in pairing mode
+      by itself.
+
+.. _garmin-ios-pair-other:
+
+Pair Another Garmin Model
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. container:: screen-text
+
+   .. image:: image/Social/iOS/garmin/GarminPairOtherFreshEN.jpg
+      :width: 240px
+      :alt: Pairing guide for another model: turn the device on and follow its first setup until it asks to pair a phone
+
+   .. container:: screen-text-body
+
+      **Already set up:** enable pairing mode as described in the instructions
+      supplied with the model.
+
+      **New or reset:** turn the device on and follow its first setup until it
+      asks to pair a phone. Confirm that, but do not scan a QR code: continue in
+      JTrack.
 
 Search and Connect
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -565,6 +660,10 @@ devices can no longer be paired for that enrollment.
 In the device list, select the **+** beside the study watch and wait while
 **Connecting** is shown. If it is not listed, use **Start scan** and the
 on-screen pairing-mode help before trying again.
+
+If the iPhone still remembers the watch from an earlier pairing, pairing fails
+and the app explains what to do: forget the watch in **Settings → Bluetooth**
+on the iPhone, put the watch back into pairing mode, and start the scan again.
 
 .. _garmin-compatibility-check:
 
@@ -694,12 +793,20 @@ below. While the device is not connected, the last known level is shown dimmed.
 The level is read after each sync; a device that has never been read shows no
 battery symbol.
 
-Garmin does not report charging directly, so JTrack treats a rising battery
-level as charging. While the device is connected and charging, the battery
-symbol shows a green lightning bolt. While the main screen is open, the app
-reads the battery level about once a minute, so a device put on the charger
-shows as charging within a few minutes. The charging state is shown only while
-the last battery reading is less than 10 minutes old.
+.. container:: screen-text
+
+   .. image:: image/Social/iOS/garmin/GarminCardChargingEN.jpg
+      :width: 300px
+      :alt: Device card showing Charging with a green battery symbol and Data sent
+
+   .. container:: screen-text-body
+
+      Garmin does not report charging directly, so JTrack treats a rising battery
+      level as charging. While the device is connected and charging, the battery
+      symbol shows a green lightning bolt. While the main screen is open, the app
+      reads the battery level about once a minute, so a device put on the charger
+      shows as charging within a few minutes. The charging state is shown only while
+      the last battery reading is less than 10 minutes old.
 
 **Battery notifications:** JTrack sends a notification when a connected
 device's battery drops to 25 % and again at 10 %. When a device on the charger
